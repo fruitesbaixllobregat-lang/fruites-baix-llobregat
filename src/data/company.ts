@@ -21,6 +21,7 @@ export const company = {
     region: "Barcelona",
     country: "ES",
   },
+  mobile: { display: "+34 687 548 240", href: "tel:+34687548240" },
   phone: { display: "+34 933 350 096", href: "tel:+34933350096" },
   /** Número de WhatsApp con prefijo y sin «+» ni espacios, p. ej. "34600111222". */
   whatsapp: "34687548240" as string | null,
@@ -31,7 +32,7 @@ export const company = {
 
   /** Datos legales: pendientes. Si son null no se muestran (ver páginas legales). */
   legal: {
-    taxId: null as string | null, // NIF / CIF
+    taxId: "B60318201" as string | null, // NIF / CIF
     registry: null as string | null, // Registro Mercantil: tomo, folio, hoja, inscripción
     registeredAddress: null as string | null, // Domicilio social (si difiere del comercial)
     privacyEmail: null as string | null, // Email para ejercicio de derechos RGPD (si difiere de `email`)

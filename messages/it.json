@@ -1,0 +1,699 @@
+{
+  "meta": {
+    "siteName": "Fruites del Baix Llobregat",
+    "titleTemplate": "%s | Fruites del Baix Llobregat",
+    "home": {
+      "title": "Grossista di frutta e verdura a Mercabarna, Barcellona",
+      "description": "Dal 1995 selezioniamo ortofrutta a Mercabarna per grossisti, distributori, supermercati e clienti internazionali."
+    },
+    "company": {
+      "title": "Azienda ortofrutticola a Mercabarna",
+      "description": "Scopri Fruites del Baix Llobregat e trent’anni di lavoro a fianco dei produttori."
+    },
+    "products": {
+      "title": "Ortofrutta di stagione all’ingrosso",
+      "description": "Carciofi del Prat, mandarini, meloni e melanzane. Chiedici quali prodotti sono disponibili in questa stagione."
+    },
+    "professionals": {
+      "title": "Acquisti all’ingrosso per professionisti",
+      "description": "Ortofrutta selezionata per grossisti, distributori, supermercati e clienti esteri con ritiro a Mercabarna."
+    },
+    "suppliers": {
+      "title": "Produttori e fornitori a Mercabarna",
+      "description": "Coltivi o vendi ortofrutta di qualità? Presenta i tuoi prodotti al nostro team commerciale."
+    },
+    "contact": {
+      "title": "Contatti a Mercabarna, padiglione E",
+      "description": "Contatta Fruites del Baix Llobregat a Barcellona tramite WhatsApp, telefono o email. Scopri dove siamo."
+    },
+    "legalNotice": {
+      "title": "Note legali",
+      "description": "Note legali del sito di Fruites del Baix Llobregat."
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "description": "Come trattiamo i dati personali di chi ci contatta."
+    },
+    "cookies": {
+      "title": "Informativa sui cookie",
+      "description": "Scopri quali cookie utilizza il sito e come gestirli."
+    },
+    "notFound": {
+      "title": "Pagina non trovata",
+      "description": "La pagina richiesta non esiste o è stata spostata."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "company": "Azienda",
+    "products": "Prodotti",
+    "professionals": "Professionisti",
+    "suppliers": "Produttori e fornitori",
+    "contact": "Contatti",
+    "cta": "Verifica disponibilità",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "mainNav": "Navigazione principale",
+    "skipToContent": "Vai al contenuto",
+    "language": "Lingua",
+    "changeLanguage": "Cambia lingua",
+    "breadcrumb": "Percorso di navigazione",
+    "homeAria": "Fruites del Baix Llobregat — home"
+  },
+  "common": {
+    "discoverProducts": "Scopri i prodotti",
+    "contact": "Contattaci",
+    "contactSales": "Contatta il reparto commerciale",
+    "checkAvailability": "Verifica disponibilità",
+    "workWithUs": "Lavora con noi",
+    "iAmSupplier": "Sono un produttore o un fornitore",
+    "requestInfo": "Richiedi informazioni",
+    "learnMore": "Scopri l’azienda",
+    "assortmentNotice": "L’assortimento varia in base alla stagione, al raccolto e ai fornitori.",
+    "since": "Dal {year}",
+    "pavilion": "Padiglione {pavilion}",
+    "stalls": "Posteggi {stalls}",
+    "phone": "Telefono",
+    "email": "Email",
+    "address": "Indirizzo",
+    "openInMaps": "Apri in Google Maps",
+    "newWindow": "(si apre in una nuova finestra)",
+    "b2bOnly": "Vendita riservata ai professionisti"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Ortofrutta all’ingrosso · Mercabarna",
+      "title": "La qualità nasce all’origine.",
+      "subtitle": "Selezioniamo frutta e verdura per i professionisti del mercato spagnolo e internazionale.",
+      "ctaPrimary": "Scopri i prodotti",
+      "ctaSecondary": "Contattaci",
+      "facts": {
+        "since": "Attivi dal 1995",
+        "location": "Mercabarna · Padiglione E",
+        "b2b": "Vendita ai professionisti"
+      }
+    },
+    "intro": {
+      "eyebrow": "Chi siamo",
+      "title": "Ortofrutta all’ingrosso a Barcellona.",
+      "body1": "Fruites del Baix Llobregat opera a Mercabarna, il mercato agroalimentare di Barcellona. Acquistiamo soprattutto da produttori e fornitori spagnoli e vendiamo a clienti professionali.",
+      "body2": "Prima dell’arrivo della merce al mercato seguiamo le campagne e scegliamo con i produttori i lotti più adatti ai nostri clienti.",
+      "link": "Scopri l’azienda"
+    },
+    "featured": {
+      "eyebrow": "Specialità di stagione",
+      "title": "I prodotti che ci distinguono.",
+      "body": "Alcuni prodotti scandiscono il nostro anno. Scopri quando li trovi al mercato.",
+      "cta": "Tutti i prodotti"
+    },
+    "origin": {
+      "eyebrow": "Origine e selezione",
+      "title": "Scegliere bene alla fonte.",
+      "body": "Per selezionare la merce valutiamo chi la coltiva, dove cresce e quando viene raccolta.",
+      "points": [
+        {
+          "title": "Origine",
+          "text": "Lavoriamo a stretto contatto con produttori e fornitori, soprattutto in Spagna."
+        },
+        {
+          "title": "Selezione",
+          "text": "Controlliamo la merce all’arrivo e la proponiamo in base alle esigenze di ogni cliente."
+        },
+        {
+          "title": "Mercato",
+          "text": "Seguiamo ogni campagna per consigliare ai clienti cosa acquistare e quando."
+        }
+      ]
+    },
+    "buyers": {
+      "eyebrow": "A chi vendiamo",
+      "title": "Un punto di riferimento per chi acquista all’ingrosso.",
+      "body": "Serviamo acquirenti professionali in Spagna e all’estero.",
+      "list": [
+        "Grossisti di frutta e verdura",
+        "Distributori",
+        "Supermercati e catene alimentari",
+        "Imprese di commercio alimentare",
+        "Clienti spagnoli e internazionali"
+      ],
+      "cta": "Informazioni per professionisti"
+    },
+    "experience": {
+      "eyebrow": "La nostra storia",
+      "title": "Trent’anni nel commercio all’ingrosso.",
+      "body": "Dal 1995 il mercato è cambiato. Continuiamo a scegliere la merce di persona e a lavorare a diretto contatto con chi la produce e la acquista.",
+      "yearLabel": "Inizio dell’attività"
+    },
+    "mercabarna": {
+      "eyebrow": "A Mercabarna",
+      "title": "Nel cuore del mercato di Barcellona.",
+      "body": "Ci trovi nel padiglione E di Mercabarna, ai posteggi 5007, 5037 e 5038.",
+      "pickupTitle": "Come ritirare la merce",
+      "pickup": "I clienti organizzano il ritiro presso i nostri posteggi con mezzi propri o un trasportatore di fiducia, anche per le spedizioni internazionali.",
+      "cta": "Come arrivare"
+    },
+    "producers": {
+      "eyebrow": "Rapporti con i produttori",
+      "quote": "La qualità parte da chi coltiva.",
+      "body": "Collaborare a lungo con gli stessi produttori ci permette di conoscere meglio il raccolto e organizzare gli acquisti."
+    },
+    "suppliersInvite": {
+      "eyebrow": "Produttori e fornitori",
+      "title": "Vuoi proporci un prodotto?",
+      "body": "Cerchiamo produttori, cooperative e fornitori di frutta e verdura di qualità.",
+      "cta": "Sono un produttore o un fornitore"
+    },
+    "contactCta": {
+      "eyebrow": "Contatti commerciali",
+      "title": "Verifica la disponibilità",
+      "body": "Indicaci il prodotto, la quantità e la data di ritiro.",
+      "ctaBuyer": "Verifica disponibilità",
+      "ctaContact": "Contattaci"
+    }
+  },
+  "company": {
+    "hero": {
+      "eyebrow": "Azienda",
+      "title": "Conosciamo i prodotti e chi li coltiva.",
+      "lead": "Siamo grossisti di frutta e verdura a Mercabarna, Barcellona, dal 1995."
+    },
+    "about": {
+      "eyebrow": "Chi siamo",
+      "title": "Un grossista ortofrutticolo a Mercabarna.",
+      "body1": "Fruites del Baix Llobregat, S.L. acquista e vende frutta e verdura all’ingrosso a clienti professionali.",
+      "body2": "Il nostro nome richiama il Baix Llobregat, un territorio agricolo vicino a Barcellona. Lavoriamo anche con altre zone di produzione spagnole."
+    },
+    "history": {
+      "eyebrow": "La nostra storia",
+      "title": "Nel commercio all’ingrosso dal 1995.",
+      "body": "Da circa trent’anni seguiamo le campagne ortofrutticole e le esigenze dei clienti."
+    },
+    "mercabarna": {
+      "eyebrow": "A Mercabarna",
+      "title": "Padiglione E, posteggi 5007, 5037 e 5038.",
+      "body": "Mercabarna riunisce produttori, grossisti e acquirenti. Qui riceviamo la merce e organizziamo i ritiri."
+    },
+    "howWeWork": {
+      "eyebrow": "Come lavoriamo",
+      "title": "Dal produttore al cliente, passo dopo passo.",
+      "steps": [
+        {
+          "title": "Acquisto all’origine",
+          "text": "Acquistiamo da produttori e fornitori in base alla stagione e alla domanda."
+        },
+        {
+          "title": "Arrivo a Mercabarna",
+          "text": "I fornitori consegnano la merce ai nostri posteggi."
+        },
+        {
+          "title": "Selezione",
+          "text": "Controlliamo i lotti e consigliamo i prodotti in base alla destinazione."
+        },
+        {
+          "title": "Vendita e ritiro",
+          "text": "Vendiamo a casse, a pallet e per lotti concordati. Il cliente organizza il ritiro."
+        }
+      ]
+    },
+    "producers": {
+      "eyebrow": "Rapporti con i produttori",
+      "title": "La fiducia cresce nel tempo.",
+      "body": "Manteniamo un contatto diretto con i produttori per seguire le coltivazioni e programmare gli acquisti."
+    },
+    "selection": {
+      "eyebrow": "Selezione dei prodotti",
+      "title": "Il prodotto adatto a ogni cliente.",
+      "body": "Un supermercato e un grossista possono richiedere calibri e confezioni diversi. Ne teniamo conto nella selezione."
+    },
+    "market": {
+      "eyebrow": "Conoscenza del mercato",
+      "title": "Seguiamo ogni campagna.",
+      "body": "L’offerta cambia con la stagione, le zone di produzione e i volumi disponibili."
+    },
+    "philosophy": {
+      "eyebrow": "I nostri principi",
+      "title": "Esperienza, selezione e fiducia.",
+      "values": [
+        {
+          "title": "Qualità",
+          "text": "Scegliamo con cura la frutta e la verdura."
+        },
+        {
+          "title": "Rapporto con i produttori",
+          "text": "Collaborazioni dirette e durature con chi coltiva."
+        },
+        {
+          "title": "Flessibilità",
+          "text": "Adattiamo le proposte ai prodotti e alle campagne disponibili."
+        },
+        {
+          "title": "Fiducia",
+          "text": "Costruiamo rapporti commerciali duraturi."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Vuoi lavorare con noi?",
+      "body": "Se acquisti o produci ortofrutta, contattaci per parlarne."
+    }
+  },
+  "products": {
+    "hero": {
+      "eyebrow": "Prodotti",
+      "title": "Ogni stagione ha le sue origini.",
+      "lead": "Commercializziamo frutta e verdura soprattutto spagnola. La disponibilità dipende dal raccolto."
+    },
+    "featuredTitle": "Specialità in evidenza",
+    "featuredBody": "I prodotti più rappresentativi delle nostre campagne.",
+    "categoriesTitle": "Famiglie di prodotti",
+    "categoriesBody": "Una guida al nostro assortimento.",
+    "otherTitle": "Altri prodotti abituali",
+    "seasonLabel": "Stagione indicativa",
+    "categoryLabel": "Famiglia",
+    "askCta": "Verifica disponibilità",
+    "jumpTo": "Vai alla famiglia",
+    "categories": {
+      "seasonal": {
+        "name": "Frutta di stagione",
+        "description": "Frutta a nocciolo, pomacee e altre varietà secondo il raccolto."
+      },
+      "citrus": {
+        "name": "Agrumi",
+        "description": "Mandarini e arance di Huelva con foglie, soprattutto in autunno e inverno."
+      },
+      "melons": {
+        "name": "Meloni e angurie",
+        "description": "Tra i principali prodotti della primavera e dell’estate."
+      },
+      "vegetables": {
+        "name": "Ortaggi",
+        "description": "Melanzane, peperoni, zucchine e altri ortaggi spagnoli."
+      },
+      "local": {
+        "name": "Prodotti locali",
+        "description": "Ortofrutta del Baix Llobregat e delle zone vicine."
+      },
+      "specialties": {
+        "name": "Altre specialità",
+        "description": "Nuove categorie e proposte in base al mercato."
+      }
+    },
+    "items": {
+      "artichoke": {
+        "name": "Carciofo del Prat",
+        "tag": "Prodotto locale",
+        "description": "Un prodotto tipico del Baix Llobregat, particolarmente apprezzato nei mesi freddi.",
+        "season": "Autunno – primavera"
+      },
+      "mandarin": {
+        "name": "Mandarino",
+        "tag": "Agrumi",
+        "description": "Arance e mandarini, comprese le clementine, provengono da Huelva. Le clementine e le arance sono sempre con foglie.",
+        "season": "Autunno – inverno"
+      },
+      "melon": {
+        "name": "Melone",
+        "tag": "Meloni e angurie",
+        "description": "Durante la campagna selezioniamo meloni verdi, soprattutto della marca Doña Ramoncita.",
+        "season": "Primavera – estate"
+      },
+      "eggplant": {
+        "name": "Melanzana",
+        "tag": "Ortaggi",
+        "description": "La melanzana nera di Almería è tra i nostri ortaggi abituali.",
+        "season": "Secondo origine e stagione"
+      },
+      "pepper": {
+        "name": "Peperone",
+        "tag": "Ortaggi",
+        "description": "Peperoni Lamuyo rossi e verdi e peperoni California di Almería.",
+        "season": "Secondo origine e stagione"
+      },
+      "zucchini": {
+        "name": "Zucchina",
+        "tag": "Ortaggi",
+        "description": "Proponiamo zucchine di Almería secondo la disponibilità delle aziende agricole.",
+        "season": "Secondo origine e stagione"
+      }
+    },
+    "cta": {
+      "title": "Cerchi un prodotto specifico?",
+      "body": "Indicaci quantità e data di ritiro per verificare la disponibilità."
+    }
+  },
+  "professionals": {
+    "hero": {
+      "eyebrow": "Per professionisti",
+      "title": "Frutta e verdura all’ingrosso per la tua attività.",
+      "lead": "Serviamo grossisti, distributori, supermercati e clienti internazionali."
+    },
+    "audience": {
+      "eyebrow": "I nostri clienti",
+      "title": "Acquirenti professionali in Spagna e all’estero.",
+      "list": [
+        {
+          "title": "Grossisti",
+          "text": "Grossisti di ortofrutta che completano la propria offerta."
+        },
+        {
+          "title": "Distributori",
+          "text": "Imprese di distribuzione alimentare."
+        },
+        {
+          "title": "Supermercati e catene",
+          "text": "Responsabili acquisti di supermercati e catene alimentari."
+        },
+        {
+          "title": "Acquirenti internazionali",
+          "text": "Aziende estere che acquistano a Mercabarna."
+        },
+        {
+          "title": "Aziende alimentari",
+          "text": "Imprese del settore alimentare e della commercializzazione."
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": "Cosa vendiamo",
+      "title": "Un assortimento che segue le stagioni.",
+      "body": "Proponiamo soprattutto prodotti spagnoli come carciofi del Prat, mandarini, meloni e melanzane. La scelta varia secondo il raccolto e i fornitori."
+    },
+    "advantages": {
+      "eyebrow": "Perché sceglierci",
+      "title": "Come ti aiutiamo a scegliere.",
+      "list": [
+        {
+          "title": "Qualità",
+          "text": "Valutiamo ogni lotto in base alle caratteristiche del prodotto."
+        },
+        {
+          "title": "Rapporto con i produttori",
+          "text": "Lavoriamo direttamente con fornitori che conosciamo da anni."
+        },
+        {
+          "title": "Esperienza",
+          "text": "Circa trent’anni di commercio ortofrutticolo all’ingrosso."
+        },
+        {
+          "title": "Flessibilità",
+          "text": "Proposte diverse secondo la stagione e le esigenze del cliente."
+        },
+        {
+          "title": "Posizione",
+          "text": "Posteggi a Mercabarna, il mercato agroalimentare di Barcellona."
+        },
+        {
+          "title": "Contatto diretto",
+          "text": "Rapporti commerciali duraturi con interlocutori che conosci."
+        }
+      ]
+    },
+    "model": {
+      "eyebrow": "Acquisto e vendita",
+      "title": "Come acquistare da noi.",
+      "steps": [
+        {
+          "title": "Richiesta",
+          "text": "Indicaci prodotto, quantità e data prevista."
+        },
+        {
+          "title": "Proposta",
+          "text": "Confermiamo disponibilità, prezzo e condizioni."
+        },
+        {
+          "title": "Vendita",
+          "text": "Concordiamo la vendita a casse, a pallet o per lotti."
+        },
+        {
+          "title": "Ritiro a Mercabarna",
+          "text": "Ritiri la merce ai nostri posteggi con mezzi propri o un trasportatore incaricato da te."
+        }
+      ]
+    },
+    "pickup": {
+      "eyebrow": "Dove ritirare la merce",
+      "title": "Ritiro a Mercabarna.",
+      "body": "Il ritiro avviene di norma presso i nostri posteggi nel padiglione E. Ogni cliente organizza il trasporto con mezzi propri o tramite un vettore, anche per gli acquisti internazionali.",
+      "note": "Fruites del Baix Llobregat non offre servizi di trasporto o consegna."
+    },
+    "communication": {
+      "eyebrow": "Contatti commerciali",
+      "title": "Un interlocutore diretto.",
+      "body": "Puoi contattarci per telefono, su WhatsApp o via email."
+    },
+    "form": {
+      "eyebrow": "Contatti per gli acquirenti",
+      "title": "Richiedi informazioni o verifica la disponibilità.",
+      "body": "Indicaci prodotto, quantità e data di ritiro."
+    }
+  },
+  "suppliers": {
+    "hero": {
+      "eyebrow": "Produttori e fornitori",
+      "title": "Le nostre collaborazioni iniziano nei campi.",
+      "lead": "Cerchiamo produttori e fornitori interessati a vendere ortofrutta attraverso Mercabarna."
+    },
+    "who": {
+      "eyebrow": "Chi cerchiamo",
+      "title": "Coltivi o vendi prodotti di qualità?",
+      "list": [
+        "Produttori agricoli",
+        "Cooperative",
+        "Imprese ortofrutticole",
+        "Operatori commerciali nelle zone di produzione",
+        "Fornitori di nuove categorie",
+        "Imprese alla ricerca di un canale all’ingrosso"
+      ]
+    },
+    "values": {
+      "eyebrow": "Cosa cerchiamo",
+      "title": "Prodotti di qualità e rapporti di fiducia.",
+      "list": [
+        {
+          "title": "Qualità costante",
+          "text": "Cura nella coltivazione, nella selezione e nella presentazione."
+        },
+        {
+          "title": "Informazioni chiare",
+          "text": "Origine, calendario di raccolta e volumi disponibili."
+        },
+        {
+          "title": "Continuità",
+          "text": "Interesse a costruire un rapporto commerciale duraturo."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Come funziona",
+      "title": "Dal primo contatto alla prima campagna.",
+      "steps": [
+        {
+          "title": "Presentaci il tuo prodotto",
+          "text": "Inviaci tramite WhatsApp o email i dati del prodotto, l’origine e i volumi disponibili."
+        },
+        {
+          "title": "Valutiamo la proposta",
+          "text": "Il nostro team esamina le informazioni e le esigenze del mercato."
+        },
+        {
+          "title": "Ne parliamo insieme",
+          "text": "Se la proposta è adatta, ti contattiamo per discutere i dettagli."
+        }
+      ],
+      "note": "Esaminiamo con interesse ogni proposta. Il contatto non comporta alcun impegno di acquisto per le parti."
+    },
+    "form": {
+      "eyebrow": "Contatti per i fornitori",
+      "title": "Presentaci il tuo prodotto.",
+      "body": "Indicaci cosa produci, dove e in quali quantità."
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contatti",
+      "title": "Parliamo dei tuoi prodotti.",
+      "lead": "Il nostro team commerciale risponde ad acquirenti, produttori e fornitori."
+    },
+    "info": {
+      "title": "Recapiti",
+      "company": "Azienda",
+      "location": "Dove siamo",
+      "locationValue": "Mercabarna, padiglione E",
+      "stallsLabel": "Posteggi",
+      "postal": "08040 Barcellona, Spagna"
+    },
+    "map": {
+      "title": "Mappa di Mercabarna",
+      "consent": "La mappa interattiva viene caricata da Google Maps solo su richiesta.",
+      "load": "Carica mappa",
+      "iframeTitle": "Posizione di Mercabarna su Google Maps"
+    },
+    "form": {
+      "title": "Scrivici",
+      "body": "Scegli come contattarci."
+    }
+  },
+  "footer": {
+    "description": "Commercio all’ingrosso di ortofrutta a Mercabarna, Barcellona.",
+    "navTitle": "Navigazione",
+    "contactTitle": "Contatti",
+    "legalTitle": "Informazioni legali",
+    "languagesTitle": "Lingue",
+    "legalNotice": "Note legali",
+    "privacy": "Informativa sulla privacy",
+    "cookies": "Informativa sui cookie",
+    "cookieSettings": "Impostazioni cookie",
+    "rights": "Tutti i diritti riservati.",
+    "photoNote": "Immagini a scopo illustrativo."
+  },
+  "consent": {
+    "title": "Cookie analitici",
+    "body": "I cookie analitici facoltativi ci aiutano a capire come viene utilizzato il sito. Puoi accettarli o rifiutarli.",
+    "accept": "Accetta",
+    "reject": "Rifiuta",
+    "more": "Maggiori informazioni"
+  },
+  "legal": {
+    "legalNotice": {
+      "title": "Note legali",
+      "sections": [
+        {
+          "title": "Titolare del sito",
+          "body": "Ai sensi della legge spagnola 34/2002 sui servizi della società dell’informazione e sul commercio elettronico (LSSI), il sito appartiene a {company}, con sede commerciale a Mercabarna, padiglione E, 08040 Barcellona (Spagna). Email: {email}. Telefono: {phone}."
+        },
+        {
+          "title": "Oggetto",
+          "body": "Questo sito presenta l’azienda e la sua attività di commercio ortofrutticolo all’ingrosso."
+        },
+        {
+          "title": "Condizioni d’uso",
+          "body": "L’accesso è gratuito. Gli utenti si impegnano a usare il sito nel rispetto della legge e dei diritti di terzi."
+        },
+        {
+          "title": "Proprietà intellettuale e industriale",
+          "body": "Testi, grafica, logo e immagini appartengono al titolare o ai rispettivi proprietari. Per riprodurli occorre l’autorizzazione prevista dalla legge o dalla licenza applicabile."
+        },
+        {
+          "title": "Responsabilità",
+          "body": "Le informazioni sui prodotti sono indicative. La disponibilità dipende dalla stagione e va confermata con il reparto commerciale."
+        },
+        {
+          "title": "Legge applicabile",
+          "body": "Le presenti note legali sono disciplinate dalla legge spagnola."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "sections": [
+        {
+          "title": "Titolare del trattamento",
+          "body": "{company}. Sede commerciale a Mercabarna, padiglione E, 08040 Barcellona (Spagna). Email: {email}."
+        },
+        {
+          "title": "Dati trattati",
+          "body": "Trattiamo nome, azienda, telefono, email e informazioni commerciali che ci invii tramite WhatsApp, telefono o email. Il sito non prevede moduli né registrazione."
+        },
+        {
+          "title": "Finalità",
+          "body": "Rispondere alle richieste e, se necessario, gestire il rapporto commerciale."
+        },
+        {
+          "title": "Base giuridica",
+          "body": "Il consenso fornito contattandoci e, ove applicabile, le misure precontrattuali richieste dall’interessato (art. 6, par. 1, lett. a e b del GDPR)."
+        },
+        {
+          "title": "Conservazione",
+          "body": "Conserviamo i dati per il tempo necessario a gestire la richiesta e successivamente per i termini previsti dalla legge."
+        },
+        {
+          "title": "Destinatari e responsabili",
+          "body": "Non comunichiamo i dati a terzi salvo obblighi di legge. I fornitori di hosting e posta elettronica operano come responsabili del trattamento. WhatsApp tratta inoltre i dati secondo la propria informativa."
+        },
+        {
+          "title": "I tuoi diritti",
+          "body": "Per esercitare i diritti di accesso, rettifica, cancellazione, opposizione, limitazione e portabilità scrivi a {email}. Puoi presentare reclamo all’Agenzia spagnola per la protezione dei dati (www.aepd.es)."
+        },
+        {
+          "title": "Sicurezza",
+          "body": "Adottiamo misure tecniche e organizzative per proteggere i dati personali."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Informativa sui cookie",
+      "sections": [
+        {
+          "title": "Cosa sono i cookie",
+          "body": "I cookie sono piccoli file che i siti salvano sul dispositivo durante la navigazione."
+        },
+        {
+          "title": "Cookie tecnici",
+          "body": "Usiamo il cookie tecnico NEXT_LOCALE per ricordare la lingua scelta e la memoria locale per le preferenze sui cookie. Sono necessari e non richiedono consenso."
+        },
+        {
+          "title": "Cookie analitici",
+          "body": "Se in futuro attiveremo Google Analytics, verrà caricato solo con il tuo consenso. Puoi modificare la scelta in qualsiasi momento da «Impostazioni cookie» a piè di pagina."
+        },
+        {
+          "title": "Contenuti di terzi",
+          "body": "Google Maps viene caricato solo quando selezioni «Carica mappa» nella pagina dei contatti. Google può installare cookie propri. Consulta policies.google.com."
+        },
+        {
+          "title": "Come disattivarli",
+          "body": "Puoi cancellare o bloccare i cookie nelle impostazioni del browser."
+        }
+      ]
+    }
+  },
+  "images": {
+    "heroMarket": "Banco del mercato con frutta e verdura",
+    "mandarinTree": "Mandarino con frutti maturi",
+    "artichokes": "Cassetta di carciofi verdi",
+    "melon": "Meloni Doña Ramoncita",
+    "eggplant": "Melanzane nere ovali",
+    "mandarins": "Mandarini con foglie verdi",
+    "citrusPile": "Arance con foglie",
+    "watermelon": "angurie Doña Ramoncita",
+    "peppers": "Peperoni rossi, arancioni e verdi",
+    "vegetableStall": "Banco di verdure con zucchine",
+    "vegetableBaskets": "Ceste con broccoli e fagiolini",
+    "peachTree": "Pesche che maturano sull’albero",
+    "tomatoes": "Pomodori a grappolo",
+    "localCrates": "Cassette di porri e carote",
+    "potatoCrates": "Cassette di patate al mercato",
+    "mixedFruit": "Frutta assortita",
+    "carrotCrate": "Cassetta di carote fresche",
+    "eggplantFlower": "Fiore di melanzana",
+    "retailShelves": "Reparto ortofrutta di un supermercato",
+    "farmer": "Agricoltrice al lavoro nei campi",
+    "cropRows": "Filari in un campo coltivato"
+  },
+  "notFound": {
+    "title": "Questa pagina non esiste.",
+    "body": "L’indirizzo potrebbe essere cambiato.",
+    "home": "Torna alla home"
+  },
+  "today": {
+    "eyebrow": "Dal mercato",
+    "updated": "Aggiornato il {date}",
+    "titleToday": "Disponibile oggi",
+    "titleLast": "Ultimi arrivi",
+    "body": "L’offerta cambia ogni giorno. Contattaci per confermare prezzi e quantità.",
+    "ask": "Chiedi il prezzo",
+    "askLong": "Chiedi il prezzo su WhatsApp",
+    "all": "Vedi tutti i prodotti ({count})",
+    "message": "Buongiorno, vorrei conoscere il prezzo di {product}.",
+    "demo": "Esempio dei prodotti in evidenza"
+  },
+  "direct": {
+    "body": "Il reparto commerciale ti risponde direttamente. Per una risposta rapida scrivici su WhatsApp.",
+    "write": "Scrivi su WhatsApp",
+    "call": "Chiama",
+    "message": {
+      "general": "Buongiorno, vi contatto dal sito per informazioni sui prodotti disponibili.",
+      "buyer": "Buongiorno, vorrei verificare la disponibilità.\nProdotto:\nQuantità:\nData:",
+      "supplier": "Buongiorno, sono un produttore o fornitore e vorrei presentarvi la mia offerta.\nProdotto:\nOrigine:\nVolume indicativo:"
+    }
+  }
+}

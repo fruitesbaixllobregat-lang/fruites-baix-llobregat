@@ -17,10 +17,12 @@ export async function ContactPanel({ type }: { type: "general" | "buyer" | "supp
         <ChatIcon className="size-6" /> {t("write")}
       </WhatsAppLink>
       <div className="mt-8 border-b border-forest/15">
-        <a href={company.phone.href} className={row}>
-          <PhoneIcon className="size-5 shrink-0 text-ochre-ink" />
-          <span className="sr-only">{tc("phone")}:</span> {company.phone.display}
-        </a>
+        {[company.phone, company.mobile].map((phone) => (
+          <a key={phone.href} href={phone.href} className={row}>
+            <PhoneIcon className="size-5 shrink-0 text-ochre-ink" />
+            <span className="sr-only">{tc("phone")}:</span> {phone.display}
+          </a>
+        ))}
         <a href={`mailto:${company.email}?body=${encodeURIComponent(message)}`} className={`${row} break-all`}>
           <MailIcon className="size-5 shrink-0 text-ochre-ink" />
           <span className="sr-only">{tc("email")}:</span> {company.email}

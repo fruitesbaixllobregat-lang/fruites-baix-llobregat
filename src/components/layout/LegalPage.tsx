@@ -14,10 +14,10 @@ export async function LegalPage({ locale, href, docKey }: { locale: Locale; href
     s
       .replaceAll("{company}", company.legalName)
       .replaceAll("{email}", company.legal.privacyEmail ?? company.email)
-      .replaceAll("{phone}", company.phone.display);
+      .replaceAll("{phone}", [company.phone.display, company.mobile.display].join(" / "));
   const extra =
     docKey === "legalNotice"
-      ? [company.legal.taxId && `NIF: ${company.legal.taxId}`, company.legal.registry, company.legal.registeredAddress].filter(Boolean)
+      ? [company.legal.taxId && `NIF/CIF: ${company.legal.taxId}`, company.legal.registry, company.legal.registeredAddress].filter(Boolean)
       : [];
 
   return (

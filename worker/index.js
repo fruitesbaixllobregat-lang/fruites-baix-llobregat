@@ -6,7 +6,7 @@
  *
  * Variable en Cloudflare: PRODUCTOS_URL = dirección /exec del Apps Script.
  */
-const LOCALES = ["es", "ca", "fr", "en", "pl"];
+const LOCALES = ["es", "ca", "fr", "en", "pl", "it"];
 const FRESH_MS = 60_000;
 let memo = null; // { at, data } — última lectura buena de esta instancia
 export const resetMemo = () => void (memo = null);

@@ -156,9 +156,11 @@ export function Header() {
               {t("cta")} <ArrowRight />
             </WhatsAppLink>
             <div className="flex flex-col gap-3 text-ivory/80">
-              <a href={company.phone.href} className="inline-flex min-h-11 items-center gap-3 hover:text-ivory">
-                <PhoneIcon /> {company.phone.display}
-              </a>
+              {[company.phone, company.mobile].map((phone) => (
+                <a key={phone.href} href={phone.href} className="inline-flex min-h-11 items-center gap-3 hover:text-ivory">
+                  <PhoneIcon /> {phone.display}
+                </a>
+              ))}
               <a href={`mailto:${company.email}`} className="inline-flex min-h-11 items-center gap-3 break-all hover:text-ivory">
                 <MailIcon /> {company.email}
               </a>

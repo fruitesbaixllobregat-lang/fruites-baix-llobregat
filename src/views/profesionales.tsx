@@ -107,9 +107,11 @@ export default async function ProfessionalsPage({ params }: LocaleParams) {
           <Reveal delay={100} className="rounded-[1.75rem] border border-forest/15 bg-paper p-8 sm:p-12">
             <SectionHeading eyebrow={t("communication.eyebrow")} title={t("communication.title")} body={t("communication.body")} />
             <div className="mt-8 flex flex-col gap-2">
-              <a href={company.phone.href} className="inline-flex min-h-11 items-center gap-3 text-lg text-forest hover:underline">
-                <PhoneIcon className="size-5 text-ochre-ink" /> {company.phone.display}
-              </a>
+              {[company.phone, company.mobile].map((phone) => (
+                <a key={phone.href} href={phone.href} className="inline-flex min-h-11 items-center gap-3 text-lg text-forest hover:underline">
+                  <PhoneIcon className="size-5 text-ochre-ink" /> {phone.display}
+                </a>
+              ))}
               <a href={`mailto:${company.email}`} className="inline-flex min-h-11 items-center gap-3 break-all text-lg text-forest hover:underline">
                 <MailIcon className="size-5 shrink-0 text-ochre-ink" /> {company.email}
               </a>

@@ -55,9 +55,11 @@ export async function Footer() {
                   <span className="sr-only"> {tc("newWindow")}</span>
                 </span>
               </a>
-              <a href={company.phone.href} className="flex min-h-9 items-center gap-3 hover:text-ivory">
-                <PhoneIcon className="size-5 shrink-0 text-ochre" /> {company.phone.display}
-              </a>
+              {[company.phone, company.mobile].map((phone) => (
+                <a key={phone.href} href={phone.href} className="flex min-h-9 items-center gap-3 hover:text-ivory">
+                  <PhoneIcon className="size-5 shrink-0 text-ochre" /> {phone.display}
+                </a>
+              ))}
               <a href={`mailto:${company.email}`} className="flex min-h-9 items-center gap-3 break-all hover:text-ivory">
                 <MailIcon className="size-5 shrink-0 text-ochre" /> {company.email}
               </a>

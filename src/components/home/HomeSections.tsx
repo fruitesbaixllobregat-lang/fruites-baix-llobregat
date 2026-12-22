@@ -300,9 +300,11 @@ export function HomeContact() {
           </div>
         </Reveal>
         <Reveal className="flex flex-col justify-end gap-4 lg:col-span-5" delay={120}>
-          <ExternalButton href={company.phone.href} variant="outline" className="justify-start !rounded-2xl !py-5 text-lg">
-            <PhoneIcon className="size-5 text-ochre-ink" /> {company.phone.display}
-          </ExternalButton>
+          {[company.phone, company.mobile].map((phone) => (
+            <ExternalButton key={phone.href} href={phone.href} variant="outline" className="justify-start !rounded-2xl !py-5 text-lg">
+              <PhoneIcon className="size-5 text-ochre-ink" /> {phone.display}
+            </ExternalButton>
+          ))}
           <ExternalButton href={`mailto:${company.email}`} variant="outline" className="justify-start break-all !rounded-2xl !py-5 text-lg">
             <MailIcon className="size-5 shrink-0 text-ochre-ink" /> {company.email}
           </ExternalButton>
