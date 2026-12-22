@@ -25,3 +25,6 @@ export const CloseIcon = ({ className = "size-6" }: P) => (
 export const CheckIcon = ({ className = "size-5" }: P) => (
   <svg viewBox="0 0 24 24" className={className} {...base}><path d="m5 12 5 5 9-10" /></svg>
 );
+export const ChatIcon = ({ className = "size-5" }: P) => (
+  <svg viewBox="0 0 24 24" className={className} {...base}><path d="M4 20l1.4-4.2A8.2 8.2 0 1 1 8.6 19L4 20Z" /><path d="M9 10.5h6M9 13.5h4" /></svg>
+);

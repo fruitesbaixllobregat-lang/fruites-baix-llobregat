@@ -31,3 +31,8 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 coverage/
+
+# generado en cada build
+/public/_img/
+.wrangler/
+.dev.vars

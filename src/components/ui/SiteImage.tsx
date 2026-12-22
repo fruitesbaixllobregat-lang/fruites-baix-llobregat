@@ -10,11 +10,10 @@ type Props = {
   fill?: boolean;
   /** Texto alternativo explícito; por defecto, messages → images.<id>. Usar "" si es decorativa. */
   alt?: string;
-  quality?: number;
 };
 
 /** Imagen del registro centralizado (src/data/images.ts) con alt localizado. */
-export function SiteImage({ id, className, sizes, priority, fill = true, alt, quality = 75 }: Props) {
+export function SiteImage({ id, className, sizes, priority, fill = true, alt }: Props) {
   const t = useTranslations("images");
   const img = images[id];
   const altText = alt ?? t(id);
@@ -26,7 +25,6 @@ export function SiteImage({ id, className, sizes, priority, fill = true, alt, qu
         fill
         sizes={sizes}
         priority={priority}
-        quality={quality}
         className={`object-cover ${className ?? ""}`}
       />
     );
@@ -39,7 +37,6 @@ export function SiteImage({ id, className, sizes, priority, fill = true, alt, qu
       height={img.height}
       sizes={sizes}
       priority={priority}
-      quality={quality}
       className={className}
     />
   );

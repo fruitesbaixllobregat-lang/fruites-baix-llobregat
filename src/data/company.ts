@@ -22,6 +22,8 @@ export const company = {
     country: "ES",
   },
   phone: { display: "+34 933 350 096", href: "tel:+34933350096" },
+  /** Número de WhatsApp con prefijo y sin «+» ni espacios, p. ej. "34600111222". PENDIENTE de que lo dé la empresa. */
+  whatsapp: null as string | null,
   email: "info@fruitesbaixllobregat.com",
   /** Enlace funcional a Google Maps (búsqueda del pabellón E de Mercabarna). */
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercabarna%20Pabell%C3%B3n%20E%2C%2008040%20Barcelona",

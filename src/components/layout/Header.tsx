@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { company } from "@/data/company";
 import { Link, usePathname } from "@/i18n/navigation";
+import { WhatsAppLink } from "../contact/WhatsAppLink";
 import { buttonClass } from "../ui/Button";
 import { ArrowRight, CloseIcon, MailIcon, MenuIcon, PhoneIcon } from "../ui/Icons";
 import { LanguageMenu } from "./LanguageMenu";
@@ -13,6 +14,7 @@ import { navItems } from "./navItems";
 
 export function Header() {
   const t = useTranslations("nav");
+  const message = useTranslations("direct")("message.general");
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -104,9 +106,9 @@ export function Header() {
               <LanguageMenu />
             </div>
             <div className="hidden md:block">
-              <Link href="/profesionales" className={buttonClass("primary", "whitespace-nowrap !min-h-11 !px-5 !text-[0.88rem]")}>
+              <WhatsAppLink text={message} className={buttonClass("primary", "whitespace-nowrap !min-h-11 !px-5 !text-[0.88rem]")}>
                 {t("cta")}
-              </Link>
+              </WhatsAppLink>
             </div>
             <button
               ref={buttonRef}
@@ -150,9 +152,9 @@ export function Header() {
             </ol>
           </nav>
           <div className="mt-8 flex flex-col gap-6">
-            <Link href="/profesionales" onClick={() => setOpen(false)} className={buttonClass("accent", "w-full sm:w-auto sm:self-start")}>
+            <WhatsAppLink text={message} className={buttonClass("accent", "w-full sm:w-auto sm:self-start")}>
               {t("cta")} <ArrowRight />
-            </Link>
+            </WhatsAppLink>
             <div className="flex flex-col gap-3 text-ivory/80">
               <a href={company.phone.href} className="inline-flex min-h-11 items-center gap-3 hover:text-ivory">
                 <PhoneIcon /> {company.phone.display}

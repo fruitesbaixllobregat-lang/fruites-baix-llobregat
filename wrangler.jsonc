@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fruites-baix-llobregat",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-01",
+  // Conserva las variables puestas a mano en el panel de Cloudflare (PRODUCTOS_URL)
+  "keep_vars": true,
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/", "/api/*", "/foto/*"]
+  }
+}

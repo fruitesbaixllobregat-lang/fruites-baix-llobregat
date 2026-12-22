@@ -1,26 +1,20 @@
+import "@fontsource-variable/fraunces/opsz.css";
+import "@fontsource-variable/inter/wght.css";
 import "@/styles/globals.css";
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import type { ReactNode } from "react";
 import { Analytics } from "@/components/consent/Analytics";
 import { CookieBanner } from "@/components/consent/CookieBanner";
+import { ContactBar } from "@/components/contact/ContactBar";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { GA_ID, SITE_URL } from "@/config/site";
 import { type Locale, routing } from "@/i18n/routing";
 import { organizationGraph } from "@/lib/structured-data";
-
-const display = Fraunces({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-fraunces",
-  display: "swap",
-  axes: ["opsz"],
-});
-const sans = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter", display: "swap" });
 
 export const viewport: Viewport = {
   themeColor: "#f3efe5",
@@ -43,8 +37,8 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-/** Namespaces que necesitan los componentes de cliente (cabecera, formularios, cookies). */
-const CLIENT_NAMESPACES = ["nav", "forms", "consent", "images"] as const;
+/** Namespaces que necesitan los componentes de cliente (cabecera, productos del día, cookies). */
+const CLIENT_NAMESPACES = ["nav", "consent", "images", "today", "direct"] as const;
 
 export default async function LocaleLayout({ children, params }: { children: ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -56,7 +50,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const t = await getTranslations("meta");
 
   return (
-    <html lang={locale} className={`${display.variable} ${sans.variable}`}>
+    <html lang={locale}>
       <body className="flex min-h-screen flex-col">
         <NextIntlClientProvider locale={locale} messages={clientMessages}>
           <Header />
@@ -64,6 +58,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
             {children}
           </main>
           <Footer />
+          <ContactBar />
           {GA_ID && (
             <>
               <CookieBanner />

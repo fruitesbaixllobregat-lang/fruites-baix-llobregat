@@ -24,7 +24,7 @@
     },
     "contact": {
       "title": "Contact: Mercabarna, Pavilion E",
-      "description": "Contact the sales team at Fruites del Baix Llobregat, Mercabarna (Barcelona). Phone, email, location and enquiry form for buyers and suppliers."
+      "description": "Contact the sales team at Fruites del Baix Llobregat, Mercabarna (Barcelona). WhatsApp, phone, email and location."
     },
     "legalNotice": {
       "title": "Legal notice",
@@ -439,12 +439,12 @@
     "communication": {
       "eyebrow": "Sales contact",
       "title": "A direct line to our team.",
-      "body": "We prefer direct contact: phone, email and conversations at the market. If this is your first order, use the form and our sales team will get in touch."
+      "body": "We prefer direct contact: phone, WhatsApp and conversations at the market. If this is your first order, message us and we'll explain how we work."
     },
     "form": {
-      "eyebrow": "Buyer enquiry form",
+      "eyebrow": "Contact for buyers",
       "title": "Ask about availability.",
-      "body": "The more detail you give us, the better we can help. Fields marked * are required."
+      "body": "Tell us which product you need, how much and by when."
     }
   },
   "suppliers": {
@@ -489,7 +489,7 @@
       "steps": [
         {
           "title": "Introduce your produce",
-          "text": "Fill in the form with your product, origin, season and approximate volume."
+          "text": "Message us on WhatsApp or by email with your product, origin, season and approximate volume."
         },
         {
           "title": "We assess it",
@@ -500,12 +500,12 @@
           "text": "If there is a fit, we will contact you to learn more about your produce and discuss working together."
         }
       ],
-      "note": "We review every proposal with interest. Submitting the form does not create a purchase commitment for either party."
+      "note": "We review every proposal with interest. Contacting us does not create a purchase commitment for either party."
     },
     "form": {
-      "eyebrow": "Supplier form",
+      "eyebrow": "Contact for suppliers",
       "title": "Introduce your produce.",
-      "body": "Fields marked * are required."
+      "body": "Tell us what you grow, where it comes from and in what volume."
     }
   },
   "contact": {
@@ -528,80 +528,10 @@
       "load": "Load map",
       "iframeTitle": "Mercabarna location on Google Maps"
     },
-    "shortcuts": {
-      "title": "Already know what you need?",
-      "buyer": "Buyer enquiry form",
-      "supplier": "Grower and supplier form"
-    },
     "form": {
       "title": "Send us a message",
-      "body": "Fields marked * are required."
+      "body": "Choose whichever channel suits you best."
     }
-  },
-  "forms": {
-    "required": "required",
-    "optional": "optional",
-    "fields": {
-      "company": "Company",
-      "companyOrProducer": "Company or grower",
-      "name": "Name",
-      "contactName": "Contact name",
-      "email": "Email",
-      "phone": "Phone",
-      "country": "Country",
-      "countryRegion": "Country and region",
-      "buyerType": "Type of buyer",
-      "products": "Products of interest",
-      "productsOffered": "Products offered",
-      "origin": "Origin",
-      "season": "Season or harvest calendar",
-      "volume": "Approximate volume",
-      "volumeAvailable": "Approximate volume available",
-      "message": "Message",
-      "profile": "I'm getting in touch as"
-    },
-    "placeholders": {
-      "products": "E.g. artichokes, mandarins, melons…",
-      "productsOffered": "E.g. aubergines, peppers…",
-      "origin": "E.g. Almería, Baix Llobregat…",
-      "season": "E.g. November to March",
-      "volume": "E.g. 2 pallets per week",
-      "volumeAvailable": "E.g. 5 pallets a week at peak season",
-      "countryRegion": "E.g. Spain, Murcia"
-    },
-    "buyerTypes": {
-      "placeholder": "Select an option",
-      "wholesaler": "Wholesaler",
-      "distributor": "Distributor",
-      "supermarket": "Supermarket or grocery chain",
-      "foodCompany": "Food trading company",
-      "international": "International buyer",
-      "foodservice": "Foodservice or other trade buyer",
-      "other": "Other"
-    },
-    "profiles": {
-      "buyer": "Trade buyer",
-      "supplier": "Grower or supplier",
-      "other": "Other"
-    },
-    "privacy": "I have read and accept the <link>privacy policy</link>. My details will only be used to respond to this enquiry.",
-    "submit": "Send enquiry",
-    "submitting": "Sending…",
-    "success": {
-      "title": "Enquiry sent",
-      "body": "Thank you. We have received your message and our sales team will be in touch."
-    },
-    "errors": {
-      "summary": "Please check the highlighted fields.",
-      "required": "This field is required.",
-      "email": "Please enter a valid email address.",
-      "tooLong": "This text is too long.",
-      "privacy": "You must accept the privacy policy.",
-      "notConfigured": "Online enquiries are not active yet. Please email us at {email} or call {phone}.",
-      "rateLimited": "You have sent several enquiries in a row. Please wait a few minutes and try again.",
-      "generic": "Your enquiry could not be sent. Please try again or email us at {email}."
-    },
-    "honeypot": "Do not fill in this field"
   },
   "footer": {
     "description": "Wholesale fruit and vegetables at Mercabarna, Barcelona. Selected produce for professional buyers in Spain and abroad.",
@@ -662,7 +592,7 @@
         },
         {
           "title": "Data we process",
-          "body": "The details you provide in our contact, buyer and supplier forms: name, company, email, phone (optional), country and any commercial information you choose to include. Please do not include data that is not needed for your enquiry."
+          "body": "The details you give us when you contact us by WhatsApp, phone or email: name, company, phone, email and any commercial information you choose to include. This website has no forms or user accounts."
         },
         {
           "title": "Purpose",
@@ -670,7 +600,7 @@
         },
         {
           "title": "Legal basis",
-          "body": "Your consent when submitting the form and, where applicable, taking steps at your request prior to entering into a contract (Art. 6(1)(a) and 6(1)(b) GDPR)."
+          "body": "Your consent when you contact us and, where applicable, taking steps at your request prior to entering into a contract (Art. 6(1)(a) and 6(1)(b) GDPR)."
         },
         {
           "title": "Retention",
@@ -678,7 +608,7 @@
         },
         {
           "title": "Recipients and processors",
-          "body": "We do not share your data with third parties unless required by law. To run the website and send form submissions we use technology providers (web hosting and email service) acting as data processors with appropriate safeguards."
+          "body": "We do not share your data with third parties unless required by law. We use technology providers (web hosting and email) acting as data processors. If you message us on WhatsApp, that service also processes your data under its own privacy policy."
         },
         {
           "title": "Your rights",
@@ -686,7 +616,7 @@
         },
         {
           "title": "Security",
-          "body": "We apply reasonable technical and organisational measures to protect data, such as encrypted transmission (HTTPS) and data minimisation. Form messages are not stored in any website database."
+          "body": "We apply reasonable technical and organisational measures to protect data, such as encrypted transmission (HTTPS). The website does not store personal data in any database."
         }
       ]
     },
@@ -743,5 +673,26 @@
     "title": "This page doesn't exist.",
     "body": "The address may have changed. You can go back to the home page or browse our products.",
     "home": "Back to home"
+  },
+  "today": {
+    "eyebrow": "From the market",
+    "updated": "Updated {date}",
+    "titleToday": "Available today",
+    "titleLast": "Latest arrivals",
+    "body": "Our produce changes every day. Message us and we'll confirm price and quantity.",
+    "ask": "Ask for price",
+    "askLong": "Ask for the price on WhatsApp",
+    "all": "See all {count} products",
+    "message": "Hello, I'd like to ask about the price of: {product}"
+  },
+  "direct": {
+    "body": "Our sales team replies directly. WhatsApp is the quickest way to reach us.",
+    "write": "Message us on WhatsApp",
+    "call": "Call",
+    "message": {
+      "general": "Hello, I'm writing from your website. I'd like to check availability of:",
+      "buyer": "Hello, I'm writing from your website. I'd like to buy.\nProduct:\nQuantity:\nNeeded by:",
+      "supplier": "Hello, I'm writing from your website. I'm a grower/supplier.\nProduct:\nOrigin:\nApproximate volume:"
+    }
   }
 }

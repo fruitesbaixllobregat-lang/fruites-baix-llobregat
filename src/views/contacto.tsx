@@ -1,13 +1,12 @@
 import { getTranslations } from "next-intl/server";
 import { MapEmbed } from "@/components/contact/MapEmbed";
-import { LeadForm } from "@/components/forms/LeadForm";
+import { ContactPanel } from "@/components/contact/ContactPanel";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { ArrowRight, MailIcon, PhoneIcon, PinIcon } from "@/components/ui/Icons";
+import { MailIcon, PhoneIcon, PinIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Reveal";
 import { company, stallsLabel } from "@/data/company";
-import { Link } from "@/i18n/navigation";
 import { type LocaleParams, resolveLocale } from "@/lib/page";
 import { buildMetadata } from "@/lib/seo";
 
@@ -88,26 +87,11 @@ export default async function ContactPage({ params }: LocaleParams) {
                 }}
               />
             </Reveal>
-            <Reveal delay={120} className="rounded-[1.5rem] border border-forest/15 p-7">
-              <h2 className="text-2xl text-forest">{t("shortcuts.title")}</h2>
-              <ul className="mt-4 space-y-1">
-                <li>
-                  <Link href={{ pathname: "/profesionales", hash: "formulario" }} className="inline-flex min-h-11 items-center gap-2 font-medium text-forest">
-                    <span className="link-underline">{t("shortcuts.buyer")}</span> <ArrowRight />
-                  </Link>
-                </li>
-                <li>
-                  <Link href={{ pathname: "/proveedores", hash: "formulario" }} className="inline-flex min-h-11 items-center gap-2 font-medium text-forest">
-                    <span className="link-underline">{t("shortcuts.supplier")}</span> <ArrowRight />
-                  </Link>
-                </li>
-              </ul>
-            </Reveal>
           </div>
           <div className="lg:col-span-7">
             <h2 className="text-3xl text-forest sm:text-4xl">{t("form.title")}</h2>
             <p className="mb-8 mt-3 text-stone">{t("form.body")}</p>
-            <LeadForm type="contact" />
+            <ContactPanel type="general" />
           </div>
         </Container>
       </section>

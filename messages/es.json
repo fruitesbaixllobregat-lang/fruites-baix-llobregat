@@ -24,7 +24,7 @@
     },
     "contact": {
       "title": "Contacto: Mercabarna, pabellón E",
-      "description": "Contacta con el equipo comercial de Fruites del Baix Llobregat en Mercabarna (Barcelona). Teléfono, email, ubicación y formulario para compradores y proveedores."
+      "description": "Contacta con el equipo comercial de Fruites del Baix Llobregat en Mercabarna (Barcelona). WhatsApp, teléfono, email y ubicación."
     },
     "legalNotice": {
       "title": "Aviso legal",
@@ -439,12 +439,12 @@
     "communication": {
       "eyebrow": "Comunicación comercial",
       "title": "Un interlocutor directo.",
-      "body": "Preferimos el trato directo: teléfono, email y conversación en el mercado. Si es tu primera compra, utiliza el formulario y nuestro equipo comercial se pondrá en contacto contigo."
+      "body": "Preferimos el trato directo: teléfono, WhatsApp y conversación en el mercado. Si es tu primera compra, escríbenos y te explicamos cómo trabajamos."
     },
     "form": {
-      "eyebrow": "Formulario para compradores",
+      "eyebrow": "Contacto para compradores",
       "title": "Solicita información o disponibilidad.",
-      "body": "Cuantos más detalles nos des, mejor podremos responderte. Los campos marcados con * son obligatorios."
+      "body": "Dinos qué producto buscas, en qué cantidad y para cuándo."
     }
   },
   "suppliers": {
@@ -489,7 +489,7 @@
       "steps": [
         {
           "title": "Preséntanos tu producto",
-          "text": "Completa el formulario con tu producto, origen, campaña y volumen aproximado."
+          "text": "Escríbenos por WhatsApp o email con tu producto, origen, campaña y volumen aproximado."
         },
         {
           "title": "Lo valoramos",
@@ -500,12 +500,12 @@
           "text": "Si hay encaje, te contactamos para conocer mejor tu producto y hablar de cómo trabajar juntos."
         }
       ],
-      "note": "Revisamos con interés cada propuesta. Enviar el formulario no implica un compromiso de compra por ninguna de las partes."
+      "note": "Revisamos con interés cada propuesta. Contactar con nosotros no implica un compromiso de compra por ninguna de las partes."
     },
     "form": {
-      "eyebrow": "Formulario para proveedores",
+      "eyebrow": "Contacto para proveedores",
       "title": "Preséntanos tu producto.",
-      "body": "Los campos marcados con * son obligatorios."
+      "body": "Cuéntanos qué produces, de dónde es y qué volumen manejas."
     }
   },
   "contact": {
@@ -528,80 +528,10 @@
       "load": "Cargar mapa",
       "iframeTitle": "Ubicación de Mercabarna en Google Maps"
     },
-    "shortcuts": {
-      "title": "¿Ya sabes lo que buscas?",
-      "buyer": "Formulario para compradores",
-      "supplier": "Formulario para productores y proveedores"
-    },
     "form": {
       "title": "Escríbenos",
-      "body": "Los campos marcados con * son obligatorios."
+      "body": "Elige el canal que te vaya mejor."
     }
-  },
-  "forms": {
-    "required": "obligatorio",
-    "optional": "opcional",
-    "fields": {
-      "company": "Empresa",
-      "companyOrProducer": "Empresa o productor",
-      "name": "Nombre",
-      "contactName": "Nombre de contacto",
-      "email": "Email",
-      "phone": "Teléfono",
-      "country": "País",
-      "countryRegion": "País y región",
-      "buyerType": "Tipo de comprador",
-      "products": "Productos de interés",
-      "productsOffered": "Productos ofrecidos",
-      "origin": "Origen",
-      "season": "Temporada o calendario de campaña",
-      "volume": "Volumen orientativo",
-      "volumeAvailable": "Volumen aproximado disponible",
-      "message": "Mensaje",
-      "profile": "Me pongo en contacto como"
-    },
-    "placeholders": {
-      "products": "Ej.: alcachofa, mandarina, melón…",
-      "productsOffered": "Ej.: berenjena, pimiento…",
-      "origin": "Ej.: Almería, Baix Llobregat…",
-      "season": "Ej.: de noviembre a marzo",
-      "volume": "Ej.: 2 palés por semana",
-      "volumeAvailable": "Ej.: 5 palés semanales en plena campaña",
-      "countryRegion": "Ej.: España, Murcia"
-    },
-    "buyerTypes": {
-      "placeholder": "Selecciona una opción",
-      "wholesaler": "Mayorista",
-      "distributor": "Distribuidor",
-      "supermarket": "Supermercado o cadena de alimentación",
-      "foodCompany": "Empresa de comercialización alimentaria",
-      "international": "Comprador internacional",
-      "foodservice": "Restauración u otro profesional",
-      "other": "Otro"
-    },
-    "profiles": {
-      "buyer": "Comprador profesional",
-      "supplier": "Productor o proveedor",
-      "other": "Otro motivo"
-    },
-    "privacy": "He leído y acepto la <link>política de privacidad</link>. Mis datos se usarán únicamente para responder a esta solicitud.",
-    "submit": "Enviar solicitud",
-    "submitting": "Enviando…",
-    "success": {
-      "title": "Solicitud enviada",
-      "body": "Gracias. Hemos recibido tu mensaje y nuestro equipo comercial se pondrá en contacto contigo."
-    },
-    "errors": {
-      "summary": "Revisa los campos marcados.",
-      "required": "Este campo es obligatorio.",
-      "email": "Introduce un email válido.",
-      "tooLong": "El texto es demasiado largo.",
-      "privacy": "Debes aceptar la política de privacidad.",
-      "notConfigured": "El envío de formularios aún no está activo. Escríbenos a {email} o llámanos al {phone}.",
-      "rateLimited": "Has enviado varias solicitudes seguidas. Espera unos minutos e inténtalo de nuevo.",
-      "generic": "No se ha podido enviar la solicitud. Inténtalo de nuevo o escríbenos a {email}."
-    },
-    "honeypot": "No rellenes este campo"
   },
   "footer": {
     "description": "Comercio mayorista de frutas y hortalizas en Mercabarna. Producto seleccionado para compradores profesionales, nacionales e internacionales.",
@@ -662,7 +592,7 @@
         },
         {
           "title": "Datos que tratamos",
-          "body": "Los datos que nos facilitas en los formularios de contacto, de compradores y de proveedores: nombre, empresa, email, teléfono (opcional), país y la información comercial que decidas incluir. Te pedimos que no incluyas datos que no sean necesarios para tu consulta."
+          "body": "Los datos que nos facilitas al contactarnos por WhatsApp, teléfono o email: nombre, empresa, teléfono, email y la información comercial que decidas incluir. Esta web no tiene formularios ni registro de usuarios."
         },
         {
           "title": "Finalidad",
@@ -670,7 +600,7 @@
         },
         {
           "title": "Base jurídica",
-          "body": "Tu consentimiento al enviar el formulario y, cuando corresponda, la aplicación de medidas precontractuales a petición tuya (art. 6.1.a y 6.1.b del RGPD)."
+          "body": "Tu consentimiento al ponerte en contacto con nosotros y, cuando corresponda, la aplicación de medidas precontractuales a petición tuya (art. 6.1.a y 6.1.b del RGPD)."
         },
         {
           "title": "Conservación",
@@ -678,7 +608,7 @@
         },
         {
           "title": "Destinatarios y encargados",
-          "body": "No cedemos tus datos a terceros salvo obligación legal. Para el funcionamiento de la web y el envío de los formularios utilizamos proveedores tecnológicos (alojamiento web y servicio de correo electrónico) que actúan como encargados del tratamiento con las garantías adecuadas."
+          "body": "No cedemos tus datos a terceros salvo obligación legal. Utilizamos proveedores tecnológicos (alojamiento web y correo electrónico) que actúan como encargados del tratamiento. Si nos escribes por WhatsApp, ese servicio trata además tus datos según su propia política de privacidad."
         },
         {
           "title": "Tus derechos",
@@ -686,7 +616,7 @@
         },
         {
           "title": "Seguridad",
-          "body": "Aplicamos medidas técnicas y organizativas razonables para proteger los datos, como la transmisión cifrada (HTTPS) y la minimización de los datos recogidos. Los formularios no almacenan los mensajes en ninguna base de datos de la web."
+          "body": "Aplicamos medidas técnicas y organizativas razonables para proteger los datos, como la transmisión cifrada (HTTPS). La web no guarda datos personales en ninguna base de datos."
         }
       ]
     },
@@ -743,5 +673,26 @@
     "title": "Esta página no existe.",
     "body": "Es posible que la dirección haya cambiado. Puedes volver al inicio o consultar nuestros productos.",
     "home": "Volver al inicio"
+  },
+  "today": {
+    "eyebrow": "Del mercado",
+    "updated": "Actualizado el {date}",
+    "titleToday": "Disponible hoy",
+    "titleLast": "Últimas entradas",
+    "body": "El género cambia cada día. Escríbenos y te confirmamos precio y cantidad.",
+    "ask": "Consultar precio",
+    "askLong": "Consultar precio por WhatsApp",
+    "all": "Ver los {count} productos",
+    "message": "Hola, quería consultar el precio de: {product}"
+  },
+  "direct": {
+    "body": "Te contesta directamente el equipo comercial. Lo más rápido es el WhatsApp.",
+    "write": "Escribir por WhatsApp",
+    "call": "Llamar",
+    "message": {
+      "general": "Hola, os escribo desde la web. Quería consultar disponibilidad de:",
+      "buyer": "Hola, os escribo desde la web. Quiero comprar.\nProducto:\nCantidad:\nPara cuándo:",
+      "supplier": "Hola, os escribo desde la web. Soy productor/proveedor.\nProducto:\nOrigen:\nVolumen aproximado:"
+    }
   }
 }

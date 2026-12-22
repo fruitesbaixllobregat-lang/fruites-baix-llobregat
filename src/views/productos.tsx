@@ -1,11 +1,13 @@
 import { getTranslations } from "next-intl/server";
+import { WhatsAppLink } from "@/components/contact/WhatsAppLink";
 import { PageHero } from "@/components/layout/PageHero";
-import { ButtonLink } from "@/components/ui/Button";
+import { ButtonLink, buttonClass } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SiteImage } from "@/components/ui/SiteImage";
+import { TodayProducts } from "@/components/products/TodayProducts";
 import { categories, featuredProducts, visibleProducts } from "@/data/products";
 import { type LocaleParams, resolveLocale } from "@/lib/page";
 import { buildMetadata } from "@/lib/seo";
@@ -18,6 +20,7 @@ export default async function ProductsPage({ params }: LocaleParams) {
   const locale = await resolveLocale(params);
   const t = await getTranslations("products");
   const tn = await getTranslations("nav");
+  const tt = await getTranslations("today");
   const tc = await getTranslations("common");
   const others = visibleProducts.filter((p) => !p.featured);
 
@@ -34,6 +37,8 @@ export default async function ProductsPage({ params }: LocaleParams) {
       >
         <ButtonLink href="/profesionales">{tc("checkAvailability")}</ButtonLink>
       </PageHero>
+
+      <TodayProducts variant="page" />
 
       {/* Aviso de surtido */}
       <Container>
@@ -76,10 +81,10 @@ export default async function ProductsPage({ params }: LocaleParams) {
                     </div>
                   </dl>
                   <div className="mt-8">
-                    <ButtonLink href={{ pathname: "/profesionales", query: { product: t(`items.${p.id}.name`) }, hash: "formulario" }}>
+                    <WhatsAppLink text={tt("message", { product: t(`items.${p.id}.name`) })} className={buttonClass("primary")}>
                       {t("askCta")}
                       <span className="sr-only">: {t(`items.${p.id}.name`)}</span>
-                    </ButtonLink>
+                    </WhatsAppLink>
                   </div>
                 </Reveal>
               </article>

@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { LeadForm } from "@/components/forms/LeadForm";
+import { ContactPanel } from "@/components/contact/ContactPanel";
 import { PageHero } from "@/components/layout/PageHero";
 import { buttonClass } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
@@ -34,7 +34,7 @@ export default async function SuppliersPage({ params }: LocaleParams) {
         lead={t("hero.lead")}
         image="farmer"
       >
-        <a href="#formulario" className={buttonClass("primary")}>
+        <a href="#contactar" className={buttonClass("primary")}>
           {tc("iAmSupplier")}
         </a>
       </PageHero>
@@ -88,14 +88,14 @@ export default async function SuppliersPage({ params }: LocaleParams) {
         </Container>
       </section>
 
-      {/* Formulario */}
-      <section id="formulario" className="scroll-mt-24 bg-ivory-deep py-16 lg:py-28">
+      {/* Contacto directo */}
+      <section id="contactar" className="scroll-mt-24 bg-ivory-deep py-16 lg:py-28">
         <Container className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-4">
             <SectionHeading eyebrow={t("form.eyebrow")} title={t("form.title")} body={t("form.body")} />
           </Reveal>
           <div className="lg:col-span-8">
-            <LeadForm type="supplier" />
+            <ContactPanel type="supplier" />
           </div>
         </Container>
       </section>

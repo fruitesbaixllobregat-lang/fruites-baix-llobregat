@@ -3,6 +3,8 @@ import { company } from "@/data/company";
 import { type AppPathname, locales } from "@/i18n/routing";
 import { absoluteUrl, languageAlternates } from "@/lib/seo";
 
+export const dynamic = "force-static";
+
 /** Sitemap multilingüe: cada URL con sus alternativas hreflang. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: { href: AppPathname; priority: number }[] = [

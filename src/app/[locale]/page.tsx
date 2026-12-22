@@ -10,6 +10,7 @@ import {
   HomeProducers,
   HomeSuppliersInvite,
 } from "@/components/home/HomeSections";
+import { TodayProducts } from "@/components/products/TodayProducts";
 import { type LocaleParams, resolveLocale } from "@/lib/page";
 import { buildMetadata } from "@/lib/seo";
 
@@ -22,6 +23,7 @@ export default async function HomePage({ params }: LocaleParams) {
   return (
     <>
       <HomeHero />
+      <TodayProducts variant="home" />
       <HomeIntro />
       <HomeFeatured />
       <HomeOrigin />

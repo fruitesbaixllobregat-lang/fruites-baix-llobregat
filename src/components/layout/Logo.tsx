@@ -9,6 +9,7 @@ export function Logo({ variant = "horizontal", className = "" }: { variant?: "ho
   if (variant === "stacked") {
     return (
       <Image
+        unoptimized
         src="/brand/logo-full.png"
         alt="Fruites del Baix Llobregat, S.L."
         width={825}
@@ -20,8 +21,9 @@ export function Logo({ variant = "horizontal", className = "" }: { variant?: "ho
   }
   return (
     <span className={`flex items-center gap-3 ${className}`}>
-      <Image src="/brand/logo-symbol.png" alt="" width={129} height={168} sizes="40px" className="h-10 w-auto" priority />
+      <Image unoptimized src="/brand/logo-symbol.png" alt="" width={129} height={168} sizes="40px" className="h-10 w-auto" priority />
       <Image
+        unoptimized
         src="/brand/logo-wordmark.png"
         alt="Fruites del Baix Llobregat, S.L."
         width={801}

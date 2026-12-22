@@ -18,7 +18,7 @@ export function HomeHero() {
   return (
     <section className="relative isolate overflow-hidden bg-forest-deep text-ivory">
       <div className="absolute inset-0 -z-10">
-        <SiteImage id="mandarinTree" priority quality={70} sizes="100vw" className="hero-image" />
+        <SiteImage id="mandarinTree" priority sizes="100vw" className="hero-image" />
         <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-forest-deep/95 via-forest-deep/70 to-forest-deep/20" />
         <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest-deep/80 via-transparent to-transparent" />
       </div>

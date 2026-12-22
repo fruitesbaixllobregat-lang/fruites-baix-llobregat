@@ -37,12 +37,11 @@ Datos y decisiones que hay que **pedir o confirmar con Fruites del Baix Llobrega
 - [ ] ¿Hay certificaciones, marcas o mercados de exportación que se quieran (y puedan) acreditar? No se ha publicado ninguno.
 - [ ] Idiomas en los que el equipo comercial puede atender (para indicarlo en contacto).
 
-## 4. Formularios
+## 4. Contacto y productos del día
 
-- [ ] **Direcciones de destino** de cada formulario (compradores, proveedores, general).
-- [ ] Autorización para crear la cuenta del proveedor de correo (Resend u otro) y verificar el dominio de envío.
-- [ ] Variables en Vercel: `RESEND_API_KEY`, `FORMS_FROM_EMAIL`, `FORMS_TO_EMAIL` (+ opcionales).
-- [ ] Prueba real de envío de los 3 formularios en los 5 idiomas tras configurarlo.
+- [ ] **Número de WhatsApp** (`company.whatsapp`)
+- [ ] Google Sheet instalado con la cuenta de la empresa y `PRODUCTOS_URL` en Cloudflare
+- [ ] Prueba real: cambiar un producto y subir una foto desde el móvil
 
 ## 5. Identidad visual
 
@@ -58,21 +57,8 @@ Las 21 fotografías actuales son **provisionales**, procedentes del CDN de Unspl
 - [ ] Planificar **sesión fotográfica propia**: puestos en Mercabarna, producto real (alcachofa, mandarina, melón, berenjena), cajas y palés, equipo (con consentimiento), proveedores en origen.
 - [ ] La foto de la ficha AGEM de la empresa (puestos) no se ha usado por su baja resolución (270×170 px).
 
-## 7. Dominio, GitHub y Vercel
+## 7. Publicación
 
-- [ ] Confirmar **propiedad y acceso** al dominio `fruitesbaixllobregat.com` (no respondía al revisarlo) y quién gestiona el DNS y el correo.
-- [x] Repositorio creado en GitHub: `guillermomunozbcn-art/fruites-baix-llobregat` (público).
-- [ ] Conectar el repositorio a un proyecto de Vercel (producción = `main`, previews en PR).
-- [ ] Conectar el dominio **sin modificar MX/SPF/DKIM/DMARC**.
-- [ ] `NEXT_PUBLIC_SITE_URL` = dominio definitivo; `NEXT_PUBLIC_ALLOW_INDEXING=true` solo en Production.
-- [ ] Verificar el dominio en Google Search Console y Bing Webmaster Tools y enviar el sitemap.
-- [ ] (Opcional) GA4: crear propiedad, `NEXT_PUBLIC_GA_ID`, marcar `generate_lead` como evento clave.
-- [ ] Si había web anterior con URLs indexadas, definir redirecciones 301.
-
-## 8. Verificaciones finales tras desplegar
-
-- [ ] Las 45 URLs responden 200 y el selector de idioma conserva la página.
-- [ ] `https://<dominio>/robots.txt` permite rastreo y enlaza el sitemap.
-- [ ] Las URLs `*.vercel.app` devuelven `X-Robots-Tag: noindex`.
-- [ ] Rich Results Test sin errores; PageSpeed Insights móvil revisado.
-- [ ] Envío real de formularios recibido en el buzón correcto.
+- [ ] Pasos 9, 10 y 11 del README (Cloudflare, dominio y entrega)
+- [ ] Las páginas responden en los 5 idiomas y el selector conserva la página
+- [ ] `robots.txt` permite el rastreo y el sitemap está enviado a Google
