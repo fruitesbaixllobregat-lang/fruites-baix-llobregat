@@ -34,14 +34,14 @@ const copy = {
         "rows": [
           ["Melanzana nera", "Zucchina"],
           ["Cetriolo", "Francese · Mini · Olandese"],
-          ["Peperone", "Lamuyo rosso · Lamuyo verde · California"],
+          ["Peperone", "Lamuyo rosso · Lamuyo verde · California rosso · California verde · California giallo"],
           ["Pomodoro", "A pera · A grappolo · Tondo"]
         ]
       },
       {
         "name": "Carciofo verde",
         "rows": [
-          ["Calibro", "Leggermente superiore alla media"],
+          ["Calibro", "Grosso"],
           ["Mercato", "Francia"]
         ]
       },
@@ -49,7 +49,7 @@ const copy = {
         "name": "Mandarini di Huelva",
         "rows": [
           ["Marchi", "Tartessos · 7 Sabores del Atlántico"],
-          ["Clementine e arance", "Sempre con foglie"]
+          ["Clementine e arance", "Con foglie"]
         ]
       }
     ]
@@ -77,14 +77,14 @@ const copy = {
         "rows": [
           ["Berenjena negra", "Calabacín"],
           ["Pepino", "Francés · Mini · Holandés"],
-          ["Pimiento", "Lamuyo rojo · Lamuyo verde · California"],
+          ["Pimiento", "Lamuyo rojo · Lamuyo verde · California rojo · California verde · California amarillo"],
           ["Tomate", "Pera · Rama · Bola"]
         ]
       },
       {
         "name": "Alcachofa verde",
         "rows": [
-          ["Calibre", "Algo mayor de lo habitual"],
+          ["Calibre", "Gordo"],
           ["Destino", "Mercado francés"]
         ]
       },
@@ -92,7 +92,7 @@ const copy = {
         "name": "Mandarinas de Huelva",
         "rows": [
           ["Marcas", "Tartessos · 7 Sabores del Atlántico"],
-          ["Clementina y naranja", "Siempre con hoja"]
+          ["Clementina y naranja", "Hoja"]
         ]
       }
     ]
@@ -120,14 +120,14 @@ const copy = {
         "rows": [
           ["Albergínia negra", "Carbassó"],
           ["Cogombre", "Francès · Mini · Holandès"],
-          ["Pebrot", "Lamuyo vermell · Lamuyo verd · California"],
+          ["Pebrot", "Lamuyo vermell · Lamuyo verd · California vermell · California verd · California groc"],
           ["Tomàquet", "Pera · De branca · Bola"]
         ]
       },
       {
         "name": "Carxofa verda",
         "rows": [
-          ["Calibre", "Una mica més gran de l’habitual"],
+          ["Calibre", "Gros"],
           ["Destinació", "Mercat francès"]
         ]
       },
@@ -135,7 +135,7 @@ const copy = {
         "name": "Mandarines de Huelva",
         "rows": [
           ["Marques", "Tartessos · 7 Sabores del Atlántico"],
-          ["Clementina i taronja", "Sempre amb fulla"]
+          ["Clementina i taronja", "Fulla"]
         ]
       }
     ]
@@ -163,14 +163,14 @@ const copy = {
         "rows": [
           ["Black aubergine", "Courgette"],
           ["Cucumber", "French · Mini · Dutch"],
-          ["Pepper", "Red Lamuyo · Green Lamuyo · California"],
+          ["Pepper", "Red Lamuyo · Green Lamuyo · Red California · Green California · Yellow California"],
           ["Tomato", "Plum · Vine · Round"]
         ]
       },
       {
         "name": "Green artichokes",
         "rows": [
-          ["Size", "Slightly larger than usual"],
+          ["Size", "Large"],
           ["Market", "France"]
         ]
       },
@@ -178,7 +178,7 @@ const copy = {
         "name": "Mandarins from Huelva",
         "rows": [
           ["Brands", "Tartessos · 7 Sabores del Atlántico"],
-          ["Clementines and oranges", "Always with leaves attached"]
+          ["Clementines and oranges", "With leaves"]
         ]
       }
     ]
@@ -206,14 +206,14 @@ const copy = {
         "rows": [
           ["Aubergine noire", "Courgette"],
           ["Concombre", "Français · Mini · Hollandais"],
-          ["Poivron", "Lamuyo rouge · Lamuyo vert · California"],
+          ["Poivron", "Lamuyo rouge · Lamuyo vert · California rouge · California vert · California jaune"],
           ["Tomate", "Poire · En grappe · Ronde"]
         ]
       },
       {
         "name": "Artichauts verts",
         "rows": [
-          ["Calibre", "Légèrement supérieur à la normale"],
+          ["Calibre", "Gros"],
           ["Marché", "France"]
         ]
       },
@@ -221,7 +221,7 @@ const copy = {
         "name": "Mandarines de Huelva",
         "rows": [
           ["Marques", "Tartessos · 7 Sabores del Atlántico"],
-          ["Clémentines et oranges", "Toujours avec feuilles"]
+          ["Clémentines et oranges", "Avec feuilles"]
         ]
       }
     ]
@@ -249,14 +249,14 @@ const copy = {
         "rows": [
           ["Czarny bakłażan", "Cukinia"],
           ["Ogórek", "Francuski · Mini · Holenderski"],
-          ["Papryka", "Lamuyo czerwona · Lamuyo zielona · California"],
+          ["Papryka", "Lamuyo czerwona · Lamuyo zielona · California czerwona · California zielona · California żółta"],
           ["Pomidor", "Gruszkowy · Gałązkowy · Okrągły"]
         ]
       },
       {
         "name": "Zielone karczochy",
         "rows": [
-          ["Kaliber", "Nieco większy niż zwykle"],
+          ["Kaliber", "Duży"],
           ["Rynek", "Francja"]
         ]
       },
@@ -264,7 +264,7 @@ const copy = {
         "name": "Mandarynki z Huelvy",
         "rows": [
           ["Marki", "Tartessos · 7 Sabores del Atlántico"],
-          ["Klementynki i pomarańcze", "Zawsze z liśćmi"]
+          ["Klementynki i pomarańcze", "Z liśćmi"]
         ]
       }
     ]
