@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarine",
         "tag": "Agrumes",
-        "description": "Nos oranges et mandarines, y compris les clémentines, viennent de Huelva. Nous les proposons principalement avec feuilles.",
+        "description": "Oranges et mandarines de Huelva. Nos clémentines et nos oranges sont toujours proposées avec feuilles.",
         "season": "Automne – hiver"
       },
       "melon": {
@@ -650,11 +650,11 @@
     "heroMarket": "Étal de marché proposant une grande variété de fruits et légumes frais",
     "mandarinTree": "Mandarinier chargé de fruits mûrs au verger",
     "artichokes": "Caisse d’artichauts verts",
-    "melon": "Melon coupé en deux sur fond vert",
+    "melon": "Melons Doña Ramoncita",
     "eggplant": "Aubergines noires ovales",
     "mandarins": "Mandarines avec des feuilles vertes",
-    "citrusPile": "Tas de mandarines et d'oranges",
-    "watermelon": "Pastèque entière et une tranche coupée",
+    "citrusPile": "Oranges avec feuilles",
+    "watermelon": "pastèques Doña Ramoncita",
     "peppers": "Poivrons rouges, orange et verts",
     "vegetableStall": "Étal de légumes avec courgettes, poivrons et choux",
     "vegetableBaskets": "Paniers de brocolis, haricots verts, courgettes et carottes",

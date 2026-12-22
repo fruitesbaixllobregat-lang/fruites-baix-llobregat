@@ -61,9 +61,11 @@ export default async function ContactPage({ params }: LocaleParams) {
                 <div>
                   <dt className="text-xs uppercase tracking-[0.2em] text-ochre">{tc("phone")}</dt>
                   <dd className="mt-1">
-                    <a href={company.phone.href} className="inline-flex min-h-11 items-center gap-3 text-lg hover:underline">
-                      <PhoneIcon className="size-5 text-ochre" /> {company.phone.display}
-                    </a>
+                    {[company.phone, company.mobile].map((phone) => (
+                      <a key={phone.href} href={phone.href} className="inline-flex min-h-11 items-center gap-3 text-lg hover:underline">
+                        <PhoneIcon className="size-5 text-ochre" /> {phone.display}
+                      </a>
+                    ))}
                   </dd>
                 </div>
                 <div>

@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarina",
         "tag": "Cítricos",
-        "description": "La naranja y la mandarina, incluida la clementina, proceden de Huelva. Las trabajamos principalmente con hoja.",
+        "description": "Naranjas y mandarinas de Huelva. Las clementinas y las naranjas se sirven siempre con hoja.",
         "season": "Otoño – invierno"
       },
       "melon": {
@@ -650,11 +650,11 @@
     "heroMarket": "Puesto de mercado con gran variedad de frutas y hortalizas frescas",
     "mandarinTree": "Mandarino cargado de fruta madura en el campo",
     "artichokes": "Caja de alcachofas verdes",
-    "melon": "Melón partido por la mitad sobre fondo verde",
+    "melon": "Melón Doña Ramoncita",
     "eggplant": "Berenjenas negras de forma ovalada",
     "mandarins": "Mandarinas con hojas verdes",
-    "citrusPile": "Montón de mandarinas y naranjas",
-    "watermelon": "Sandía entera y una porción cortada",
+    "citrusPile": "Naranjas con hoja",
+    "watermelon": "sandía Doña Ramoncita",
     "peppers": "Pimientos rojos, naranjas y verdes",
     "vegetableStall": "Puesto de hortalizas con calabacines, pimientos y coles",
     "vegetableBaskets": "Cestas con brócoli, judías verdes, calabacines y zanahorias",

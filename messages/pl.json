@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarynka",
         "tag": "Cytrusy",
-        "description": "Nasze pomarańcze i mandarynki, w tym klementynki, pochodzą z Huelvy. Oferujemy je głównie z liśćmi.",
+        "description": "Pomarańcze i mandarynki z regionu Huelva. Klementynki i pomarańcze zawsze oferujemy z liśćmi.",
         "season": "Jesień – zima"
       },
       "melon": {
@@ -650,11 +650,11 @@
     "heroMarket": "Stoisko targowe z dużym wyborem świeżych owoców i warzyw",
     "mandarinTree": "Drzewo mandarynkowe pełne dojrzałych owoców w sadzie",
     "artichokes": "Skrzynka zielonych karczochów",
-    "melon": "Przekrojony melon na zielonym tle",
+    "melon": "Melony Doña Ramoncita",
     "eggplant": "Owalne czarne bakłażany",
     "mandarins": "Mandarynki z zielonymi liśćmi",
-    "citrusPile": "Stos mandarynek i pomarańczy",
-    "watermelon": "Cały arbuz i pokrojony kawałek",
+    "citrusPile": "Pomarańcze z liśćmi",
+    "watermelon": "arbuzy Doña Ramoncita",
     "peppers": "Czerwona, pomarańczowa i zielona papryka",
     "vegetableStall": "Stoisko z warzywami: cukinie, papryka i kapusta",
     "vegetableBaskets": "Kosze z brokułami, fasolką szparagową, cukiniami i marchwią",

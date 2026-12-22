@@ -1,8 +1,8 @@
-// Comprueba que los 5 archivos de traducción tienen exactamente las mismas claves que es.json
+// Comprueba que los 6 archivos de traducción tienen exactamente las mismas claves que es.json
 // y que ningún valor está vacío. Uso: npm run check:i18n
 import { readFileSync } from "node:fs";
 
-const locales = ["es", "ca", "fr", "en", "pl"];
+const locales = ["es", "ca", "fr", "en", "pl", "it"];
 const load = (l) => JSON.parse(readFileSync(new URL(`../messages/${l}.json`, import.meta.url), "utf8"));
 const flatten = (obj, prefix = "") =>
   Object.entries(obj).flatMap(([k, v]) => {

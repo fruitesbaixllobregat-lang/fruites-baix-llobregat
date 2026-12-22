@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarin",
         "tag": "Citrus",
-        "description": "Our oranges and mandarins, including clementines, come from Huelva. We mainly supply them with leaves attached.",
+        "description": "Oranges and mandarins from Huelva. Our clementines and oranges always come with leaves attached.",
         "season": "Autumn – winter"
       },
       "melon": {
@@ -650,11 +650,11 @@
     "heroMarket": "Market stall with a wide variety of fresh fruit and vegetables",
     "mandarinTree": "Mandarin tree laden with ripe fruit in the orchard",
     "artichokes": "Crate of green artichokes",
-    "melon": "Melon cut in half on a green background",
+    "melon": "Melons Doña Ramoncita",
     "eggplant": "Oval black aubergines",
     "mandarins": "Mandarins with green leaves",
-    "citrusPile": "Pile of mandarins and oranges",
-    "watermelon": "Whole watermelon and a cut slice",
+    "citrusPile": "Oranges with leaves",
+    "watermelon": "watermelons Doña Ramoncita",
     "peppers": "Red, orange and green peppers",
     "vegetableStall": "Vegetable stall with courgettes, peppers and cabbages",
     "vegetableBaskets": "Baskets of broccoli, green beans, courgettes and carrots",
