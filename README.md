@@ -158,7 +158,7 @@ Search Console / Bing: preferible verificación por **DNS (TXT)** del dominio; d
 
 ## 10. Conectar el dominio
 
-`fruitesbaixllobregat.com` figura en directorios públicos como web de la empresa: confirmar quién lo gestiona antes de comprar otro.
+El correo de la empresa usa `fruitesdelbaixllobregat.com` (con «del»). En directorios públicos figura otro, `fruitesbaixllobregat.com` (sin «del»). Confirmar cuál es suyo y quién lo gestiona antes de comprar otro.
 
 1. Añadir el dominio a Cloudflare. ⚠️ Antes de cambiar los nameservers, comprobar que se han copiado **todos** los registros, sobre todo los de correo (MX, SPF, DKIM, DMARC).
 2. Worker → Settings → Domains & Routes → añadir el dominio.

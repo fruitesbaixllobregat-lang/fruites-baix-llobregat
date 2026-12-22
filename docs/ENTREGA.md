@@ -4,11 +4,11 @@ Se hace con la empresa delante, desde un ordenador. Todo queda a su nombre desde
 
 ## Antes de ir: que te pasen
 
-- [ ] Número de WhatsApp de ventas
+- [x] Número de WhatsApp de ventas: 687 548 240
 - [ ] NIF, datos del Registro Mercantil y domicilio social
-- [ ] Confirmación de teléfono (933 350 096), correo (info@fruitesbaixllobregat.com) y puestos (5007, 5037, 5038)
+- [ ] Confirmación de teléfono (933 350 096), correo (info@fruitesdelbaixllobregat.com) y puestos (5007, 5037, 5038)
 - [ ] Logo en SVG, AI o PDF
-- [ ] Quién gestiona `fruitesbaixllobregat.com` (buscar la factura anual o preguntar al informático)
+- [ ] Quién gestiona `fruitesdelbaixllobregat.com` (buscar la factura anual o preguntar al informático)
 - [ ] Una cuenta de Google de la empresa, con acceso ese día (contraseña y móvil a mano)
 
 Los datos van en `src/data/company.ts`. Conviene dejarlos puestos antes de ir.
@@ -50,7 +50,7 @@ Web Fruites del Baix Llobregat/
 
 1. Añadir el dominio a Cloudflare. ⚠️ Antes de cambiar los nameservers, comparar los registros uno a uno con los del proveedor actual, sobre todo MX, SPF, DKIM y DMARC. **Si falta alguno, dejan de recibir correo.**
 2. Worker → Settings → Domains & Routes → añadir `www` y el dominio sin `www`.
-3. Variables de build: `NEXT_PUBLIC_SITE_URL=https://www.fruitesbaixllobregat.com` y `NEXT_PUBLIC_ALLOW_INDEXING=true`. Volver a publicar.
+3. Variables de build: `NEXT_PUBLIC_SITE_URL=https://www.fruitesdelbaixllobregat.com` y `NEXT_PUBLIC_ALLOW_INDEXING=true`. Volver a publicar.
 4. Desactivar la dirección `*.workers.dev`.
 
 El cambio de dominio puede tardar unas horas. Si no se sabe quién lo gestiona, la web se queda en la dirección provisional y este paso se hace otro día.

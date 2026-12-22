@@ -11,7 +11,7 @@ Datos y decisiones que hay que **pedir o confirmar con Fruites del Baix Llobrega
 | Ubicación | Mercabarna, pabellón E, 08040 Barcelona | Ficha AGEM | Confirmar |
 | Puestos | 5007, 5037 y 5038 | Ficha AGEM | Confirmar números vigentes |
 | Teléfono | +34 933 350 096 | Ficha AGEM | Confirmar que es el comercial |
-| Email | info@fruitesbaixllobregat.com | Ficha AGEM | Confirmar que está operativo (el dominio no respondía en web) |
+| Email | info@fruitesdelbaixllobregat.com | Facilitado el 22/12/2026 | Enviar un correo de prueba |
 | Horarios | — | — | No se publican. Indicar si se quieren mostrar |
 | Redes sociales | — | — | Facilitar URLs si existen |
 | Enlace Google Maps | Búsqueda "Mercabarna Pabellón E" | — | Opcional: facilitar ficha de Google Business Profile si existe |
@@ -39,7 +39,7 @@ Datos y decisiones que hay que **pedir o confirmar con Fruites del Baix Llobrega
 
 ## 4. Contacto y productos del día
 
-- [ ] **Número de WhatsApp** (`company.whatsapp`)
+- [x] **Número de WhatsApp** (`company.whatsapp`)
 - [ ] Google Sheet instalado con la cuenta de la empresa y `PRODUCTOS_URL` en Cloudflare
 - [ ] Prueba real: cambiar un producto y subir una foto desde el móvil
 
