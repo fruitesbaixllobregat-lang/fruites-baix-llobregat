@@ -35,7 +35,7 @@ export type Product = {
 };
 
 export const products: Product[] = [
-  { id: "cucumber", category: "vegetables", image: "vegetableBaskets", featured: false, visible: true },
+  { id: "cucumber", category: "vegetables", image: "cucumber", featured: false, visible: true },
   { id: "tomato", category: "vegetables", image: "tomatoes", featured: false, visible: true },
   { id: "watermelon", category: "melons", image: "watermelon", featured: false, visible: true },
   { id: "orange", category: "citrus", image: "citrusPile", featured: false, visible: true },

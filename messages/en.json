@@ -691,7 +691,8 @@
     "farmer": "Farmer working in a cultivated field",
     "cropRows": "Rows of crops in a farm field",
     "zucchini": "Box of green courgettes",
-    "whiteZucchini": "Box of white courgettes"
+    "whiteZucchini": "Box of white courgettes",
+    "cucumber": "Cucumbers in blue cardboard boxes"
   },
   "notFound": {
     "title": "This page doesn't exist.",

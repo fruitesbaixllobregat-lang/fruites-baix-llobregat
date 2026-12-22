@@ -691,7 +691,8 @@
     "farmer": "Agricultrice au travail dans un champ cultivé",
     "cropRows": "Rangs de culture dans un champ agricole",
     "zucchini": "Colis de courgettes vertes",
-    "whiteZucchini": "Colis de courgettes blanches"
+    "whiteZucchini": "Colis de courgettes blanches",
+    "cucumber": "Concombres en colis de carton bleu"
   },
   "notFound": {
     "title": "Cette page n'existe pas.",
