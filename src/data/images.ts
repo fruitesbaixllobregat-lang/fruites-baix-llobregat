@@ -48,12 +48,16 @@ function img(src: string, width: number, height: number, unsplashId: string): Si
   };
 }
 
+function generated(src: string): SiteImage {
+  return { src, width: 883, height: 883, source: "OpenAI", sourceUrl: src, author: null, license: "Imagen ilustrativa generada con IA", status: "final" };
+}
+
 export const images = {
   heroMarket: img("/images/hero/mercado-frutas-hortalizas.webp", 2400, 1600, "1488459716781-31db52582fe9"),
   mandarinTree: img("/images/hero/mandarino-campo.webp", 2000, 1333, "1597714026720-8f74c62310ba"),
-  artichokes: img("/images/products/alcachofas-caja.webp", 1600, 1042, "1518735869015-566a18eae4be"),
+  artichokes: generated("/images/products/alcachofas-caja.webp"),
   melon: img("/images/products/melon.webp", 1600, 2133, "1571575173700-afb9492e6a50"),
-  eggplant: img("/images/products/berenjena.webp", 1600, 1200, "1615484477201-9f4953340fab"),
+  eggplant: generated("/images/products/berenjena.webp"),
   mandarins: img("/images/products/mandarinas.webp", 1600, 2400, "1547514701-42782101795e"),
   citrusPile: img("/images/products/citricos-pila.webp", 1600, 2133, "1611080626919-7cf5a9dbab5b"),
   watermelon: img("/images/products/sandia.webp", 1600, 1600, "1587049352846-4a222e784d38"),

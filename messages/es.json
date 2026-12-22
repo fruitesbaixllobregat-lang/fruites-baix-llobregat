@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarina",
         "tag": "Cítricos",
-        "description": "Producto especialmente importante en nuestra campaña 2026. Trabajamos distintos orígenes y momentos de campaña para dar continuidad a nuestros clientes.",
+        "description": "La naranja y la mandarina, incluida la clementina, proceden de Huelva. Las trabajamos principalmente con hoja.",
         "season": "Otoño – invierno"
       },
       "melon": {
@@ -649,9 +649,9 @@
   "images": {
     "heroMarket": "Puesto de mercado con gran variedad de frutas y hortalizas frescas",
     "mandarinTree": "Mandarino cargado de fruta madura en el campo",
-    "artichokes": "Caja de alcachofas frescas con sus tallos",
+    "artichokes": "Caja de alcachofas verdes",
     "melon": "Melón partido por la mitad sobre fondo verde",
-    "eggplant": "Berenjena morada brillante",
+    "eggplant": "Berenjenas negras de forma ovalada",
     "mandarins": "Mandarinas con hojas verdes",
     "citrusPile": "Montón de mandarinas y naranjas",
     "watermelon": "Sandía entera y una porción cortada",

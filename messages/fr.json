@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarine",
         "tag": "Agrumes",
-        "description": "Un produit particulièrement important pour notre campagne 2026. Nous travaillons plusieurs origines et périodes de récolte pour assurer la continuité à nos clients.",
+        "description": "Nos oranges et mandarines, y compris les clémentines, viennent de Huelva. Nous les proposons principalement avec feuilles.",
         "season": "Automne – hiver"
       },
       "melon": {
@@ -649,9 +649,9 @@
   "images": {
     "heroMarket": "Étal de marché proposant une grande variété de fruits et légumes frais",
     "mandarinTree": "Mandarinier chargé de fruits mûrs au verger",
-    "artichokes": "Caisse d'artichauts frais avec leurs tiges",
+    "artichokes": "Caisse d’artichauts verts",
     "melon": "Melon coupé en deux sur fond vert",
-    "eggplant": "Aubergine violette brillante",
+    "eggplant": "Aubergines noires ovales",
     "mandarins": "Mandarines avec des feuilles vertes",
     "citrusPile": "Tas de mandarines et d'oranges",
     "watermelon": "Pastèque entière et une tranche coupée",
