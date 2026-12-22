@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarin",
         "tag": "Citrus",
-        "description": "A particularly important product in our 2026 season. We work with different growing areas and harvest windows to give our customers continuity.",
+        "description": "Our oranges and mandarins, including clementines, come from Huelva. We mainly supply them with leaves attached.",
         "season": "Autumn – winter"
       },
       "melon": {
@@ -649,9 +649,9 @@
   "images": {
     "heroMarket": "Market stall with a wide variety of fresh fruit and vegetables",
     "mandarinTree": "Mandarin tree laden with ripe fruit in the orchard",
-    "artichokes": "Crate of fresh artichokes with their stems",
+    "artichokes": "Crate of green artichokes",
     "melon": "Melon cut in half on a green background",
-    "eggplant": "Glossy purple aubergine",
+    "eggplant": "Oval black aubergines",
     "mandarins": "Mandarins with green leaves",
     "citrusPile": "Pile of mandarins and oranges",
     "watermelon": "Whole watermelon and a cut slice",

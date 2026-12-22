@@ -7,9 +7,9 @@ export const isTrialHost = (host: string) => host === "localhost" || /\.(vercel\
 const p = (nombre: string, origen = "", nota = "") => ({ nombre, origen, nota, foto: null });
 export const demoProducts = [
   p("Alcachofa", "El Prat"),
-  p("Mandarina", "Valencia", "Con hoja"),
+  p("Mandarina", "Huelva", "Con hoja"),
   p("Calçots", "Valls", "Manojos de 25"),
-  p("Naranja", "Valencia"),
+  p("Naranja", "Huelva"),
   p("Pimiento", "Almería"),
   p("Berenjena", "Almería"),
   p("Tomate", "Almería"),

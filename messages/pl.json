@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarynka",
         "tag": "Cytrusy",
-        "description": "Produkt szczególnie ważny w naszej kampanii 2026. Pracujemy z różnymi regionami i okresami zbiorów, aby zapewnić klientom ciągłość dostaw.",
+        "description": "Nasze pomarańcze i mandarynki, w tym klementynki, pochodzą z Huelvy. Oferujemy je głównie z liśćmi.",
         "season": "Jesień – zima"
       },
       "melon": {
@@ -649,9 +649,9 @@
   "images": {
     "heroMarket": "Stoisko targowe z dużym wyborem świeżych owoców i warzyw",
     "mandarinTree": "Drzewo mandarynkowe pełne dojrzałych owoców w sadzie",
-    "artichokes": "Skrzynka świeżych karczochów z łodygami",
+    "artichokes": "Skrzynka zielonych karczochów",
     "melon": "Przekrojony melon na zielonym tle",
-    "eggplant": "Lśniący fioletowy bakłażan",
+    "eggplant": "Owalne czarne bakłażany",
     "mandarins": "Mandarynki z zielonymi liśćmi",
     "citrusPile": "Stos mandarynek i pomarańczy",
     "watermelon": "Cały arbuz i pokrojony kawałek",
