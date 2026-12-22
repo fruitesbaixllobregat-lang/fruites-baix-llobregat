@@ -683,7 +683,8 @@
     "ask": "Consultar preu",
     "askLong": "Consultar preu per WhatsApp",
     "all": "Veure els {count} productes",
-    "message": "Hola, volia consultar el preu de: {product}"
+    "message": "Hola, volia consultar el preu de: {product}",
+    "demo": "Exemple: aquí sortiran els vostres productes"
   },
   "direct": {
     "body": "Et contesta directament l'equip comercial. El més ràpid és el WhatsApp.",

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
+import { demoProducts, isTrialHost } from "@/data/demo";
 import { images } from "@/data/images";
 import { describe } from "@/data/library";
 import type { Locale } from "@/i18n/routing";
@@ -13,7 +14,7 @@ import { Eyebrow } from "../ui/Eyebrow";
 import { ChatIcon } from "../ui/Icons";
 
 type Item = { nombre: string; origen: string; nota: string; foto: string | null };
-type Data = { actualizado: string | null; productos: Item[] };
+type Data = { actualizado: string | null; productos: Item[]; demo?: boolean };
 
 const HOME_LIMIT = 8;
 const day = (d: Date) => d.toLocaleDateString("en-CA", { timeZone: "Europe/Madrid" });
@@ -25,18 +26,22 @@ const day = (d: Date) => d.toLocaleDateString("en-CA", { timeZone: "Europe/Madri
 export function TodayProducts({ variant }: { variant: "home" | "page" }) {
   const t = useTranslations("today");
   const locale = useLocale() as Locale;
-  const [data, setData] = useState<Data | null | "error">(null);
+  const [data, setData] = useState<Data | null>(null);
 
   useEffect(() => {
     const ctrl = new AbortController();
     fetch("/api/productos", { signal: ctrl.signal })
       .then((r) => (r.ok ? (r.json() as Promise<Data>) : Promise.reject(new Error(String(r.status)))))
-      .then(setData)
-      .catch(() => !ctrl.signal.aborted && setData("error"));
+      .catch((): Data => ({ actualizado: null, productos: [] }))
+      .then((d) => {
+        if (ctrl.signal.aborted) return;
+        const demo = d.productos.length === 0 && isTrialHost(window.location.hostname);
+        setData(demo ? { actualizado: new Date().toISOString(), productos: demoProducts, demo } : d);
+      });
     return () => ctrl.abort();
   }, []);
 
-  if (data === "error" || (data && data.productos.length === 0)) return null;
+  if (data?.productos.length === 0) return null;
 
   const updated = data?.actualizado ? new Date(data.actualizado) : null;
   const isToday = updated ? day(updated) === day(new Date()) : false;
@@ -49,7 +54,9 @@ export function TodayProducts({ variant }: { variant: "home" | "page" }) {
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div>
             <Eyebrow>
-              {updated
+              {data?.demo
+                ? t("demo")
+                : updated
                 ? t("updated", { date: updated.toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Madrid" }) })
                 : t("eyebrow")}
             </Eyebrow>

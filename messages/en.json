@@ -683,7 +683,8 @@
     "ask": "Ask for price",
     "askLong": "Ask for the price on WhatsApp",
     "all": "See all {count} products",
-    "message": "Hello, I'd like to ask about the price of: {product}"
+    "message": "Hello, I'd like to ask about the price of: {product}",
+    "demo": "Example: your products will appear here"
   },
   "direct": {
     "body": "Our sales team replies directly. WhatsApp is the quickest way to reach us.",

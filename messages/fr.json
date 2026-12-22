@@ -683,7 +683,8 @@
     "ask": "Demander le prix",
     "askLong": "Demander le prix par WhatsApp",
     "all": "Voir les {count} produits",
-    "message": "Bonjour, je souhaite connaître le prix de : {product}"
+    "message": "Bonjour, je souhaite connaître le prix de : {product}",
+    "demo": "Exemple : vos produits s'afficheront ici"
   },
   "direct": {
     "body": "Notre équipe commerciale vous répond directement. Le plus rapide est WhatsApp.",

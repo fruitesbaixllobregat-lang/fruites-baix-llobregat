@@ -11,6 +11,8 @@ Web corporativa multilingüe (ES · CA · FR · EN · PL) de **Fruites del Baix 
 
 ---
 
+**Guías:** [entrega paso a paso](docs/ENTREGA.md) · [una página para la empresa](docs/GUIA-CLIENTE.md) · [fotos por hacer](docs/FOTOS.md) · [datos por confirmar](docs/CHECKLIST-PUBLICACION.md)
+
 ## 1. Ejecutar en local
 
 Requisitos: **Node.js ≥ 20.9** (recomendado 22, ver `.nvmrc`) y npm.
@@ -130,11 +132,12 @@ Cuando los textos legales estén revisados, pon `legal.reviewed: true`: las pág
 
 Instalación: instrucciones al principio de `apps-script/Codigo.gs`. La dirección `/exec` se pone en Cloudflare como `PRODUCTOS_URL`.
 
-- **Publicar:** escribir el producto en la hoja «Productos» y marcar «Disponible». La web tarda uno o dos minutos en reflejarlo.
-- **Foto propia:** subirla a la carpeta «Fotos web» de Drive con el nombre del producto (`calçots.jpg`).
+- **Publicar:** marcar la casilla del producto en la hoja «Productos». La web tarda uno o dos minutos en reflejarlo.
+- **Foto propia:** subirla a la carpeta «1. Fotos web» de Drive con el nombre del producto (`calçots.jpg`).
 - **Orden de fotos:** la de Drive → la de la biblioteca (`src/data/library.ts`) → ficha con la inicial.
 - El título dice «Disponible hoy» solo si la hoja se ha tocado hoy; si no, «Últimas entradas» con la fecha.
-- Sin productos, o si Google falla, el bloque desaparece y el resto de la web sigue igual.
+- En direcciones provisionales sin hoja conectada salen productos de ejemplo, rotulados «Ejemplo».
+- Con el dominio definitivo, sin productos o si Google falla, el bloque desaparece y el resto de la web sigue igual.
 
 ## 8. Analítica, consentimiento y buscadores
 

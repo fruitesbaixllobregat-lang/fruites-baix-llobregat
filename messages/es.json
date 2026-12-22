@@ -683,7 +683,8 @@
     "ask": "Consultar precio",
     "askLong": "Consultar precio por WhatsApp",
     "all": "Ver los {count} productos",
-    "message": "Hola, quería consultar el precio de: {product}"
+    "message": "Hola, quería consultar el precio de: {product}",
+    "demo": "Ejemplo: aquí saldrán vuestros productos"
   },
   "direct": {
     "body": "Te contesta directamente el equipo comercial. Lo más rápido es el WhatsApp.",

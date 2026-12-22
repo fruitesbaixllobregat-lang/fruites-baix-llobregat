@@ -683,7 +683,8 @@
     "ask": "Zapytaj o cenę",
     "askLong": "Zapytaj o cenę przez WhatsApp",
     "all": "Zobacz wszystkie produkty ({count})",
-    "message": "Dzień dobry, chcę zapytać o cenę: {product}"
+    "message": "Dzień dobry, chcę zapytać o cenę: {product}",
+    "demo": "Przykład: tutaj pojawią się Wasze produkty"
   },
   "direct": {
     "body": "Odpowiada bezpośrednio nasz dział handlowy. Najszybciej przez WhatsApp.",

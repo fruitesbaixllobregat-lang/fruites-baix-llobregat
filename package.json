@@ -14,7 +14,7 @@
     "predev": "node scripts/build-images.mjs",
     "preview": "wrangler dev",
     "deploy": "wrangler deploy",
-    "test": "node --test worker/index.test.mjs"
+    "test": "node --test worker/index.test.mjs apps-script/Codigo.test.mjs src/data/library.test.ts"
   },
   "engines": {
     "node": ">=20.9.0"
