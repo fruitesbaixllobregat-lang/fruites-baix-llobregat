@@ -5,6 +5,10 @@
   "compatibility_date": "2026-10-01",
   // Conserva las variables puestas a mano en el panel de Cloudflare (PRODUCTOS_URL)
   "keep_vars": true,
+  "routes": [
+    { "pattern": "www.fruitesdelbaixllobregat.es", "custom_domain": true },
+    { "pattern": "fruitesdelbaixllobregat.es", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
