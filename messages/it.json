@@ -82,11 +82,11 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Ortofrutta all’ingrosso · Mercabarna",
-      "title": "Tre generazioni, un solo mestiere.",
-      "subtitle": "Dal 1995 commercializziamo frutta e verdura a Mercabarna. Lavoriamo al fianco degli agricoltori per valorizzare ogni raccolto e trovare un acquirente per ogni partita.",
+      "eyebrow": "Tre generazioni, un solo mestiere.",
+      "title": "Frutta e verdura all’ingrosso.",
+      "subtitle": "A Mercabarna selezioniamo i prodotti dei nostri agricoltori e prepariamo ordini a casse e pallet per grossisti, distributori e supermercati.",
       "ctaPrimary": "Vedi i prodotti",
-      "ctaSecondary": "Contattaci",
+      "ctaSecondary": "Listino di oggi su WhatsApp",
       "facts": {
         "since": "Attivi dal 1995",
         "location": "Mercabarna · Padiglione E",
@@ -147,7 +147,7 @@
     "mercabarna": {
       "eyebrow": "A Mercabarna",
       "title": "Nel cuore del mercato di Barcellona.",
-      "body": "Ci trovi nel padiglione E di Mercabarna, ai posteggi 5007, 5037 e 5038.",
+      "body": "Oltre ai tre posteggi nel padiglione E di Mercabarna, disponiamo di un magazzino separato.",
       "pickupTitle": "Come ritirare la merce",
       "pickup": "I clienti organizzano il ritiro presso i nostri posteggi con mezzi propri o un trasportatore di fiducia, anche per le spedizioni internazionali.",
       "cta": "Come arrivare"
@@ -191,7 +191,7 @@
     "mercabarna": {
       "eyebrow": "A Mercabarna",
       "title": "Padiglione E, posteggi 5007, 5037 e 5038.",
-      "body": "Mercabarna riunisce produttori, grossisti e acquirenti. Qui riceviamo la merce e organizziamo i ritiri."
+      "body": "Mercabarna riunisce produttori, grossisti e acquirenti. Qui riceviamo la merce e organizziamo i ritiri. Oltre ai tre posteggi nel padiglione E di Mercabarna, disponiamo di un magazzino separato."
     },
     "howWeWork": {
       "eyebrow": "Come lavoriamo",
@@ -273,10 +273,6 @@
     "askCta": "Verifica disponibilità",
     "jumpTo": "Vai alla famiglia",
     "categories": {
-      "seasonal": {
-        "name": "Frutta di stagione",
-        "description": "Frutta a nocciolo, pomacee e altre varietà secondo il raccolto."
-      },
       "citrus": {
         "name": "Agrumi",
         "description": "Mandarini e arance di Huelva con foglie, soprattutto in autunno e inverno."
@@ -358,12 +354,6 @@
         "tag": "Meloni e angurie",
         "description": "Nere e striate senza semi.",
         "season": "Primavera – estate"
-      },
-      "seasonal": {
-        "name": "Frutta di stagione",
-        "tag": "Frutta di stagione",
-        "description": "Chiedici le origini e i formati della campagna in corso.",
-        "season": "Secondo origine e stagione"
       }
     },
     "cta": {
@@ -699,7 +689,9 @@
     "eggplantFlower": "Fiore di melanzana",
     "retailShelves": "Reparto ortofrutta di un supermercato",
     "farmer": "Agricoltrice al lavoro nei campi",
-    "cropRows": "Filari in un campo coltivato"
+    "cropRows": "Filari in un campo coltivato",
+    "zucchini": "Cassetta di zucchine verdi",
+    "whiteZucchini": "Cassetta di zucchine bianche"
   },
   "notFound": {
     "title": "Questa pagina non esiste.",

@@ -82,11 +82,11 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Mayoristas de frutas y hortalizas · Mercabarna",
-      "title": "Tres generaciones, un mismo oficio.",
-      "subtitle": "Desde 1995 comercializamos frutas y hortalizas en Mercabarna. Trabajamos junto a los agricultores para defender el valor de cada cosecha y encontrar comprador para cada partida.",
+      "eyebrow": "Tres generaciones, un mismo oficio.",
+      "title": "Frutas y hortalizas al por mayor.",
+      "subtitle": "En Mercabarna seleccionamos el género de nuestros agricultores y preparamos pedidos por cajas y palés para mayoristas, distribuidores y supermercados.",
       "ctaPrimary": "Ver productos",
-      "ctaSecondary": "Contactar",
+      "ctaSecondary": "Precios de hoy por WhatsApp",
       "facts": {
         "since": "Trayectoria desde 1995",
         "location": "Mercabarna · Pabellón E",
@@ -147,7 +147,7 @@
     "mercabarna": {
       "eyebrow": "Presencia en Mercabarna",
       "title": "En el corazón del abastecimiento alimentario de Barcelona.",
-      "body": "Nuestros puestos están en el pabellón E de Mercabarna, uno de los grandes mercados mayoristas de alimentación de Europa. Allí recibimos el producto de nuestros proveedores y allí lo retiran nuestros clientes.",
+      "body": "Además de las tres paradas del pabellón E de Mercabarna, contamos con un almacén independiente.",
       "pickupTitle": "Cómo funciona la recogida",
       "pickup": "Los compradores retiran la mercancía en nuestros puestos con su propio vehículo, transportista o camión contratado. También los compradores internacionales organizan su transporte desde Mercabarna.",
       "cta": "Cómo llegar"
@@ -191,7 +191,7 @@
     "mercabarna": {
       "eyebrow": "Presencia en Mercabarna",
       "title": "Pabellón E, puestos 5007, 5037 y 5038.",
-      "body": "Mercabarna reúne a buena parte del comercio mayorista alimentario de Cataluña y es punto de encuentro de compradores de toda España y de otros países. Estar allí nos permite tratar directamente con proveedores y clientes cada día."
+      "body": "Mercabarna reúne a buena parte del comercio mayorista alimentario de Cataluña y es punto de encuentro de compradores de toda España y de otros países. Estar allí nos permite tratar directamente con proveedores y clientes cada día. Además de las tres paradas del pabellón E de Mercabarna, contamos con un almacén independiente."
     },
     "howWeWork": {
       "eyebrow": "Forma de trabajar",
@@ -273,10 +273,6 @@
     "askCta": "Consultar disponibilidad",
     "jumpTo": "Ir a la familia",
     "categories": {
-      "seasonal": {
-        "name": "Frutas de temporada",
-        "description": "Fruta de hueso, de pepita y otras frutas que entran y salen del surtido según la campaña."
-      },
       "citrus": {
         "name": "Cítricos",
         "description": "Mandarinas, naranjas y otros cítricos, con especial protagonismo en otoño e invierno."
@@ -358,12 +354,6 @@
         "tag": "Melones y sandías",
         "description": "Negra y rayada sin pepitas.",
         "season": "Primavera – verano"
-      },
-      "seasonal": {
-        "name": "Fruta de temporada",
-        "tag": "Frutas de temporada",
-        "description": "Consulta los orígenes y formatos de la campaña en curso.",
-        "season": "Según origen y campaña"
       }
     },
     "cta": {
@@ -699,7 +689,9 @@
     "eggplantFlower": "Flor de la planta de berenjena en el cultivo",
     "retailShelves": "Lineal de frutas y hortalizas en un supermercado",
     "farmer": "Agricultora trabajando en un campo de cultivo",
-    "cropRows": "Hileras de cultivo en un campo agrícola"
+    "cropRows": "Hileras de cultivo en un campo agrícola",
+    "zucchini": "Caja de calabacines verdes",
+    "whiteZucchini": "Caja de calabacines blancos"
   },
   "notFound": {
     "title": "Esta página no existe.",

@@ -53,6 +53,9 @@ function generated(src: string): SiteImage {
 }
 
 export const images = {
+  whiteZucchini: { ...generated("/images/products/caja-calabacin-blanco.webp"), width: 1672, height: 941 },
+  zucchini: { ...generated("/images/products/caja-calabacin-verde.webp"), width: 1586, height: 992 },
+
   heroMarket: img("/images/hero/mercado-frutas-hortalizas.webp", 2400, 1600, "1488459716781-31db52582fe9"),
   mandarinTree: img("/images/hero/mandarino-campo.webp", 2000, 1333, "1597714026720-8f74c62310ba"),
   artichokes: generated("/images/products/alcachofas-caja.webp"),

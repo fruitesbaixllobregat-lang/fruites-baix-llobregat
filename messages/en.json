@@ -82,11 +82,11 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Fruit and vegetable wholesalers · Mercabarna",
-      "title": "Three generations in the same trade.",
-      "subtitle": "We’ve marketed fresh fruit and vegetables at Mercabarna since 1995. We work alongside growers to protect the value of each harvest and find a buyer for every lot.",
+      "eyebrow": "Three generations in the same trade.",
+      "title": "Wholesale fruit and vegetables.",
+      "subtitle": "At Mercabarna, we select fresh produce from our growers and prepare orders by the box or pallet for wholesalers, distributors and supermarkets.",
       "ctaPrimary": "View products",
-      "ctaSecondary": "Contact us",
+      "ctaSecondary": "Today’s prices on WhatsApp",
       "facts": {
         "since": "In the trade since 1995",
         "location": "Mercabarna · Pavilion E",
@@ -147,7 +147,7 @@
     "mercabarna": {
       "eyebrow": "Based at Mercabarna",
       "title": "At the heart of Barcelona's food supply.",
-      "body": "Our stands are in Pavilion E of Mercabarna, one of Europe's major wholesale food markets. This is where we receive produce from our suppliers and where our customers collect it.",
+      "body": "In addition to our three stands in Pavilion E at Mercabarna, we have a separate warehouse.",
       "pickupTitle": "How collection works",
       "pickup": "Buyers collect their goods from our stands using their own vehicles, hauliers or hired trucks. International buyers also arrange their own transport from Mercabarna.",
       "cta": "Getting here"
@@ -191,7 +191,7 @@
     "mercabarna": {
       "eyebrow": "Based at Mercabarna",
       "title": "Pavilion E, stands 5007, 5037 and 5038.",
-      "body": "Mercabarna brings together much of Catalonia's wholesale food trade and is a meeting point for buyers from across Spain and abroad. Being there means we deal directly with suppliers and customers every day."
+      "body": "Mercabarna brings together much of Catalonia's wholesale food trade and is a meeting point for buyers from across Spain and abroad. Being there means we deal directly with suppliers and customers every day. In addition to our three stands in Pavilion E at Mercabarna, we have a separate warehouse."
     },
     "howWeWork": {
       "eyebrow": "How we work",
@@ -273,10 +273,6 @@
     "askCta": "Check availability",
     "jumpTo": "Go to group",
     "categories": {
-      "seasonal": {
-        "name": "Seasonal fruit",
-        "description": "Stone fruit, pome fruit and other fruit that come in and out of our range as the season progresses."
-      },
       "citrus": {
         "name": "Citrus",
         "description": "Mandarins, oranges and other citrus fruit, especially important in autumn and winter."
@@ -358,12 +354,6 @@
         "tag": "Melons and watermelons",
         "description": "Black watermelons and seedless striped watermelons.",
         "season": "Spring – summer"
-      },
-      "seasonal": {
-        "name": "Seasonal fruit",
-        "tag": "Seasonal fruit",
-        "description": "Ask about origins and pack sizes for the current season.",
-        "season": "Depends on origin and season"
       }
     },
     "cta": {
@@ -699,7 +689,9 @@
     "eggplantFlower": "Aubergine plant in flower in the field",
     "retailShelves": "Fruit and vegetable display in a supermarket",
     "farmer": "Farmer working in a cultivated field",
-    "cropRows": "Rows of crops in a farm field"
+    "cropRows": "Rows of crops in a farm field",
+    "zucchini": "Box of green courgettes",
+    "whiteZucchini": "Box of white courgettes"
   },
   "notFound": {
     "title": "This page doesn't exist.",

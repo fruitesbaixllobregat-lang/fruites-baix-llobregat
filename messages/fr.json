@@ -82,11 +82,11 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Grossistes en fruits et légumes · Mercabarna",
-      "title": "Trois générations, un même métier.",
-      "subtitle": "Depuis 1995, nous commercialisons des fruits et légumes à Mercabarna. Aux côtés des producteurs, nous défendons la valeur de chaque récolte et trouvons un débouché pour chaque lot.",
+      "eyebrow": "Trois générations, un même métier.",
+      "title": "Fruits et légumes en gros.",
+      "subtitle": "À Mercabarna, nous sélectionnons les fruits et légumes de nos producteurs et préparons les commandes des grossistes, distributeurs et supermarchés au colis ou à la palette.",
       "ctaPrimary": "Voir les produits",
-      "ctaSecondary": "Nous contacter",
+      "ctaSecondary": "Tarif du jour sur WhatsApp",
       "facts": {
         "since": "Dans le métier depuis 1995",
         "location": "Mercabarna · Pavillon E",
@@ -147,7 +147,7 @@
     "mercabarna": {
       "eyebrow": "Présents à Mercabarna",
       "title": "Au cœur de l'approvisionnement alimentaire de Barcelone.",
-      "body": "Nos stands se trouvent au pavillon E de Mercabarna, l'un des grands marchés de gros alimentaires d'Europe. C'est là que nous recevons la marchandise de nos fournisseurs et que nos clients viennent l'enlever.",
+      "body": "En plus de nos trois stands au pavillon E de Mercabarna, nous disposons d’un entrepôt séparé.",
       "pickupTitle": "Comment se passe l'enlèvement",
       "pickup": "Les acheteurs enlèvent la marchandise sur nos stands avec leur propre véhicule, leur transporteur ou un camion affrété. Les acheteurs internationaux organisent eux aussi leur transport depuis Mercabarna.",
       "cta": "Plan d'accès"
@@ -191,7 +191,7 @@
     "mercabarna": {
       "eyebrow": "Présents à Mercabarna",
       "title": "Pavillon E, stands 5007, 5037 et 5038.",
-      "body": "Mercabarna concentre une grande partie du commerce de gros alimentaire de Catalogne et accueille des acheteurs de toute l'Espagne et de l'étranger. Y être présents nous permet de traiter chaque jour directement avec nos fournisseurs et nos clients."
+      "body": "Mercabarna concentre une grande partie du commerce de gros alimentaire de Catalogne et accueille des acheteurs de toute l'Espagne et de l'étranger. Y être présents nous permet de traiter chaque jour directement avec nos fournisseurs et nos clients. En plus de nos trois stands au pavillon E de Mercabarna, nous disposons d’un entrepôt séparé."
     },
     "howWeWork": {
       "eyebrow": "Notre façon de travailler",
@@ -273,10 +273,6 @@
     "askCta": "Demander les disponibilités",
     "jumpTo": "Aller à la famille",
     "categories": {
-      "seasonal": {
-        "name": "Fruits de saison",
-        "description": "Fruits à noyau, fruits à pépins et autres fruits qui entrent et sortent de la gamme au fil des campagnes."
-      },
       "citrus": {
         "name": "Agrumes",
         "description": "Mandarines, oranges et autres agrumes, particulièrement présents en automne et en hiver."
@@ -358,12 +354,6 @@
         "tag": "Melons et pastèques",
         "description": "Pastèques noires et pastèques rayées sans pépins.",
         "season": "Printemps – été"
-      },
-      "seasonal": {
-        "name": "Fruits de saison",
-        "tag": "Fruits de saison",
-        "description": "Consultez-nous pour les origines et conditionnements de la campagne en cours.",
-        "season": "Selon l'origine et la campagne"
       }
     },
     "cta": {
@@ -699,7 +689,9 @@
     "eggplantFlower": "Fleur d'aubergine dans la culture",
     "retailShelves": "Rayon fruits et légumes d'un supermarché",
     "farmer": "Agricultrice au travail dans un champ cultivé",
-    "cropRows": "Rangs de culture dans un champ agricole"
+    "cropRows": "Rangs de culture dans un champ agricole",
+    "zucchini": "Colis de courgettes vertes",
+    "whiteZucchini": "Colis de courgettes blanches"
   },
   "notFound": {
     "title": "Cette page n'existe pas.",

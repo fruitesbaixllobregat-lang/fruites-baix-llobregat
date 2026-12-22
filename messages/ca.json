@@ -82,11 +82,11 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Majoristes de fruita i hortalisses · Mercabarna",
-      "title": "Tres generacions, un mateix ofici.",
-      "subtitle": "Des del 1995 comercialitzem fruites i hortalisses a Mercabarna. Treballem amb la pagesia per defensar el valor de cada collita i trobar comprador per a cada partida.",
+      "eyebrow": "Tres generacions, un mateix ofici.",
+      "title": "Fruites i hortalisses a l’engròs.",
+      "subtitle": "A Mercabarna seleccionem el gènere dels nostres pagesos i preparem comandes per caixes i palets per a majoristes, distribuïdors i supermercats.",
       "ctaPrimary": "Veure productes",
-      "ctaSecondary": "Contactar",
+      "ctaSecondary": "Preus d’avui per WhatsApp",
       "facts": {
         "since": "Trajectòria des del 1995",
         "location": "Mercabarna · Pavelló E",
@@ -147,7 +147,7 @@
     "mercabarna": {
       "eyebrow": "Presència a Mercabarna",
       "title": "Al cor de l'abastament alimentari de Barcelona.",
-      "body": "Les nostres parades són al pavelló E de Mercabarna, un dels grans mercats majoristes d'alimentació d'Europa. Allà rebem el producte dels nostres proveïdors i allà el recullen els nostres clients.",
+      "body": "A més de les tres parades del pavelló E de Mercabarna, disposem d’un magatzem independent.",
       "pickupTitle": "Com funciona la recollida",
       "pickup": "Els compradors recullen la mercaderia a les nostres parades amb el seu propi vehicle, transportista o camió contractat. També els compradors internacionals organitzen el seu transport des de Mercabarna.",
       "cta": "Com arribar-hi"
@@ -191,7 +191,7 @@
     "mercabarna": {
       "eyebrow": "Presència a Mercabarna",
       "title": "Pavelló E, parades 5007, 5037 i 5038.",
-      "body": "Mercabarna aplega bona part del comerç majorista alimentari de Catalunya i és punt de trobada de compradors de tot l'Estat i d'altres països. Ser-hi ens permet tractar directament amb proveïdors i clients cada dia."
+      "body": "Mercabarna aplega bona part del comerç majorista alimentari de Catalunya i és punt de trobada de compradors de tot l'Estat i d'altres països. Ser-hi ens permet tractar directament amb proveïdors i clients cada dia. A més de les tres parades del pavelló E de Mercabarna, disposem d’un magatzem independent."
     },
     "howWeWork": {
       "eyebrow": "Manera de treballar",
@@ -273,10 +273,6 @@
     "askCta": "Consultar disponibilitat",
     "jumpTo": "Anar a la família",
     "categories": {
-      "seasonal": {
-        "name": "Fruita de temporada",
-        "description": "Fruita de pinyol, de llavor i altres fruites que entren i surten de l'assortiment segons la campanya."
-      },
       "citrus": {
         "name": "Cítrics",
         "description": "Mandarines, taronges i altres cítrics, amb un protagonisme especial a la tardor i a l'hivern."
@@ -358,12 +354,6 @@
         "tag": "Melons i síndries",
         "description": "Negra i ratllada sense llavors.",
         "season": "Primavera – estiu"
-      },
-      "seasonal": {
-        "name": "Fruita de temporada",
-        "tag": "Fruita de temporada",
-        "description": "Consulta els orígens i els formats de la campanya en curs.",
-        "season": "Segons origen i campanya"
       }
     },
     "cta": {
@@ -699,7 +689,9 @@
     "eggplantFlower": "Flor de la planta de l'albergínia al cultiu",
     "retailShelves": "Lineal de fruita i hortalisses en un supermercat",
     "farmer": "Agricultora treballant en un camp de conreu",
-    "cropRows": "Fileres de conreu en un camp agrícola"
+    "cropRows": "Fileres de conreu en un camp agrícola",
+    "zucchini": "Caixa de carbassons verds",
+    "whiteZucchini": "Caixa de carbassons blancs"
   },
   "notFound": {
     "title": "Aquesta pàgina no existeix.",

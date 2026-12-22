@@ -1,15 +1,11 @@
 import { ActivityMedia } from "@/components/home/Activity";
-import { DailyList } from "@/components/contact/DailyList";
 import {
   HomeBuyers,
   HomeContact,
   HomeExperience,
-  HomeFeatured,
   HomeHero,
-  HomeIntro,
   HomeMercabarna,
   HomeOrigin,
-  HomeProducers,
   HomeSuppliersInvite,
 } from "@/components/home/HomeSections";
 import { TodayProducts } from "@/components/products/TodayProducts";
@@ -25,16 +21,12 @@ export default async function HomePage({ params }: LocaleParams) {
   return (
     <>
       <HomeHero />
-      <DailyList />
       <TodayProducts variant="home" />
-      <HomeIntro />
-      <HomeFeatured />
-      <HomeOrigin />
       <HomeBuyers />
+      <HomeOrigin />
       <HomeExperience />
       <HomeMercabarna />
       <ActivityMedia />
-      <HomeProducers />
       <HomeSuppliersInvite />
       <HomeContact />
     </>

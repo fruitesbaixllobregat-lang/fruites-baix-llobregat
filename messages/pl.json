@@ -82,11 +82,11 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Hurtownicy owoców i warzyw · Mercabarna",
-      "title": "Trzy pokolenia, jeden fach.",
-      "subtitle": "Od 1995 roku sprzedajemy owoce i warzywa na rynku Mercabarna. Wspólnie z rolnikami dbamy o godziwą cenę za plony i szukamy odbiorcy dla każdej partii.",
+      "eyebrow": "Trzy pokolenia, jeden fach.",
+      "title": "Hurtowa sprzedaż owoców i warzyw.",
+      "subtitle": "Na rynku Mercabarna wybieramy owoce i warzywa od naszych rolników. Przygotowujemy zamówienia na skrzynki i palety dla hurtowni, dystrybutorów i supermarketów.",
       "ctaPrimary": "Zobacz produkty",
-      "ctaSecondary": "Kontakt",
+      "ctaSecondary": "Dzisiejszy cennik na WhatsApp",
       "facts": {
         "since": "W branży od 1995 roku",
         "location": "Mercabarna · Pawilon E",
@@ -147,7 +147,7 @@
     "mercabarna": {
       "eyebrow": "Obecność na Mercabarnie",
       "title": "W samym sercu zaopatrzenia Barcelony w żywność.",
-      "body": "Nasze stoiska znajdują się w pawilonie E Mercabarny, jednego z największych hurtowych rynków spożywczych w Europie. Tam przyjmujemy towar od dostawców i tam odbierają go nasi klienci.",
+      "body": "Oprócz trzech stoisk w pawilonie E na rynku Mercabarna dysponujemy oddzielnym magazynem.",
       "pickupTitle": "Jak wygląda odbiór",
       "pickup": "Kupujący odbierają towar z naszych stoisk własnym pojazdem, za pośrednictwem przewoźnika lub wynajętą ciężarówką. Kupcy zagraniczni również organizują własny transport z Mercabarny.",
       "cta": "Jak dojechać"
@@ -191,7 +191,7 @@
     "mercabarna": {
       "eyebrow": "Obecność na Mercabarnie",
       "title": "Pawilon E, stoiska 5007, 5037 i 5038.",
-      "body": "Mercabarna skupia dużą część hurtowego handlu żywnością w Katalonii i jest miejscem spotkań kupców z całej Hiszpanii i z zagranicy. Dzięki obecności na rynku codziennie mamy bezpośredni kontakt z dostawcami i klientami."
+      "body": "Mercabarna skupia dużą część hurtowego handlu żywnością w Katalonii i jest miejscem spotkań kupców z całej Hiszpanii i z zagranicy. Dzięki obecności na rynku codziennie mamy bezpośredni kontakt z dostawcami i klientami. Oprócz trzech stoisk w pawilonie E na rynku Mercabarna dysponujemy oddzielnym magazynem."
     },
     "howWeWork": {
       "eyebrow": "Jak pracujemy",
@@ -273,10 +273,6 @@
     "askCta": "Zapytaj o dostępność",
     "jumpTo": "Przejdź do grupy",
     "categories": {
-      "seasonal": {
-        "name": "Owoce sezonowe",
-        "description": "Owoce pestkowe, ziarnkowe i inne, które pojawiają się w asortymencie w zależności od kampanii."
-      },
       "citrus": {
         "name": "Cytrusy",
         "description": "Mandarynki, pomarańcze i inne cytrusy, szczególnie ważne jesienią i zimą."
@@ -358,12 +354,6 @@
         "tag": "Melony i arbuzy",
         "description": "Arbuzy czarne oraz pasiaste bez pestek.",
         "season": "Wiosna – lato"
-      },
-      "seasonal": {
-        "name": "Owoce sezonowe",
-        "tag": "Owoce sezonowe",
-        "description": "Zapytaj o pochodzenie i dostępne opakowania w bieżącym sezonie.",
-        "season": "Zależnie od regionu i kampanii"
       }
     },
     "cta": {
@@ -699,7 +689,9 @@
     "eggplantFlower": "Kwiat bakłażana na plantacji",
     "retailShelves": "Regał z owocami i warzywami w supermarkecie",
     "farmer": "Rolniczka pracująca na polu uprawnym",
-    "cropRows": "Rzędy upraw na polu"
+    "cropRows": "Rzędy upraw na polu",
+    "zucchini": "Skrzynka zielonej cukinii",
+    "whiteZucchini": "Skrzynka białej cukinii"
   },
   "notFound": {
     "title": "Ta strona nie istnieje.",

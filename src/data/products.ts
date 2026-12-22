@@ -12,13 +12,12 @@ import type { ImageId } from "./images";
  * No publicar precios, calibres, variedades ni disponibilidades no confirmadas.
  */
 
-export const categoryIds = ["seasonal", "citrus", "melons", "vegetables", "local", "specialties"] as const;
+export const categoryIds = ["citrus", "melons", "vegetables", "local", "specialties"] as const;
 export type CategoryId = (typeof categoryIds)[number];
 
 export type Category = { id: CategoryId; image: ImageId };
 
 export const categories: Category[] = [
-  { id: "seasonal", image: "peachTree" },
   { id: "citrus", image: "citrusPile" },
   { id: "melons", image: "watermelon" },
   { id: "vegetables", image: "vegetableBaskets" },
@@ -40,7 +39,6 @@ export const products: Product[] = [
   { id: "tomato", category: "vegetables", image: "tomatoes", featured: false, visible: true },
   { id: "watermelon", category: "melons", image: "watermelon", featured: false, visible: true },
   { id: "orange", category: "citrus", image: "citrusPile", featured: false, visible: true },
-  { id: "seasonal", category: "seasonal", image: "peachTree", featured: false, visible: true },
   // Destacados mencionados por la empresa
   { id: "artichoke", category: "local", image: "artichokes", featured: true, visible: true },
   { id: "mandarin", category: "citrus", image: "mandarins", featured: true, visible: true },
@@ -48,7 +46,7 @@ export const products: Product[] = [
   { id: "eggplant", category: "vegetables", image: "eggplant", featured: true, visible: true },
   // Referencias de hortaliza citadas en la ficha pública AGEM
   { id: "pepper", category: "vegetables", image: "peppers", featured: false, visible: true },
-  { id: "zucchini", category: "vegetables", image: "vegetableStall", featured: false, visible: true },
+  { id: "zucchini", category: "vegetables", image: "zucchini", featured: false, visible: true },
 ];
 
 export const visibleProducts = products.filter((p) => p.visible);
