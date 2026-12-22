@@ -33,7 +33,7 @@ export const company = {
   /** Datos legales: pendientes. Si son null no se muestran (ver páginas legales). */
   legal: {
     taxId: "B60318201" as string | null, // NIF / CIF
-    registry: null as string | null, // Registro Mercantil: tomo, folio, hoja, inscripción
+    registry: "Registro Mercantil de Barcelona, tomo 25754, folio 155, hoja B-94144." as string | null, // Registro Mercantil: tomo, folio, hoja, inscripción
     registeredAddress: null as string | null, // Domicilio social (si difiere del comercial)
     privacyEmail: null as string | null, // Email para ejercicio de derechos RGPD (si difiere de `email`)
     /** Cambiar a true cuando un profesional haya revisado los textos legales. Mientras sea false, las páginas legales son noindex. */
