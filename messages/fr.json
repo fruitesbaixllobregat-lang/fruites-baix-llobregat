@@ -308,7 +308,7 @@
       "mandarin": {
         "name": "Mandarines de Huelva",
         "tag": "Agrumes",
-        "description": "Nous proposons deux marques de mandarines de Huelva : Tartessos et 7 Sabores del Atlántico. Nos clémentines et oranges de Huelva sont toujours proposées avec feuilles.",
+        "description": "Nous proposons deux marques de mandarines de Huelva : Tartessos et 7 Sabores del Atlántico. Nos clémentines et oranges de Huelva sont proposées avec feuilles.",
         "season": "Automne – hiver"
       },
       "melon": {
@@ -326,7 +326,7 @@
       "pepper": {
         "name": "Poivron",
         "tag": "Légumes",
-        "description": "Des poivrons de production espagnole, de différents types et couleurs selon l'offre du moment.",
+        "description": "Poivrons d’Almería : Lamuyo rouges et verts, California rouges, verts et jaunes.",
         "season": "Selon l'origine et la campagne"
       },
       "zucchini": {
