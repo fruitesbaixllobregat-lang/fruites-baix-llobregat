@@ -306,9 +306,9 @@
         "season": "Tardor – primavera"
       },
       "mandarin": {
-        "name": "Mandarina",
+        "name": "Mandarines de Huelva",
         "tag": "Cítrics",
-        "description": "Taronges i mandarines de Huelva. Les clementines i les taronges se serveixen sempre amb fulla.",
+        "description": "Treballem amb dues marques de mandarines de Huelva: Tartessos i 7 Sabores del Atlántico. Les clementines i les taronges de Huelva se serveixen sempre amb fulla.",
         "season": "Tardor – hivern"
       },
       "melon": {
@@ -652,6 +652,8 @@
     "artichokes": "Caixa de carxofes verdes",
     "melon": "Meló verd Pell de Gripau",
     "eggplant": "Albergínies negres ovalades",
+    "tartessos": "Caixa de mandarines Tartessos",
+    "sieteSabores": "Caixa de mandarines 7 Sabores del Atlántico",
     "mandarins": "Mandarines amb fulles verdes",
     "citrusPile": "Taronges amb fulla",
     "watermelon": "Síndria ratllada",

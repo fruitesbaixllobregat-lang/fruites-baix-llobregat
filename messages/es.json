@@ -306,9 +306,9 @@
         "season": "Otoño – primavera"
       },
       "mandarin": {
-        "name": "Mandarina",
+        "name": "Mandarinas de Huelva",
         "tag": "Cítricos",
-        "description": "Naranjas y mandarinas de Huelva. Las clementinas y las naranjas se sirven siempre con hoja.",
+        "description": "Trabajamos con dos marcas de mandarinas de Huelva: Tartessos y 7 Sabores del Atlántico. Las clementinas y naranjas de Huelva se sirven siempre con hoja.",
         "season": "Otoño – invierno"
       },
       "melon": {
@@ -652,6 +652,8 @@
     "artichokes": "Caja de alcachofas verdes",
     "melon": "Melón verde Piel de Sapo",
     "eggplant": "Berenjenas negras de forma ovalada",
+    "tartessos": "Caja de mandarinas Tartessos",
+    "sieteSabores": "Caja de mandarinas 7 Sabores del Atlántico",
     "mandarins": "Mandarinas con hojas verdes",
     "citrusPile": "Naranjas con hoja",
     "watermelon": "Sandía rayada",

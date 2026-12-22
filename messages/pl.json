@@ -306,9 +306,9 @@
         "season": "Jesień – wiosna"
       },
       "mandarin": {
-        "name": "Mandarynka",
+        "name": "Mandarynki z Huelvy",
         "tag": "Cytrusy",
-        "description": "Pomarańcze i mandarynki z regionu Huelva. Klementynki i pomarańcze zawsze oferujemy z liśćmi.",
+        "description": "Oferujemy dwie marki mandarynek z regionu Huelva: Tartessos i 7 Sabores del Atlántico. Klementynki i pomarańcze z Huelvy sprzedajemy zawsze z liśćmi.",
         "season": "Jesień – zima"
       },
       "melon": {
@@ -652,6 +652,8 @@
     "artichokes": "Skrzynka zielonych karczochów",
     "melon": "Zielony melon Piel de Sapo",
     "eggplant": "Owalne czarne bakłażany",
+    "tartessos": "Skrzynka mandarynek Tartessos",
+    "sieteSabores": "Skrzynka mandarynek 7 Sabores del Atlántico",
     "mandarins": "Mandarynki z zielonymi liśćmi",
     "citrusPile": "Pomarańcze z liśćmi",
     "watermelon": "Arbuz pasiasty",

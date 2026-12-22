@@ -306,9 +306,9 @@
         "season": "Automne – printemps"
       },
       "mandarin": {
-        "name": "Mandarine",
+        "name": "Mandarines de Huelva",
         "tag": "Agrumes",
-        "description": "Oranges et mandarines de Huelva. Nos clémentines et nos oranges sont toujours proposées avec feuilles.",
+        "description": "Nous proposons deux marques de mandarines de Huelva : Tartessos et 7 Sabores del Atlántico. Nos clémentines et oranges de Huelva sont toujours proposées avec feuilles.",
         "season": "Automne – hiver"
       },
       "melon": {
@@ -652,6 +652,8 @@
     "artichokes": "Caisse d’artichauts verts",
     "melon": "Melon vert Piel de Sapo",
     "eggplant": "Aubergines noires ovales",
+    "tartessos": "Caisse de mandarines Tartessos",
+    "sieteSabores": "Caisse de mandarines 7 Sabores del Atlántico",
     "mandarins": "Mandarines avec des feuilles vertes",
     "citrusPile": "Oranges avec feuilles",
     "watermelon": "Pastèque rayée",
