@@ -4,19 +4,19 @@
     "titleTemplate": "%s | Fruites del Baix Llobregat",
     "home": {
       "title": "Hurtownia owoców i warzyw na Mercabarnie w Barcelonie",
-      "description": "Hurtowy handel owocami i warzywami na rynku Mercabarna od 1995 roku. Wyselekcjonowane hiszpańskie produkty dla hurtowni, dystrybutorów, sieci handlowych i kupców zagranicznych."
+      "description": "Hurtowy handel owocami i warzywami na rynku Mercabarna od 1995 roku. Wyselekcjonowane hiszpańskie produkty dla hurtowni, dystrybutorów, sieci handlowych i klientów zagranicznych."
     },
     "company": {
       "title": "O firmie: hurtownicy owoców i warzyw na Mercabarnie",
-      "description": "Poznaj Fruites del Baix Llobregat: trzy dekady zakupu i sprzedaży owoców i warzyw na Mercabarnie w Barcelonie, oparte na bliskiej współpracy z producentami."
+      "description": "Od 1995 roku współpracujemy z rolnikami i dostawcami, sprzedając ich owoce i warzywa na rynku Mercabarna."
     },
     "products": {
       "title": "Owoce i warzywa hurtowo: produkty sezonowe",
       "description": "Karczoch z El Prat, mandarynki, melony, bakłażany i asortyment owoców i warzyw zmieniający się z każdym sezonem. Sprawdź dostępność dla klientów biznesowych."
     },
     "professionals": {
-      "title": "Dla firm: hurtowy zakup owoców i warzyw z Hiszpanii",
-      "description": "Hurtownie, dystrybutorzy, supermarkety i kupcy zagraniczni: wyselekcjonowane produkty na Mercabarnie z odbiorem na naszych stoiskach. Zapytaj o ofertę."
+      "title": "Hurtowa sprzedaż owoców i warzyw dla firm",
+      "description": "Hurtownie, dystrybutorzy, supermarkety i klienci zagraniczni: wyselekcjonowane produkty na Mercabarnie z odbiorem na naszych stoiskach. Zapytaj o ofertę."
     },
     "suppliers": {
       "title": "Producenci i dostawcy: kanał hurtowy na Mercabarnie",
@@ -84,7 +84,7 @@
     "hero": {
       "eyebrow": "Hurtownicy owoców i warzyw · Mercabarna",
       "title": "Jakość rodzi się u źródła.",
-      "subtitle": "Wyselekcjonowane owoce i warzywa dla profesjonalistów. Z Mercabarny łączymy dobrych producentów z dużymi odbiorcami.",
+      "subtitle": "Współpracujemy z rolnikami i dostawcami, prowadząc hurtową sprzedaż ich owoców i warzyw na rynku Mercabarna.",
       "ctaPrimary": "Poznaj nasze produkty",
       "ctaSecondary": "Kontakt",
       "facts": {
@@ -95,9 +95,9 @@
     },
     "intro": {
       "eyebrow": "Kim jesteśmy",
-      "title": "Hurtowy handel owocami i warzywami oparty na umiejętnym zakupie.",
-      "body1": "Fruites del Baix Llobregat to hurtownia owoców i warzyw ze stoiskami na Mercabarnie, głównym rynku hurtowym żywności w Barcelonie. Kupujemy od producentów i dostawców, głównie z Hiszpanii, i sprzedajemy towar profesjonalnym odbiorcom.",
-      "body2": "Nasza praca zaczyna się na długo przed dotarciem towaru na rynek: znamy regiony upraw, starannie wybieramy, od kogo kupujemy, i oferujemy każdemu klientowi produkt dopasowany do jego działalności.",
+      "title": "Z pola na nasze stoiska w Mercabarnie.",
+      "body1": "W Fruites del Baix Llobregat współpracujemy z rolnikami i dostawcami głównie z Hiszpanii. Przekazują nam swoje produkty, a nasz zespół zajmuje się ich sprzedażą firmom.",
+      "body2": "Rozmawiamy o zbiorach, kalibrach i dostępnych ilościach, by doradzić każdemu klientowi.",
       "link": "Poznaj firmę"
     },
     "featured": {
@@ -108,8 +108,8 @@
     },
     "origin": {
       "eyebrow": "Pochodzenie i selekcja",
-      "title": "Umiejętny zakup to połowa sukcesu.",
-      "body": "Jakość tego, co sprzedajemy, zależy od tego, gdzie i od kogo kupujemy. Dlatego poświęcamy czas na poznanie naszych dostawców i kontrolę przyjmowanego towaru.",
+      "title": "Każdy sezon zaczyna się u rolnika.",
+      "body": "Rolnicy znają swoje zbiory, a my znamy potrzeby rynku. Wspólnie szukamy odbiorców dla każdej partii.",
       "points": [
         {
           "title": "Pochodzenie",
@@ -127,14 +127,14 @@
     },
     "buyers": {
       "eyebrow": "Komu sprzedajemy",
-      "title": "Partner dla firm kupujących w dużych ilościach.",
-      "body": "Współpracujemy z profesjonalnymi odbiorcami, którzy potrzebują towaru w skrzynkach i na paletach, z ciągłością dostaw i bezpośrednim kontaktem.",
+      "title": "Sprzedaż na skrzynki i palety.",
+      "body": "Obsługujemy firmy, które potrzebują dużych ilości produktów i bezpośredniego kontaktu z zespołem sprzedaży.",
       "list": [
         "Hurtownie owoców i warzyw",
         "Firmy dystrybucyjne",
         "Supermarkety i sieci spożywcze",
         "Firmy handlu artykułami spożywczymi",
-        "Kupcy krajowi i zagraniczni"
+        "Klienci krajowi i zagraniczni"
       ],
       "cta": "Informacje dla firm"
     },
@@ -142,14 +142,14 @@
       "eyebrow": "Doświadczenie",
       "yearLabel": "Początek naszej działalności",
       "title": "Trzy dekady w hurtowym handlu owocami i warzywami.",
-      "body": "Od 1995 roku obserwujemy, jak zmienia się rynek, regiony upraw i zwyczaje zakupowe. Niezmienny pozostaje nasz sposób pracy: znajomość produktu, dotrzymywanie ustaleń i dbałość o każdą relację handlową."
+      "body": "Od 1995 roku działamy w Mercabarnie. W każdym sezonie utrzymujemy bezpośredni kontakt z rolnikami i dystrybutorami."
     },
     "mercabarna": {
       "eyebrow": "Obecność na Mercabarnie",
       "title": "W samym sercu zaopatrzenia Barcelony w żywność.",
       "body": "Nasze stoiska znajdują się w pawilonie E Mercabarny, jednego z największych hurtowych rynków spożywczych w Europie. Tam przyjmujemy towar od dostawców i tam odbierają go nasi klienci.",
       "pickupTitle": "Jak wygląda odbiór",
-      "pickup": "Kupujący odbierają towar z naszych stoisk własnym pojazdem, za pośrednictwem przewoźnika lub wynajętą ciężarówką. Kupcy zagraniczni również organizują własny transport z Mercabarny.",
+      "pickup": "Klienci organizują odbiór z naszych stoisk własnym pojazdem lub przez przewoźnika, również w przypadku wysyłek zagranicznych.",
       "cta": "Jak dojechać"
     },
     "producers": {
@@ -175,31 +175,31 @@
     "hero": {
       "eyebrow": "O firmie",
       "title": "Znać produkt i ludzi, którzy go uprawiają.",
-      "lead": "Jesteśmy hurtownią owoców i warzyw z siedzibą handlową na Mercabarnie. Naszą siłą jest umiejętność zakupu, wybór właściwego produktu i łączenie dobrych regionów upraw z profesjonalnymi odbiorcami."
+      "lead": "Wspólnie z rolnikami i dostawcami organizujemy sprzedaż ich produktów w Mercabarnie, od przyjęcia każdej partii po sprzedaż klientom biznesowym."
     },
     "about": {
       "eyebrow": "Kim jesteśmy",
       "title": "Hurtownia owoców i warzyw z Barcelony.",
-      "body1": "Fruites del Baix Llobregat, S.L. zajmuje się hurtowym handlem owocami i warzywami. Kupujemy od producentów i dostawców, przyjmujemy towar na naszych stoiskach na Mercabarnie i sprzedajemy go hurtowniom, dystrybutorom, supermarketom, sieciom spożywczym i kupcom zagranicznym.",
+      "body1": "Na stoiskach przyjmujemy i sprawdzamy produkty powierzone nam przez partnerów. Sprzedajemy je hurtownikom, dystrybutorom, supermarketom i sieciom spożywczym w Hiszpanii i za granicą.",
       "body2": "Nasza nazwa nawiązuje do regionu Baix Llobregat pod Barceloną, o długiej tradycji ogrodniczej. Dziś oferujemy szeroki asortyment hiszpańskich produktów, który zmienia się z każdym sezonem i wraz z okazjami rynkowymi."
     },
     "history": {
       "eyebrow": "Doświadczenie",
       "title": "W handlu hurtowym od 1995 roku.",
-      "body": "Od około trzech dekad kupujemy i sprzedajemy owoce i warzywa. To doświadczenie pozwala nam trafnie odczytywać każdą kampanię, szybko oceniać towar i odpowiadać na potrzeby klientów."
+      "body": "Przez trzy dekady w Mercabarnie nauczyliśmy się rozpoznawać zmiany popytu w trakcie sezonu. Dzielimy się tą wiedzą z rolnikami."
     },
     "mercabarna": {
       "eyebrow": "Obecność na Mercabarnie",
       "title": "Pawilon E, stoiska 5007, 5037 i 5038.",
-      "body": "Mercabarna skupia dużą część hurtowego handlu żywnością w Katalonii i jest miejscem spotkań kupców z całej Hiszpanii i z zagranicy. Dzięki obecności na rynku codziennie mamy bezpośredni kontakt z dostawcami i klientami."
+      "body": "Mercabarna skupia dużą część hurtowego handlu żywnością w Katalonii i jest miejscem spotkań klientów z całej Hiszpanii i z zagranicy. Dzięki obecności na rynku codziennie mamy bezpośredni kontakt z dostawcami i klientami."
     },
     "howWeWork": {
       "eyebrow": "Jak pracujemy",
-      "title": "Od źródła do odbiorcy, krok po kroku.",
+      "title": "Z pola do klienta, krok po kroku.",
       "steps": [
         {
-          "title": "Zakup u źródła",
-          "text": "Kupujemy od znanych nam producentów i dostawców, głównie z Hiszpanii."
+          "title": "Współpraca z rolnikami",
+          "text": "Uzgadniamy z rolnikami i dostawcami rodzaj produktów, ilości i terminy dostaw."
         },
         {
           "title": "Przyjęcie na Mercabarnie",
@@ -218,12 +218,12 @@
     "producers": {
       "eyebrow": "Relacje z producentami",
       "title": "Relacje budowane kampania po kampanii.",
-      "body": "Utrzymujemy bliski kontakt z rzetelnymi producentami i dostawcami. Te budowane latami relacje dają nam dostęp do dobrego towaru i pomagają dostrzegać okazje zakupowe. Oferujemy również niektóre produkty własne."
+      "body": "Rozmawiamy z partnerami o sprzedaży ich produktów w Mercabarnie. Prognozy zbiorów i potrzeby klientów pomagają nam planować kolejne dostawy."
     },
     "selection": {
       "eyebrow": "Selekcja produktów",
       "title": "Właściwy produkt dla każdego klienta.",
-      "body": "Nie każdy odbiorca potrzebuje tego samego. Słuchamy, czego szuka klient, i proponujemy towar dopasowany do jego kanału sprzedaży, klienta końcowego i terminu zakupu."
+      "body": "Doradzamy klientom w doborze kalibru, opakowania i ilości odpowiednich dla ich działalności."
     },
     "market": {
       "eyebrow": "Znajomość rynku",
@@ -254,14 +254,14 @@
     },
     "cta": {
       "title": "Chcesz z nami współpracować?",
-      "body": "Niezależnie od tego, czy kupujesz, czy uprawiasz – chętnie Cię poznamy."
+      "body": "Uprawiasz, dystrybuujesz lub sprzedajesz owoce i warzywa? Porozmawiajmy o współpracy."
     }
   },
   "products": {
     "hero": {
       "eyebrow": "Produkty",
       "title": "W każdym sezonie to, co najlepsze z każdego regionu.",
-      "lead": "Sprzedajemy owoce i warzywa profesjonalnym odbiorcom. Asortyment zmienia się z każdą kampanią: oto niektóre produkty i grupy produktowe, z którymi pracujemy."
+      "lead": "Sprzedajemy owoce i warzywa powierzone nam przez rolników i dostawców. Asortyment zmienia się wraz z porą roku."
     },
     "featuredTitle": "Wyróżnione specjalności",
     "featuredBody": "Produkty szczególnie ważne w naszych kampaniach. Ich dostępność zależy od sezonu.",
@@ -302,7 +302,7 @@
       "artichoke": {
         "name": "Karczoch z El Prat",
         "tag": "Produkt lokalny",
-        "description": "Jeden z naszych najbardziej charakterystycznych produktów, silnie związany z regionem Baix Llobregat. Klasyk chłodnej pory roku, ceniony przez wymagających kupców.",
+        "description": "Jeden z naszych najbardziej charakterystycznych produktów, silnie związany z regionem Baix Llobregat. Klasyk chłodnej pory roku, ceniony przez wymagających klientów.",
         "season": "Jesień – wiosna"
       },
       "mandarin": {
@@ -344,8 +344,8 @@
   "professionals": {
     "hero": {
       "eyebrow": "Dla firm",
-      "title": "Owoce i warzywa hurtowo dla wymagających odbiorców.",
-      "lead": "Obsługujemy hurtownie, dystrybutorów, supermarkety, sieci spożywcze, firmy z branży oraz kupców zagranicznych, którzy szukają wyselekcjonowanego towaru i rzetelnego partnera na Mercabarnie."
+      "title": "Owoce i warzywa dla Twojej firmy.",
+      "lead": "Obsługujemy hurtownie, dystrybutorów, supermarkety, sieci spożywcze, firmy z branży oraz klientów zagranicznych, którzy szukają wyselekcjonowanego towaru i rzetelnego partnera na Mercabarnie."
     },
     "audience": {
       "eyebrow": "Z kim współpracujemy",
@@ -361,11 +361,11 @@
         },
         {
           "title": "Supermarkety i sieci",
-          "text": "Kupcy supermarketów i sieci spożywczych."
+          "text": "Supermarkety i sieci spożywcze."
         },
         {
-          "title": "Kupcy zagraniczni",
-          "text": "Firmy z innych krajów, które kupują na Mercabarnie i organizują własny transport."
+          "title": "Klienci zagraniczni",
+          "text": "Firmy zagraniczne organizujące odbiór zamówień w Mercabarnie."
         },
         {
           "title": "Firmy spożywcze",
@@ -380,7 +380,7 @@
     },
     "advantages": {
       "eyebrow": "Dlaczego warto z nami współpracować",
-      "title": "Co zyskujesz, kupując u nas.",
+      "title": "Jak pomagamy dobrać produkty.",
       "list": [
         {
           "title": "Jakość produktu",
@@ -409,7 +409,7 @@
       ]
     },
     "model": {
-      "eyebrow": "Model współpracy",
+      "eyebrow": "Sprzedaż i odbiór",
       "title": "Jak współpracujemy z klientami.",
       "steps": [
         {
@@ -439,10 +439,10 @@
     "communication": {
       "eyebrow": "Kontakt handlowy",
       "title": "Bezpośredni kontakt.",
-      "body": "Stawiamy na bezpośredni kontakt: telefon, WhatsApp i rozmowę na rynku. Jeśli kupujesz u nas po raz pierwszy, napisz do nas, a wyjaśnimy, jak pracujemy."
+      "body": "Zadzwoń, napisz na WhatsApp lub odwiedź nasze stoiska. Pomożemy Ci złożyć pierwsze zamówienie."
     },
     "form": {
-      "eyebrow": "Kontakt dla kupujących",
+      "eyebrow": "Kontakt dla klientów",
       "title": "Zapytaj o ofertę lub dostępność.",
       "body": "Napisz, jakiego produktu szukasz, w jakiej ilości i na kiedy."
     }
@@ -451,7 +451,7 @@
     "hero": {
       "eyebrow": "Producenci i dostawcy",
       "title": "Wierzymy w relacje, które zaczynają się od dobrego produktu.",
-      "lead": "Szukamy producentów i dostawców owoców i warzyw, którzy chcą docierać do profesjonalnych odbiorców przez kanał hurtowy na Mercabarnie."
+      "lead": "Jeśli jesteś rolnikiem lub dostawcą, napisz, jakie produkty oferujesz i kiedy będą dostępne. Wspólnie omówimy ich sprzedaż w Mercabarnie."
     },
     "who": {
       "eyebrow": "Kogo szukamy",
@@ -500,7 +500,7 @@
           "text": "Jeśli oferta do nas pasuje, skontaktujemy się, aby lepiej poznać Twój produkt i omówić współpracę."
         }
       ],
-      "note": "Każdą propozycję analizujemy z uwagą. Kontakt z nami nie oznacza zobowiązania zakupowego dla żadnej ze stron."
+      "note": "Rozpatrujemy każdą propozycję. Pierwszy kontakt nie zobowiązuje żadnej ze stron."
     },
     "form": {
       "eyebrow": "Kontakt dla dostawców",
@@ -512,7 +512,7 @@
     "hero": {
       "eyebrow": "Kontakt",
       "title": "Porozmawiajmy o produktach.",
-      "lead": "Nasz dział handlowy obsługuje zarówno profesjonalnych odbiorców, jak i producentów oraz dostawców. Wybierz najwygodniejszy dla siebie kanał kontaktu."
+      "lead": "Nasz zespół obsługuje klientów biznesowych, rolników i dostawców. Wybierz formę kontaktu."
     },
     "info": {
       "title": "Dane kontaktowe",
@@ -534,7 +534,7 @@
     }
   },
   "footer": {
-    "description": "Hurtowy handel owocami i warzywami na Mercabarnie w Barcelonie. Wyselekcjonowane produkty dla profesjonalnych odbiorców z Hiszpanii i z zagranicy.",
+    "description": "W Mercabarnie współpracujemy z rolnikami i dostawcami, sprzedając ich produkty firmom w Hiszpanii i za granicą.",
     "navTitle": "Nawigacja",
     "contactTitle": "Kontakt",
     "legalTitle": "Informacje prawne",
@@ -694,7 +694,7 @@
     "call": "Zadzwoń",
     "message": {
       "general": "Dzień dobry, piszę ze strony internetowej. Chcę zapytać o dostępność:",
-      "buyer": "Dzień dobry, piszę ze strony internetowej. Chcę kupić.\nProdukt:\nIlość:\nNa kiedy:",
+      "buyer": "Dzień dobry, chcę sprawdzić dostępność produktów do zamówienia.\nProdukt:\nIlość:\nNa kiedy:",
       "supplier": "Dzień dobry, piszę ze strony internetowej. Jestem producentem/dostawcą.\nProdukt:\nPochodzenie:\nPrzybliżony wolumen:"
     }
   }

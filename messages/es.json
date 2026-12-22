@@ -4,19 +4,19 @@
     "titleTemplate": "%s | Fruites del Baix Llobregat",
     "home": {
       "title": "Mayorista de frutas y hortalizas en Mercabarna, Barcelona",
-      "description": "Comercio mayorista de frutas y hortalizas en Mercabarna desde 1995. Producto seleccionado para mayoristas, distribuidores, supermercados y compradores internacionales."
+      "description": "Comercio mayorista de frutas y hortalizas en Mercabarna desde 1995. Producto seleccionado para mayoristas, distribuidores, supermercados y clientes internacionales."
     },
     "company": {
       "title": "Empresa: mayoristas hortofrutícolas en Mercabarna",
-      "description": "Conoce Fruites del Baix Llobregat: tres décadas comprando y comercializando frutas y hortalizas en Mercabarna, con relaciones estrechas con productores."
+      "description": "Conoce cómo colaboramos con agricultores y proveedores para vender sus frutas y hortalizas en Mercabarna desde 1995."
     },
     "products": {
       "title": "Frutas y hortalizas al por mayor: productos de temporada",
       "description": "Alcachofa del Prat, mandarina, melón, berenjena y un surtido de frutas y hortalizas que cambia con cada campaña. Consulta disponibilidad para profesionales."
     },
     "professionals": {
-      "title": "Para profesionales: compra mayorista de fruta y verdura",
-      "description": "Mayoristas, distribuidores, supermercados y compradores internacionales: producto seleccionado en Mercabarna, con recogida en nuestros puestos. Solicita información."
+      "title": "Frutas y hortalizas al por mayor para profesionales",
+      "description": "Mayoristas, distribuidores, supermercados y clientes internacionales: producto seleccionado en Mercabarna, con recogida en nuestros puestos. Solicita información."
     },
     "suppliers": {
       "title": "Productores y proveedores: canal mayorista en Mercabarna",
@@ -84,7 +84,7 @@
     "hero": {
       "eyebrow": "Mayoristas de frutas y hortalizas · Mercabarna",
       "title": "La calidad nace en el origen.",
-      "subtitle": "Frutas y hortalizas seleccionadas para profesionales. Desde Mercabarna, conectamos buenos productores con grandes compradores.",
+      "subtitle": "Colaboramos con agricultores y proveedores para vender sus frutas y hortalizas al por mayor en Mercabarna.",
       "ctaPrimary": "Descubre nuestros productos",
       "ctaSecondary": "Contactar",
       "facts": {
@@ -95,9 +95,9 @@
     },
     "intro": {
       "eyebrow": "Quiénes somos",
-      "title": "Comercio mayorista hortofrutícola con criterio de compra.",
-      "body1": "Fruites del Baix Llobregat es una empresa mayorista de frutas y hortalizas con puestos en Mercabarna, el gran mercado de abastecimiento de Barcelona. Compramos a productores y proveedores, principalmente de España, y comercializamos el producto entre compradores profesionales.",
-      "body2": "Nuestro trabajo empieza mucho antes de que la mercancía llegue al mercado: conocer los orígenes, elegir bien a quién comprar y ofrecer a cada cliente el producto adecuado para su negocio.",
+      "title": "Del campo a nuestros puestos de Mercabarna.",
+      "body1": "En Fruites del Baix Llobregat trabajamos con agricultores y proveedores, principalmente de España. Ellos nos hacen llegar su mercancía y nuestro equipo se encarga de venderla a profesionales.",
+      "body2": "Hablamos con ellos sobre la cosecha, los calibres y las cantidades disponibles. Así podemos orientar a cada cliente según lo que necesita.",
       "link": "Conocer la empresa"
     },
     "featured": {
@@ -108,8 +108,8 @@
     },
     "origin": {
       "eyebrow": "Origen y selección",
-      "title": "Saber comprar es la mitad del oficio.",
-      "body": "La calidad de lo que vendemos depende de dónde y a quién compramos. Por eso dedicamos tiempo a conocer a nuestros proveedores y a revisar el género que recibimos.",
+      "title": "Cada campaña empieza con el agricultor.",
+      "body": "Quien cultiva conoce su cosecha. Nosotros conocemos la demanda del mercado. Compartimos esa información para encontrar una salida comercial a cada lote.",
       "points": [
         {
           "title": "Origen",
@@ -127,21 +127,21 @@
     },
     "buyers": {
       "eyebrow": "A quién vendemos",
-      "title": "Un socio para quien compra en volumen.",
-      "body": "Trabajamos con compradores profesionales que necesitan producto por cajas y palés, con continuidad y trato directo.",
+      "title": "Venta por cajas y palés.",
+      "body": "Atendemos a profesionales que necesitan fruta y hortaliza en volumen y contacto directo con el equipo comercial.",
       "list": [
         "Mayoristas de frutas y hortalizas",
         "Empresas distribuidoras",
         "Supermercados y cadenas de alimentación",
         "Empresas de comercialización alimentaria",
-        "Compradores nacionales e internacionales"
+        "Clientes nacionales e internacionales"
       ],
       "cta": "Información para profesionales"
     },
     "experience": {
       "eyebrow": "Trayectoria",
       "title": "Tres décadas en el comercio mayorista de frutas y hortalizas.",
-      "body": "Desde 1995 hemos visto cambiar el mercado, los orígenes y los hábitos de compra. Lo que se mantiene es la forma de trabajar: conocer el producto, cumplir con lo acordado y cuidar cada relación comercial.",
+      "body": "Desde 1995 trabajamos en Mercabarna. Campaña tras campaña, mantenemos el contacto directo con quienes cultivan la fruta y con quienes la distribuyen.",
       "yearLabel": "Inicio de nuestra trayectoria"
     },
     "mercabarna": {
@@ -149,7 +149,7 @@
       "title": "En el corazón del abastecimiento alimentario de Barcelona.",
       "body": "Nuestros puestos están en el pabellón E de Mercabarna, uno de los grandes mercados mayoristas de alimentación de Europa. Allí recibimos el producto de nuestros proveedores y allí lo retiran nuestros clientes.",
       "pickupTitle": "Cómo funciona la recogida",
-      "pickup": "Los compradores retiran la mercancía en nuestros puestos con su propio vehículo, transportista o camión contratado. También los compradores internacionales organizan su transporte desde Mercabarna.",
+      "pickup": "Cada cliente organiza el transporte desde nuestros puestos, con vehículo propio o con un transportista, también para envíos internacionales.",
       "cta": "Cómo llegar"
     },
     "producers": {
@@ -175,31 +175,31 @@
     "hero": {
       "eyebrow": "Empresa",
       "title": "Conocer el producto y a quienes lo cultivan.",
-      "lead": "Somos una empresa mayorista de frutas y hortalizas con sede comercial en Mercabarna. Nuestra fortaleza está en saber comprar, seleccionar el producto adecuado y conectar buenos orígenes con compradores profesionales."
+      "lead": "Colaboramos con agricultores y proveedores para comercializar su mercancía en Mercabarna, desde la llegada de cada lote hasta la venta al cliente profesional."
     },
     "about": {
       "eyebrow": "Quiénes somos",
       "title": "Un mayorista hortofrutícola de Barcelona.",
-      "body1": "Fruites del Baix Llobregat, S.L. se dedica al comercio mayorista de frutas y hortalizas. Compramos a productores y proveedores, recibimos el género en nuestros puestos de Mercabarna y lo comercializamos entre mayoristas, distribuidores, supermercados, cadenas de alimentación y compradores internacionales.",
+      "body1": "En nuestros puestos recibimos y revisamos la fruta y la hortaliza que nos confían nuestros colaboradores. La vendemos a mayoristas, distribuidores, supermercados y cadenas de alimentación de España y otros países.",
       "body2": "Nuestro nombre habla de un territorio, el Baix Llobregat, con una larga tradición hortícola. Hoy trabajamos un surtido amplio de producto nacional, que cambia con cada temporada y con las oportunidades que ofrece el mercado."
     },
     "history": {
       "eyebrow": "Trayectoria",
       "title": "Desde 1995 en el comercio mayorista.",
-      "body": "Llevamos alrededor de tres décadas comprando y vendiendo frutas y hortalizas. Esta experiencia nos permite interpretar cada campaña, valorar el producto con rapidez y responder a lo que necesitan nuestros clientes."
+      "body": "Tres décadas en Mercabarna nos han enseñado a reconocer cómo cambia la demanda a lo largo de cada campaña y a compartir esa información con los agricultores."
     },
     "mercabarna": {
       "eyebrow": "Presencia en Mercabarna",
       "title": "Pabellón E, puestos 5007, 5037 y 5038.",
-      "body": "Mercabarna reúne a buena parte del comercio mayorista alimentario de Cataluña y es punto de encuentro de compradores de toda España y de otros países. Estar allí nos permite tratar directamente con proveedores y clientes cada día."
+      "body": "Mercabarna reúne a buena parte del comercio mayorista alimentario de Cataluña y es punto de encuentro de clientes de toda España y de otros países. Estar allí nos permite tratar directamente con proveedores y clientes cada día."
     },
     "howWeWork": {
       "eyebrow": "Forma de trabajar",
-      "title": "Del origen al comprador, paso a paso.",
+      "title": "Del campo al cliente, paso a paso.",
       "steps": [
         {
-          "title": "Compra en origen",
-          "text": "Compramos a productores y proveedores que conocemos, principalmente en España."
+          "title": "Colaboración en origen",
+          "text": "Acordamos con agricultores y proveedores qué productos nos enviarán, en qué cantidades y en qué fechas."
         },
         {
           "title": "Recepción en Mercabarna",
@@ -218,12 +218,12 @@
     "producers": {
       "eyebrow": "Relaciones con productores",
       "title": "Relaciones que se construyen campaña a campaña.",
-      "body": "Mantenemos un trato cercano con productores y proveedores de calidad. Estas relaciones, construidas con el tiempo, nos dan acceso a buen género y nos permiten detectar oportunidades de compra. También trabajamos algunos productos propios."
+      "body": "Hablamos con nuestros colaboradores sobre cómo se vende su mercancía en Mercabarna. Sus previsiones de cosecha y las necesidades de los clientes nos ayudan a planificar las siguientes entregas."
     },
     "selection": {
       "eyebrow": "Selección del producto",
       "title": "El producto adecuado para cada cliente.",
-      "body": "No todos los compradores necesitan lo mismo. Escuchamos qué busca cada cliente y le orientamos hacia el género que encaja con su canal, su cliente final y su momento de compra."
+      "body": "Escuchamos a cada cliente y le orientamos sobre el calibre, la presentación y la cantidad que mejor se adaptan a su negocio."
     },
     "market": {
       "eyebrow": "Conocimiento del mercado",
@@ -254,14 +254,14 @@
     },
     "cta": {
       "title": "¿Quieres trabajar con nosotros?",
-      "body": "Tanto si compras como si produces, estaremos encantados de conocerte."
+      "body": "¿Cultivas, distribuyes o vendes fruta y hortaliza? Hablemos de cómo colaborar."
     }
   },
   "products": {
     "hero": {
       "eyebrow": "Productos",
       "title": "Cada temporada, lo mejor de cada origen.",
-      "lead": "Comercializamos frutas y hortalizas para compradores profesionales. El surtido cambia con cada campaña: estas son algunas de las referencias y familias de producto con las que trabajamos."
+      "lead": "Vendemos las frutas y hortalizas que nos confían agricultores y proveedores. El surtido varía según la campaña."
     },
     "featuredTitle": "Especialidades destacadas",
     "featuredBody": "Productos especialmente relevantes en nuestras campañas. Su disponibilidad depende de la temporada.",
@@ -302,7 +302,7 @@
       "artichoke": {
         "name": "Alcachofa del Prat",
         "tag": "Proximidad",
-        "description": "Uno de nuestros productos más representativos, con una fuerte vinculación al territorio del Baix Llobregat. Un clásico de la temporada fría muy apreciado por el comprador exigente.",
+        "description": "Uno de nuestros productos más representativos, con una fuerte vinculación al territorio del Baix Llobregat. Un clásico de la temporada fría muy apreciado por el cliente exigente.",
         "season": "Otoño – primavera"
       },
       "mandarin": {
@@ -344,12 +344,12 @@
   "professionals": {
     "hero": {
       "eyebrow": "Para profesionales",
-      "title": "Frutas y hortalizas al por mayor para quien compra en serio.",
-      "lead": "Atendemos a mayoristas, distribuidores, supermercados, cadenas de alimentación, empresas del sector y compradores internacionales que buscan producto seleccionado y un interlocutor fiable en Mercabarna."
+      "title": "Frutas y hortalizas para tu negocio.",
+      "lead": "Atendemos a mayoristas, distribuidores, supermercados, cadenas de alimentación, empresas del sector y clientes internacionales que buscan producto seleccionado y un interlocutor fiable en Mercabarna."
     },
     "audience": {
       "eyebrow": "Con quién trabajamos",
-      "title": "Compradores profesionales, nacionales e internacionales.",
+      "title": "Clientes profesionales, nacionales e internacionales.",
       "list": [
         {
           "title": "Mayoristas",
@@ -361,11 +361,11 @@
         },
         {
           "title": "Supermercados y cadenas",
-          "text": "Compradores de supermercados y cadenas de alimentación."
+          "text": "Equipos de supermercados y cadenas de alimentación."
         },
         {
-          "title": "Compradores internacionales",
-          "text": "Empresas de otros países que compran en Mercabarna y organizan su propio transporte."
+          "title": "Clientes internacionales",
+          "text": "Empresas de otros países que organizan la recogida de sus pedidos en Mercabarna."
         },
         {
           "title": "Empresas alimentarias",
@@ -380,7 +380,7 @@
     },
     "advantages": {
       "eyebrow": "Por qué trabajar con nosotros",
-      "title": "Lo que aportamos a tu compra.",
+      "title": "Cómo te ayudamos a elegir el producto.",
       "list": [
         {
           "title": "Calidad de producto",
@@ -409,7 +409,7 @@
       ]
     },
     "model": {
-      "eyebrow": "Modelo de compraventa",
+      "eyebrow": "Venta y recogida",
       "title": "Cómo trabajamos con nuestros clientes.",
       "steps": [
         {
@@ -439,10 +439,10 @@
     "communication": {
       "eyebrow": "Comunicación comercial",
       "title": "Un interlocutor directo.",
-      "body": "Preferimos el trato directo: teléfono, WhatsApp y conversación en el mercado. Si es tu primera compra, escríbenos y te explicamos cómo trabajamos."
+      "body": "Llámanos, escríbenos por WhatsApp o ven a vernos al mercado. Te explicaremos cómo preparar tu primer pedido."
     },
     "form": {
-      "eyebrow": "Contacto para compradores",
+      "eyebrow": "Contacto para clientes",
       "title": "Solicita información o disponibilidad.",
       "body": "Dinos qué producto buscas, en qué cantidad y para cuándo."
     }
@@ -451,7 +451,7 @@
     "hero": {
       "eyebrow": "Productores y proveedores",
       "title": "Creemos en las relaciones que empiezan con un buen producto.",
-      "lead": "Buscamos productores y proveedores de frutas y hortalizas que quieran llegar a compradores profesionales a través de un canal mayorista en Mercabarna."
+      "lead": "Si eres agricultor o proveedor, cuéntanos qué producto tienes y cuándo estará disponible. Valoraremos juntos cómo vender tu mercancía en Mercabarna."
     },
     "who": {
       "eyebrow": "A quién buscamos",
@@ -500,7 +500,7 @@
           "text": "Si hay encaje, te contactamos para conocer mejor tu producto y hablar de cómo trabajar juntos."
         }
       ],
-      "note": "Revisamos con interés cada propuesta. Contactar con nosotros no implica un compromiso de compra por ninguna de las partes."
+      "note": "Estudiamos cada propuesta. El primer contacto no compromete a ninguna de las partes."
     },
     "form": {
       "eyebrow": "Contacto para proveedores",
@@ -512,7 +512,7 @@
     "hero": {
       "eyebrow": "Contacto",
       "title": "Hablemos de producto.",
-      "lead": "Nuestro equipo comercial atiende a compradores profesionales y a productores y proveedores. Elige el canal que prefieras."
+      "lead": "Nuestro equipo comercial atiende a clientes profesionales, agricultores y proveedores. Elige cómo contactar con nosotros."
     },
     "info": {
       "title": "Datos de contacto",
@@ -534,7 +534,7 @@
     }
   },
   "footer": {
-    "description": "Comercio mayorista de frutas y hortalizas en Mercabarna. Producto seleccionado para compradores profesionales, nacionales e internacionales.",
+    "description": "Colaboramos con agricultores y proveedores para vender su fruta y hortaliza a profesionales de España y otros países desde Mercabarna.",
     "navTitle": "Navegación",
     "contactTitle": "Contacto",
     "legalTitle": "Información legal",
@@ -694,7 +694,7 @@
     "call": "Llamar",
     "message": {
       "general": "Hola, os escribo desde la web. Quería consultar disponibilidad de:",
-      "buyer": "Hola, os escribo desde la web. Quiero comprar.\nProducto:\nCantidad:\nPara cuándo:",
+      "buyer": "Hola, quería consultar la disponibilidad para un pedido.\nProducto:\nCantidad:\nPara cuándo:",
       "supplier": "Hola, os escribo desde la web. Soy productor/proveedor.\nProducto:\nOrigen:\nVolumen aproximado:"
     }
   }
