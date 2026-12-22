@@ -8,15 +8,15 @@
     },
     "company": {
       "title": "O firmie: hurtownicy owoców i warzyw na Mercabarnie",
-      "description": "Poznaj Fruites del Baix Llobregat: trzy dekady zakupu i sprzedaży owoców i warzyw na Mercabarnie w Barcelonie, oparte na bliskiej współpracy z producentami."
+      "description": "Od 1995 roku budujemy na rynku Mercabarna trwałe relacje handlowe z producentami, spółdzielniami i dostawcami."
     },
     "products": {
-      "title": "Owoce i warzywa hurtowo: produkty sezonowe",
-      "description": "Karczoch z El Prat, mandarynki, melony, bakłażany i asortyment owoców i warzyw zmieniający się z każdym sezonem. Sprawdź dostępność dla klientów biznesowych."
+      "title": "Hurtownia hiszpańskich warzyw w Barcelonie",
+      "description": "Cukinia, bakłażany, papryka, ogórki i pomidory z Almeríi w hurcie. Zapytaj też o klementynki i pomarańcze z liśćmi z Huelvy."
     },
     "professionals": {
       "title": "Dla firm: hurtowy zakup owoców i warzyw z Hiszpanii",
-      "description": "Hurtownie, dystrybutorzy, supermarkety i kupcy zagraniczni: wyselekcjonowane produkty na Mercabarnie z odbiorem na naszych stoiskach. Zapytaj o ofertę."
+      "description": "Francja jest naszym głównym rynkiem eksportowym. Dzięki doświadczeniu we współpracy z francuskimi odbiorcami dobieramy hiszpańskie owoce i warzywa zgodnie z ich wymaganiami dotyczącymi kalibru i opakowania."
     },
     "suppliers": {
       "title": "Producenci i dostawcy: kanał hurtowy na Mercabarnie",
@@ -83,9 +83,9 @@
   "home": {
     "hero": {
       "eyebrow": "Hurtownicy owoców i warzyw · Mercabarna",
-      "title": "Jakość rodzi się u źródła.",
-      "subtitle": "Wyselekcjonowane owoce i warzywa dla profesjonalistów. Z Mercabarny łączymy dobrych producentów z dużymi odbiorcami.",
-      "ctaPrimary": "Poznaj nasze produkty",
+      "title": "Trzy pokolenia, jeden fach.",
+      "subtitle": "Od 1995 roku sprzedajemy owoce i warzywa na rynku Mercabarna. Wspólnie z rolnikami dbamy o godziwą cenę za plony i szukamy odbiorcy dla każdej partii.",
+      "ctaPrimary": "Zobacz produkty",
       "ctaSecondary": "Kontakt",
       "facts": {
         "since": "W branży od 1995 roku",
@@ -95,9 +95,9 @@
     },
     "intro": {
       "eyebrow": "Kim jesteśmy",
-      "title": "Hurtowy handel owocami i warzywami oparty na umiejętnym zakupie.",
-      "body1": "Fruites del Baix Llobregat to hurtownia owoców i warzyw ze stoiskami na Mercabarnie, głównym rynku hurtowym żywności w Barcelonie. Kupujemy od producentów i dostawców, głównie z Hiszpanii, i sprzedajemy towar profesjonalnym odbiorcom.",
-      "body2": "Nasza praca zaczyna się na długo przed dotarciem towaru na rynek: znamy regiony upraw, starannie wybieramy, od kogo kupujemy, i oferujemy każdemu klientowi produkt dopasowany do jego działalności.",
+      "title": "Partner handlowy producentów",
+      "body1": "Na rynku Mercabarna sprzedajemy owoce i warzywa naszych rolników i dostawców. W każdym sezonie dążymy do uzyskania jak najlepszych wyników dla producentów, uwzględniając potrzeby odbiorców.",
+      "body2": "Codziennie porównujemy dostawy z zapotrzebowaniem hurtowników i dystrybutorów, aby uzyskać cenę odpowiadającą wartości produktu.",
       "link": "Poznaj firmę"
     },
     "featured": {
@@ -108,8 +108,8 @@
     },
     "origin": {
       "eyebrow": "Pochodzenie i selekcja",
-      "title": "Umiejętny zakup to połowa sukcesu.",
-      "body": "Jakość tego, co sprzedajemy, zależy od tego, gdzie i od kogo kupujemy. Dlatego poświęcamy czas na poznanie naszych dostawców i kontrolę przyjmowanego towaru.",
+      "title": "Z pola na rynek",
+      "body": "Ustalamy z producentem harmonogram, przewidywane ilości i sposób pakowania.",
       "points": [
         {
           "title": "Pochodzenie",
@@ -175,18 +175,18 @@
     "hero": {
       "eyebrow": "O firmie",
       "title": "Znać produkt i ludzi, którzy go uprawiają.",
-      "lead": "Jesteśmy hurtownią owoców i warzyw z siedzibą handlową na Mercabarnie. Naszą siłą jest umiejętność zakupu, wybór właściwego produktu i łączenie dobrych regionów upraw z profesjonalnymi odbiorcami."
+      "lead": "Codziennie porównujemy dostawy z zapotrzebowaniem hurtowników i dystrybutorów, aby uzyskać cenę odpowiadającą wartości produktu."
     },
     "about": {
       "eyebrow": "Kim jesteśmy",
       "title": "Hurtownia owoców i warzyw z Barcelony.",
-      "body1": "Fruites del Baix Llobregat, S.L. zajmuje się hurtowym handlem owocami i warzywami. Kupujemy od producentów i dostawców, przyjmujemy towar na naszych stoiskach na Mercabarnie i sprzedajemy go hurtowniom, dystrybutorom, supermarketom, sieciom spożywczym i kupcom zagranicznym.",
+      "body1": "Na rynku Mercabarna sprzedajemy owoce i warzywa naszych rolników i dostawców. W każdym sezonie dążymy do uzyskania jak najlepszych wyników dla producentów, uwzględniając potrzeby odbiorców.",
       "body2": "Nasza nazwa nawiązuje do regionu Baix Llobregat pod Barceloną, o długiej tradycji ogrodniczej. Dziś oferujemy szeroki asortyment hiszpańskich produktów, który zmienia się z każdym sezonem i wraz z okazjami rynkowymi."
     },
     "history": {
       "eyebrow": "Doświadczenie",
       "title": "W handlu hurtowym od 1995 roku.",
-      "body": "Od około trzech dekad kupujemy i sprzedajemy owoce i warzywa. To doświadczenie pozwala nam trafnie odczytywać każdą kampanię, szybko oceniać towar i odpowiadać na potrzeby klientów."
+      "body": "Od 1995 roku budujemy na rynku Mercabarna trwałe relacje handlowe z producentami, spółdzielniami i dostawcami."
     },
     "mercabarna": {
       "eyebrow": "Obecność na Mercabarnie",
@@ -198,8 +198,8 @@
       "title": "Od źródła do odbiorcy, krok po kroku.",
       "steps": [
         {
-          "title": "Zakup u źródła",
-          "text": "Kupujemy od znanych nam producentów i dostawców, głównie z Hiszpanii."
+          "title": "Pochodzenie",
+          "text": "Ustalamy z producentem harmonogram, przewidywane ilości i sposób pakowania."
         },
         {
           "title": "Przyjęcie na Mercabarnie",
@@ -218,7 +218,7 @@
     "producers": {
       "eyebrow": "Relacje z producentami",
       "title": "Relacje budowane kampania po kampanii.",
-      "body": "Utrzymujemy bliski kontakt z rzetelnymi producentami i dostawcami. Te budowane latami relacje dają nam dostęp do dobrego towaru i pomagają dostrzegać okazje zakupowe. Oferujemy również niektóre produkty własne."
+      "body": "Wspólnie śledzimy przebieg sezonu. Gdy zmienia się popyt, od razu Cię informujemy i sprawnie szukamy odbiorców w Hiszpanii i za granicą."
     },
     "selection": {
       "eyebrow": "Selekcja produktów",
@@ -302,13 +302,13 @@
       "artichoke": {
         "name": "Karczoch z El Prat",
         "tag": "Produkt lokalny",
-        "description": "Jeden z naszych najbardziej charakterystycznych produktów, silnie związany z regionem Baix Llobregat. Klasyk chłodnej pory roku, ceniony przez wymagających kupców.",
+        "description": "Karczoch z El Prat w regionie Baix Llobregat. Na rynek francuski oferujemy też duże zielone karczochy.",
         "season": "Jesień – wiosna"
       },
       "mandarin": {
-        "name": "Mandarynki z Huelvy",
+        "name": "Klementynki",
         "tag": "Cytrusy",
-        "description": "Oferujemy dwie marki mandarynek z regionu Huelva: Tartessos i 7 Sabores del Atlántico. Klementynki i pomarańcze z Huelvy sprzedajemy z liśćmi.",
+        "description": "Klementynki z Huelvy z liśćmi. Marki mandarynek: Tartessos i 7 Sabores del Atlántico.",
         "season": "Jesień – zima"
       },
       "melon": {
@@ -320,19 +320,49 @@
       "eggplant": {
         "name": "Bakłażan",
         "tag": "Warzywa",
-        "description": "Jedna z naszych stałych pozycji. Warzywo z upraw hiszpańskich, stale obecne w asortymencie w zależności od kampanii i regionu.",
+        "description": "Czarny bakłażan z Almeríi i innych regionów Hiszpanii zależnie od sezonu.",
         "season": "Zależnie od regionu i kampanii"
       },
       "pepper": {
         "name": "Papryka",
         "tag": "Warzywa",
-        "description": "Papryka z Almeríi: Lamuyo czerwona i zielona oraz California czerwona, zielona i żółta.",
+        "description": "Z Almeríi: Lamuyo czerwona i zielona, California czerwona, zielona i żółta oraz papryka typu włoskiego.",
         "season": "Zależnie od regionu i kampanii"
       },
       "zucchini": {
         "name": "Cukinia",
         "tag": "Warzywa",
-        "description": "Kolejne stałe warzywo w naszym asortymencie, pochodzące z różnych regionów uprawy w Hiszpanii.",
+        "description": "Zielona i biała cukinia z hiszpańskich upraw, m.in. z Almeríi.",
+        "season": "Zależnie od regionu i kampanii"
+      },
+      "orange": {
+        "name": "Pomarańcze z liśćmi",
+        "tag": "Cytrusy",
+        "description": "Pomarańcze z Huelvy oferowane z liśćmi.",
+        "season": "Jesień – zima"
+      },
+      "cucumber": {
+        "name": "Ogórek",
+        "tag": "Warzywa",
+        "description": "Typ holenderski, francuski i mini z Almeríi.",
+        "season": "Zależnie od regionu i kampanii"
+      },
+      "tomato": {
+        "name": "Pomidor",
+        "tag": "Warzywa",
+        "description": "Pomidory gałązkowe, gruszkowe i okrągłe z Almeríi.",
+        "season": "Zależnie od regionu i kampanii"
+      },
+      "watermelon": {
+        "name": "Arbuz",
+        "tag": "Melony i arbuzy",
+        "description": "Arbuzy czarne oraz pasiaste bez pestek.",
+        "season": "Wiosna – lato"
+      },
+      "seasonal": {
+        "name": "Owoce sezonowe",
+        "tag": "Owoce sezonowe",
+        "description": "Zapytaj o pochodzenie i dostępne opakowania w bieżącym sezonie.",
         "season": "Zależnie od regionu i kampanii"
       }
     },
@@ -409,7 +439,7 @@
       ]
     },
     "model": {
-      "eyebrow": "Model współpracy",
+      "eyebrow": "Dla firm",
       "title": "Jak współpracujemy z klientami.",
       "steps": [
         {
@@ -451,7 +481,7 @@
     "hero": {
       "eyebrow": "Producenci i dostawcy",
       "title": "Wierzymy w relacje, które zaczynają się od dobrego produktu.",
-      "lead": "Szukamy producentów i dostawców owoców i warzyw, którzy chcą docierać do profesjonalnych odbiorców przez kanał hurtowy na Mercabarnie."
+      "lead": "Na rynku Mercabarna sprzedajemy owoce i warzywa naszych rolników i dostawców. W każdym sezonie dążymy do uzyskania jak najlepszych wyników dla producentów, uwzględniając potrzeby odbiorców."
     },
     "who": {
       "eyebrow": "Kogo szukamy",
@@ -466,20 +496,20 @@
       ]
     },
     "values": {
-      "eyebrow": "Co cenimy",
-      "title": "Dobry towar i relacje oparte na zaufaniu.",
+      "eyebrow": "Producenci i dostawcy",
+      "title": "Partner handlowy producentów",
       "list": [
         {
-          "title": "Stała jakość",
-          "text": "Dobrze uprawiony i przygotowany produkt o jakości utrzymującej się przez całą kampanię."
+          "title": "Rynek",
+          "text": "Codziennie porównujemy dostawy z zapotrzebowaniem hurtowników i dystrybutorów, aby uzyskać cenę odpowiadającą wartości produktu."
         },
         {
           "title": "Jasne informacje",
-          "text": "Pochodzenie, kalendarz kampanii i orientacyjne wolumeny przedstawione w przejrzysty sposób."
+          "text": "Wspólnie śledzimy przebieg sezonu. Gdy zmienia się popyt, od razu Cię informujemy i sprawnie szukamy odbiorców w Hiszpanii i za granicą."
         },
         {
           "title": "Długoterminowa perspektywa",
-          "text": "Chęć budowania relacji, która rozwija się z każdą kampanią."
+          "text": "Od 1995 roku budujemy na rynku Mercabarna trwałe relacje handlowe z producentami, spółdzielniami i dostawcami."
         }
       ]
     },
@@ -686,7 +716,16 @@
     "askLong": "Zapytaj o cenę przez WhatsApp",
     "all": "Zobacz wszystkie produkty ({count})",
     "message": "Dzień dobry, chcę zapytać o cenę: {product}",
-    "demo": "Przykład: tutaj pojawią się Wasze produkty"
+    "demo": "Przykład: tutaj pojawią się Wasze produkty",
+    "title": "Główne produkty",
+    "filters": [
+      "Wszystkie",
+      "Wiosna",
+      "Lato",
+      "Jesień",
+      "Zima"
+    ],
+    "intro": "Sezony są orientacyjne. Skontaktuj się z nami, aby potwierdzić dostępność. Zamówienia na skrzynki i palety. Nasz zespół potwierdzi sposób pakowania każdej partii."
   },
   "direct": {
     "body": "Odpowiada bezpośrednio nasz dział handlowy. Najszybciej przez WhatsApp.",
@@ -697,5 +736,18 @@
       "buyer": "Dzień dobry, piszę ze strony internetowej. Chcę kupić.\nProdukt:\nIlość:\nNa kiedy:",
       "supplier": "Dzień dobry, piszę ze strony internetowej. Jestem producentem/dostawcą.\nProdukt:\nPochodzenie:\nPrzybliżony wolumen:"
     }
+  },
+  "trade": {
+    "founded": "Rok założenia",
+    "years": "Lat doświadczenia",
+    "stands": "Stoiska na rynku Mercabarna",
+    "hall": "Pawilon",
+    "reach": "Sprzedaż krajowa i międzynarodowa",
+    "daily": "Zapytaj o najnowsze dostawy, ceny i okazje handlowe.",
+    "request": "Poproś o dzisiejszy cennik przez WhatsApp",
+    "message": "Dzień dobry, reprezentuję firmę zainteresowaną zakupem hurtowym. Proszę o dzisiejszy cennik i informację o dostępności produktów.",
+    "france": "Hurtownicy i dystrybutorzy we Francji",
+    "selection": "Francja jest naszym głównym rynkiem eksportowym. Dzięki doświadczeniu we współpracy z francuskimi odbiorcami dobieramy hiszpańskie owoce i warzywa zgodnie z ich wymaganiami dotyczącymi kalibru i opakowania.",
+    "orders": "Zapewniamy bezpośrednią obsługę w języku francuskim. Zależnie od sezonu przygotowujemy zamówienia na skrzynki i palety według potrzeb klienta. Warunki handlowe i logistyczne ustalamy dla każdej transakcji z myślą o stałej współpracy."
   }
 }

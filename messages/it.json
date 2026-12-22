@@ -8,15 +8,15 @@
     },
     "company": {
       "title": "Azienda ortofrutticola a Mercabarna",
-      "description": "Scopri Fruites del Baix Llobregat e trent’anni di lavoro a fianco dei produttori."
+      "description": "Dal 1995 lavoriamo a Mercabarna con produttori, cooperative e fornitori per costruire rapporti commerciali duraturi."
     },
     "products": {
-      "title": "Ortofrutta di stagione all’ingrosso",
-      "description": "Carciofi del Prat, mandarini, meloni e melanzane. Chiedici quali prodotti sono disponibili in questa stagione."
+      "title": "Grossista di ortaggi spagnoli a Barcellona",
+      "description": "Zucchine, melanzane, peperoni, cetrioli e pomodori di Almería all’ingrosso. Scopri anche le clementine e le arance con foglia di Huelva."
     },
     "professionals": {
       "title": "Acquisti all’ingrosso per professionisti",
-      "description": "Ortofrutta selezionata per grossisti, distributori, supermercati e clienti esteri con ritiro a Mercabarna."
+      "description": "La Francia è il nostro principale mercato estero. L’esperienza con gli acquirenti francesi ci permette di selezionare ortofrutta spagnola in base alle loro esigenze di calibro e confezionamento."
     },
     "suppliers": {
       "title": "Produttori e fornitori a Mercabarna",
@@ -83,9 +83,9 @@
   "home": {
     "hero": {
       "eyebrow": "Ortofrutta all’ingrosso · Mercabarna",
-      "title": "La qualità nasce all’origine.",
-      "subtitle": "Selezioniamo frutta e verdura per i professionisti del mercato spagnolo e internazionale.",
-      "ctaPrimary": "Scopri i prodotti",
+      "title": "Tre generazioni, un solo mestiere.",
+      "subtitle": "Dal 1995 commercializziamo frutta e verdura a Mercabarna. Lavoriamo al fianco degli agricoltori per valorizzare ogni raccolto e trovare un acquirente per ogni partita.",
+      "ctaPrimary": "Vedi i prodotti",
       "ctaSecondary": "Contattaci",
       "facts": {
         "since": "Attivi dal 1995",
@@ -95,9 +95,9 @@
     },
     "intro": {
       "eyebrow": "Chi siamo",
-      "title": "Ortofrutta all’ingrosso a Barcellona.",
-      "body1": "Fruites del Baix Llobregat opera a Mercabarna, il mercato agroalimentare di Barcellona. Acquistiamo soprattutto da produttori e fornitori spagnoli e vendiamo a clienti professionali.",
-      "body2": "Prima dell’arrivo della merce al mercato seguiamo le campagne e scegliamo con i produttori i lotti più adatti ai nostri clienti.",
+      "title": "Partner commerciali dei produttori",
+      "body1": "A Mercabarna commercializziamo i prodotti dei nostri agricoltori e fornitori. In ogni campagna cerchiamo di conciliare la redditività del produttore con le esigenze di chi acquista.",
+      "body2": "Ogni giorno confrontiamo gli arrivi con la domanda di grossisti e distributori per difendere il valore dei prodotti.",
       "link": "Scopri l’azienda"
     },
     "featured": {
@@ -108,8 +108,8 @@
     },
     "origin": {
       "eyebrow": "Origine e selezione",
-      "title": "Scegliere bene alla fonte.",
-      "body": "Per selezionare la merce valutiamo chi la coltiva, dove cresce e quando viene raccolta.",
+      "title": "Dal campo al mercato",
+      "body": "Concordiamo con il produttore il calendario, i volumi previsti e il confezionamento.",
       "points": [
         {
           "title": "Origine",
@@ -175,18 +175,18 @@
     "hero": {
       "eyebrow": "Azienda",
       "title": "Conosciamo i prodotti e chi li coltiva.",
-      "lead": "Siamo grossisti di frutta e verdura a Mercabarna, Barcellona, dal 1995."
+      "lead": "Ogni giorno confrontiamo gli arrivi con la domanda di grossisti e distributori per difendere il valore dei prodotti."
     },
     "about": {
       "eyebrow": "Chi siamo",
       "title": "Un grossista ortofrutticolo a Mercabarna.",
-      "body1": "Fruites del Baix Llobregat, S.L. acquista e vende frutta e verdura all’ingrosso a clienti professionali.",
+      "body1": "A Mercabarna commercializziamo i prodotti dei nostri agricoltori e fornitori. In ogni campagna cerchiamo di conciliare la redditività del produttore con le esigenze di chi acquista.",
       "body2": "Il nostro nome richiama il Baix Llobregat, un territorio agricolo vicino a Barcellona. Lavoriamo anche con altre zone di produzione spagnole."
     },
     "history": {
       "eyebrow": "La nostra storia",
       "title": "Nel commercio all’ingrosso dal 1995.",
-      "body": "Da circa trent’anni seguiamo le campagne ortofrutticole e le esigenze dei clienti."
+      "body": "Dal 1995 lavoriamo a Mercabarna con produttori, cooperative e fornitori per costruire rapporti commerciali duraturi."
     },
     "mercabarna": {
       "eyebrow": "A Mercabarna",
@@ -198,8 +198,8 @@
       "title": "Dal produttore al cliente, passo dopo passo.",
       "steps": [
         {
-          "title": "Acquisto all’origine",
-          "text": "Acquistiamo da produttori e fornitori in base alla stagione e alla domanda."
+          "title": "Origine",
+          "text": "Concordiamo con il produttore il calendario, i volumi previsti e il confezionamento."
         },
         {
           "title": "Arrivo a Mercabarna",
@@ -218,7 +218,7 @@
     "producers": {
       "eyebrow": "Rapporti con i produttori",
       "title": "La fiducia cresce nel tempo.",
-      "body": "Manteniamo un contatto diretto con i produttori per seguire le coltivazioni e programmare gli acquisti."
+      "body": "Seguiamo con te la campagna. Se la domanda cambia, ti informiamo direttamente e cerchiamo subito acquirenti in Spagna e all’estero."
     },
     "selection": {
       "eyebrow": "Selezione dei prodotti",
@@ -302,13 +302,13 @@
       "artichoke": {
         "name": "Carciofo del Prat",
         "tag": "Prodotto locale",
-        "description": "Un prodotto tipico del Baix Llobregat, particolarmente apprezzato nei mesi freddi.",
+        "description": "Carciofo del Prat, nel Baix Llobregat. Per la Francia trattiamo anche carciofi verdi di grosso calibro.",
         "season": "Autunno – primavera"
       },
       "mandarin": {
-        "name": "Mandarini di Huelva",
+        "name": "Clementine",
         "tag": "Agrumi",
-        "description": "Proponiamo due marchi di mandarini di Huelva: Tartessos e 7 Sabores del Atlántico. Le clementine e le arance di Huelva sono con foglie.",
+        "description": "Clementine di Huelva con foglia. Marchi di mandarini: Tartessos e 7 Sabores del Atlántico.",
         "season": "Autunno – inverno"
       },
       "melon": {
@@ -320,19 +320,49 @@
       "eggplant": {
         "name": "Melanzana",
         "tag": "Ortaggi",
-        "description": "La melanzana nera di Almería è tra i nostri ortaggi abituali.",
+        "description": "Melanzane nere di Almería e di altre regioni spagnole secondo la campagna.",
         "season": "Secondo origine e stagione"
       },
       "pepper": {
         "name": "Peperone",
         "tag": "Ortaggi",
-        "description": "Peperoni di Almería: Lamuyo rossi e verdi e California rossi, verdi e gialli.",
+        "description": "Da Almería: Lamuyo rossi e verdi, California rossi, verdi e gialli e peperoni italiani.",
         "season": "Secondo origine e stagione"
       },
       "zucchini": {
         "name": "Zucchina",
         "tag": "Ortaggi",
-        "description": "Proponiamo zucchine di Almería secondo la disponibilità delle aziende agricole.",
+        "description": "Zucchine verdi e bianche da diverse zone della Spagna, tra cui Almería.",
+        "season": "Secondo origine e stagione"
+      },
+      "orange": {
+        "name": "Arance con foglia",
+        "tag": "Agrumi",
+        "description": "Arance di Huelva presentate con foglia.",
+        "season": "Autunno – inverno"
+      },
+      "cucumber": {
+        "name": "Cetrioli",
+        "tag": "Ortaggi",
+        "description": "Olandesi, francesi e mini di Almería.",
+        "season": "Secondo origine e stagione"
+      },
+      "tomato": {
+        "name": "Pomodori",
+        "tag": "Ortaggi",
+        "description": "A grappolo, a pera e tondi di Almería.",
+        "season": "Secondo origine e stagione"
+      },
+      "watermelon": {
+        "name": "Angurie",
+        "tag": "Meloni e angurie",
+        "description": "Nere e striate senza semi.",
+        "season": "Primavera – estate"
+      },
+      "seasonal": {
+        "name": "Frutta di stagione",
+        "tag": "Frutta di stagione",
+        "description": "Chiedici le origini e i formati della campagna in corso.",
         "season": "Secondo origine e stagione"
       }
     },
@@ -409,7 +439,7 @@
       ]
     },
     "model": {
-      "eyebrow": "Acquisto e vendita",
+      "eyebrow": "Professionisti",
       "title": "Come acquistare da noi.",
       "steps": [
         {
@@ -451,7 +481,7 @@
     "hero": {
       "eyebrow": "Produttori e fornitori",
       "title": "Le nostre collaborazioni iniziano nei campi.",
-      "lead": "Cerchiamo produttori e fornitori interessati a vendere ortofrutta attraverso Mercabarna."
+      "lead": "A Mercabarna commercializziamo i prodotti dei nostri agricoltori e fornitori. In ogni campagna cerchiamo di conciliare la redditività del produttore con le esigenze di chi acquista."
     },
     "who": {
       "eyebrow": "Chi cerchiamo",
@@ -466,20 +496,20 @@
       ]
     },
     "values": {
-      "eyebrow": "Cosa cerchiamo",
-      "title": "Prodotti di qualità e rapporti di fiducia.",
+      "eyebrow": "Produttori e fornitori",
+      "title": "Partner commerciali dei produttori",
       "list": [
         {
-          "title": "Qualità costante",
-          "text": "Cura nella coltivazione, nella selezione e nella presentazione."
+          "title": "Mercato",
+          "text": "Ogni giorno confrontiamo gli arrivi con la domanda di grossisti e distributori per difendere il valore dei prodotti."
         },
         {
           "title": "Informazioni chiare",
-          "text": "Origine, calendario di raccolta e volumi disponibili."
+          "text": "Seguiamo con te la campagna. Se la domanda cambia, ti informiamo direttamente e cerchiamo subito acquirenti in Spagna e all’estero."
         },
         {
           "title": "Continuità",
-          "text": "Interesse a costruire un rapporto commerciale duraturo."
+          "text": "Dal 1995 lavoriamo a Mercabarna con produttori, cooperative e fornitori per costruire rapporti commerciali duraturi."
         }
       ]
     },
@@ -686,7 +716,16 @@
     "askLong": "Chiedi il prezzo su WhatsApp",
     "all": "Vedi tutti i prodotti ({count})",
     "message": "Buongiorno, vorrei conoscere il prezzo di {product}.",
-    "demo": "Esempio dei prodotti in evidenza"
+    "demo": "Esempio dei prodotti in evidenza",
+    "title": "Prodotti principali",
+    "filters": [
+      "Tutti",
+      "Primavera",
+      "Estate",
+      "Autunno",
+      "Inverno"
+    ],
+    "intro": "Stagioni indicative. Contattaci per verificare la disponibilità. Ordini a casse e pallet. Verifica con il nostro team il confezionamento di ciascun lotto."
   },
   "direct": {
     "body": "Il reparto commerciale ti risponde direttamente. Per una risposta rapida scrivici su WhatsApp.",
@@ -697,5 +736,18 @@
       "buyer": "Buongiorno, vorrei verificare la disponibilità.\nProdotto:\nQuantità:\nData:",
       "supplier": "Buongiorno, sono un produttore o fornitore e vorrei presentarvi la mia offerta.\nProdotto:\nOrigine:\nVolume indicativo:"
     }
+  },
+  "trade": {
+    "founded": "Anno di fondazione",
+    "years": "Anni di esperienza",
+    "stands": "Posteggi a Mercabarna",
+    "hall": "Padiglione",
+    "reach": "Vendite nazionali e internazionali",
+    "daily": "Scopri gli ultimi arrivi, i prezzi e le opportunità del giorno.",
+    "request": "Richiedi il listino del giorno su WhatsApp",
+    "message": "Buongiorno, sono un acquirente professionale. Potete inviarmi le disponibilità e il listino di oggi?",
+    "france": "Grossisti e distributori in Francia",
+    "selection": "La Francia è il nostro principale mercato estero. L’esperienza con gli acquirenti francesi ci permette di selezionare ortofrutta spagnola in base alle loro esigenze di calibro e confezionamento.",
+    "orders": "Il nostro team ti segue direttamente in francese. Secondo la disponibilità stagionale prepariamo ordini su misura a casse e pallet. Concordiamo le condizioni commerciali e logistiche di ogni operazione per dare continuità alla collaborazione."
   }
 }

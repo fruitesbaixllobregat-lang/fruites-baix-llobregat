@@ -5,7 +5,7 @@ import type { ImageId } from "./images";
  *
  * Añadir un producto:
  *   1. Añade un objeto a `products` (id único, categoría, imagen del registro `images.ts`).
- *   2. Añade sus textos en los 5 archivos messages/<idioma>.json → "products.items.<id>"
+ *   2. Añade sus textos en los 6 archivos messages/<idioma>.json → "products.items.<id>"
  *      (name, tag, description, season). `npm run check:i18n` avisa si falta alguno.
  * Retirar un producto: elimina su objeto (y, opcionalmente, sus textos) o pon `visible: false`.
  *
@@ -36,6 +36,11 @@ export type Product = {
 };
 
 export const products: Product[] = [
+  { id: "cucumber", category: "vegetables", image: "vegetableBaskets", featured: false, visible: true },
+  { id: "tomato", category: "vegetables", image: "tomatoes", featured: false, visible: true },
+  { id: "watermelon", category: "melons", image: "watermelon", featured: false, visible: true },
+  { id: "orange", category: "citrus", image: "citrusPile", featured: false, visible: true },
+  { id: "seasonal", category: "seasonal", image: "peachTree", featured: false, visible: true },
   // Destacados mencionados por la empresa
   { id: "artichoke", category: "local", image: "artichokes", featured: true, visible: true },
   { id: "mandarin", category: "citrus", image: "mandarins", featured: true, visible: true },

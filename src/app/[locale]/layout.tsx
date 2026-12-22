@@ -38,7 +38,7 @@ export function generateStaticParams() {
 }
 
 /** Namespaces que necesitan los componentes de cliente (cabecera, productos del día, cookies). */
-const CLIENT_NAMESPACES = ["nav", "consent", "images", "today", "direct"] as const;
+const CLIENT_NAMESPACES = ["nav", "consent", "images", "today", "products", "direct"] as const;
 
 export default async function LocaleLayout({ children, params }: { children: ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;

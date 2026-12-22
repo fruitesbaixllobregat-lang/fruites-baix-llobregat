@@ -28,7 +28,7 @@ export function absoluteUrl(locale: Locale, href: AppPathname): string {
   return `${SITE_URL}${path === "/" ? "" : path}`;
 }
 
-/** Alternativas hreflang de una ruta en los 5 idiomas + x-default (versión en español). */
+/** Alternativas hreflang de una ruta en los 6 idiomas + x-default (versión en español). */
 export function languageAlternates(href: AppPathname): Record<string, string> {
   const out: Record<string, string> = {};
   for (const l of locales) out[l] = absoluteUrl(l, href);

@@ -1,3 +1,4 @@
+import { DailyList } from "@/components/contact/DailyList";
 import { getTranslations } from "next-intl/server";
 import { ContactPanel } from "@/components/contact/ContactPanel";
 import { PageHero } from "@/components/layout/PageHero";
@@ -21,6 +22,7 @@ type Item = { title: string; text: string };
 export default async function ProfessionalsPage({ params }: LocaleParams) {
   const locale = await resolveLocale(params);
   const t = await getTranslations("professionals");
+  const trade = await getTranslations("trade");
   const tn = await getTranslations("nav");
   const tc = await getTranslations("common");
 
@@ -39,6 +41,13 @@ export default async function ProfessionalsPage({ params }: LocaleParams) {
           {tc("checkAvailability")}
         </a>
       </PageHero>
+      <DailyList />
+      <section id="france" className="grain scroll-mt-24 bg-ivory-deep py-16">
+        <Container>
+          <SectionHeading title={trade("france")} body={trade("selection")} />
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone">{trade("orders")}</p>
+        </Container>
+      </section>
 
       {/* Con quién trabajamos */}
       <section className="py-16 lg:py-24">

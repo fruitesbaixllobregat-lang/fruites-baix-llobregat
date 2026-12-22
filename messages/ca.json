@@ -8,15 +8,15 @@
     },
     "company": {
       "title": "Empresa: majoristes hortofructícoles a Mercabarna",
-      "description": "Coneix Fruites del Baix Llobregat: tres dècades comprant i comercialitzant fruita i hortalisses a Mercabarna, amb una relació estreta amb els productors."
+      "description": "Des del 1995 treballem a Mercabarna amb productors, cooperatives i proveïdors per establir relacions comercials duradores."
     },
     "products": {
-      "title": "Fruita i hortalisses a l'engròs: productes de temporada",
-      "description": "Carxofa del Prat, mandarina, meló, albergínia i un assortiment de fruita i hortalisses que canvia amb cada campanya. Consulta la disponibilitat per a professionals."
+      "title": "Majorista de verdures a Barcelona i cítrics de Huelva",
+      "description": "Hortalisses d’Almeria a l’engròs: carbassó, albergínia, pebrot, cogombre i tomàquet. Consulta també clementines i taronges amb fulla."
     },
     "professionals": {
       "title": "Per a professionals: compra majorista de fruita i verdura",
-      "description": "Majoristes, distribuïdors, supermercats i compradors internacionals: producte seleccionat a Mercabarna, amb recollida a les nostres parades. Demana informació."
+      "description": "França és el nostre principal mercat internacional. L’experiència amb els compradors francesos ens permet seleccionar fruites i hortalisses espanyoles d’acord amb les seves exigències de calibre i presentació."
     },
     "suppliers": {
       "title": "Productors i proveïdors: canal majorista a Mercabarna",
@@ -83,9 +83,9 @@
   "home": {
     "hero": {
       "eyebrow": "Majoristes de fruita i hortalisses · Mercabarna",
-      "title": "La qualitat neix a l'origen.",
-      "subtitle": "Fruita i hortalisses seleccionades per a professionals. Des de Mercabarna, connectem bons productors amb grans compradors.",
-      "ctaPrimary": "Descobreix els nostres productes",
+      "title": "Tres generacions, un mateix ofici.",
+      "subtitle": "Des del 1995 comercialitzem fruites i hortalisses a Mercabarna. Treballem amb la pagesia per defensar el valor de cada collita i trobar comprador per a cada partida.",
+      "ctaPrimary": "Veure productes",
       "ctaSecondary": "Contactar",
       "facts": {
         "since": "Trajectòria des del 1995",
@@ -95,9 +95,9 @@
     },
     "intro": {
       "eyebrow": "Qui som",
-      "title": "Comerç majorista hortofructícola amb criteri de compra.",
-      "body1": "Fruites del Baix Llobregat és una empresa majorista de fruita i hortalisses amb parades a Mercabarna, el gran mercat d'abastament de Barcelona. Comprem a productors i proveïdors, principalment d'Espanya, i comercialitzem el producte entre compradors professionals.",
-      "body2": "La nostra feina comença molt abans que la mercaderia arribi al mercat: conèixer els orígens, triar bé a qui comprem i oferir a cada client el producte adequat per al seu negoci.",
+      "title": "Socis comercials de qui cultiva",
+      "body1": "A Mercabarna comercialitzem el producte dels nostres pagesos i proveïdors. Busquem el millor rendiment de cada campanya, equilibrant la rendibilitat del productor amb les necessitats del comprador.",
+      "body2": "Cada dia contrastem les entrades amb la demanda de majoristes i distribuïdors per defensar el valor del gènere.",
       "link": "Conèixer l'empresa"
     },
     "featured": {
@@ -108,8 +108,8 @@
     },
     "origin": {
       "eyebrow": "Origen i selecció",
-      "title": "Saber comprar és la meitat de l'ofici.",
-      "body": "La qualitat del que venem depèn d'on i a qui comprem. Per això dediquem temps a conèixer els nostres proveïdors i a revisar el gènere que rebem.",
+      "title": "Del camp al mercat",
+      "body": "Acordem amb el productor el calendari, els volums previstos i la presentació del gènere.",
       "points": [
         {
           "title": "Origen",
@@ -175,18 +175,18 @@
     "hero": {
       "eyebrow": "Empresa",
       "title": "Conèixer el producte i qui el cultiva.",
-      "lead": "Som una empresa majorista de fruita i hortalisses amb seu comercial a Mercabarna. La nostra fortalesa és saber comprar, seleccionar el producte adequat i connectar bons orígens amb compradors professionals."
+      "lead": "Cada dia contrastem les entrades amb la demanda de majoristes i distribuïdors per defensar el valor del gènere."
     },
     "about": {
       "eyebrow": "Qui som",
       "title": "Un majorista hortofructícola de Barcelona.",
-      "body1": "Fruites del Baix Llobregat, S.L. es dedica al comerç majorista de fruita i hortalisses. Comprem a productors i proveïdors, rebem el gènere a les nostres parades de Mercabarna i el comercialitzem entre majoristes, distribuïdors, supermercats, cadenes d'alimentació i compradors internacionals.",
+      "body1": "A Mercabarna comercialitzem el producte dels nostres pagesos i proveïdors. Busquem el millor rendiment de cada campanya, equilibrant la rendibilitat del productor amb les necessitats del comprador.",
       "body2": "El nostre nom parla d'un territori, el Baix Llobregat, amb una llarga tradició hortícola. Avui treballem un ampli assortiment de producte nacional, que canvia amb cada temporada i amb les oportunitats que ofereix el mercat."
     },
     "history": {
       "eyebrow": "Trajectòria",
       "title": "Des del 1995 en el comerç majorista.",
-      "body": "Fa prop de tres dècades que comprem i venem fruita i hortalisses. Aquesta experiència ens permet interpretar cada campanya, valorar el producte amb rapidesa i respondre al que necessiten els nostres clients."
+      "body": "Des del 1995 treballem a Mercabarna amb productors, cooperatives i proveïdors per establir relacions comercials duradores."
     },
     "mercabarna": {
       "eyebrow": "Presència a Mercabarna",
@@ -198,8 +198,8 @@
       "title": "De l'origen al comprador, pas a pas.",
       "steps": [
         {
-          "title": "Compra a l'origen",
-          "text": "Comprem a productors i proveïdors que coneixem, principalment a Espanya."
+          "title": "Origen",
+          "text": "Acordem amb el productor el calendari, els volums previstos i la presentació del gènere."
         },
         {
           "title": "Recepció a Mercabarna",
@@ -218,7 +218,7 @@
     "producers": {
       "eyebrow": "Relació amb els productors",
       "title": "Relacions que es construeixen campanya rere campanya.",
-      "body": "Mantenim un tracte proper amb productors i proveïdors de qualitat. Aquestes relacions, construïdes amb el temps, ens donen accés a bon gènere i ens permeten detectar oportunitats de compra. També treballem alguns productes propis."
+      "body": "Seguim amb tu l’evolució de la campanya. Si canvia la demanda, t’informem directament i busquem amb agilitat compradors nacionals i internacionals."
     },
     "selection": {
       "eyebrow": "Selecció del producte",
@@ -302,13 +302,13 @@
       "artichoke": {
         "name": "Carxofa del Prat",
         "tag": "Proximitat",
-        "description": "Un dels nostres productes més representatius, amb una forta vinculació al territori del Baix Llobregat. Un clàssic de la temporada freda molt apreciat pel comprador exigent.",
+        "description": "Carxofa del Prat, del Baix Llobregat. Per a França també treballem amb carxofa verda de calibre gros.",
         "season": "Tardor – primavera"
       },
       "mandarin": {
-        "name": "Mandarines de Huelva",
+        "name": "Clementines",
         "tag": "Cítrics",
-        "description": "Treballem amb dues marques de mandarines de Huelva: Tartessos i 7 Sabores del Atlántico. Les clementines i les taronges de Huelva se serveixen amb fulla.",
+        "description": "Clementines de Huelva amb fulla. Marques de mandarines: Tartessos i 7 Sabores del Atlántico.",
         "season": "Tardor – hivern"
       },
       "melon": {
@@ -320,19 +320,49 @@
       "eggplant": {
         "name": "Albergínia",
         "tag": "Hortalisses",
-        "description": "Una de les nostres referències habituals. Hortalissa de producció nacional, amb presència continuada al nostre assortiment segons la campanya i l'origen.",
+        "description": "Albergínia negra d’Almeria i altres orígens de l’Estat segons la campanya.",
         "season": "Segons origen i campanya"
       },
       "pepper": {
         "name": "Pebrot",
         "tag": "Hortalisses",
-        "description": "Pebrots d’Almeria: Lamuyo vermell i verd, i California vermell, verd i groc.",
+        "description": "D’Almeria: Lamuyo vermell i verd, California vermell, verd i groc, i italià.",
         "season": "Segons origen i campanya"
       },
       "zucchini": {
         "name": "Carbassó",
         "tag": "Hortalisses",
-        "description": "Una altra de les hortalisses habituals del nostre assortiment, procedent de diferents zones productores d'Espanya.",
+        "description": "Carbassó verd i blanc de zones productores espanyoles, entre les quals Almeria.",
+        "season": "Segons origen i campanya"
+      },
+      "orange": {
+        "name": "Taronja amb fulla",
+        "tag": "Cítrics",
+        "description": "Taronges de Huelva amb fulla.",
+        "season": "Tardor – hivern"
+      },
+      "cucumber": {
+        "name": "Cogombre",
+        "tag": "Hortalisses",
+        "description": "Holandès, francès i mini d’Almeria.",
+        "season": "Segons origen i campanya"
+      },
+      "tomato": {
+        "name": "Tomàquet",
+        "tag": "Hortalisses",
+        "description": "De branca, pera i bola d’Almeria.",
+        "season": "Segons origen i campanya"
+      },
+      "watermelon": {
+        "name": "Síndria",
+        "tag": "Melons i síndries",
+        "description": "Negra i ratllada sense llavors.",
+        "season": "Primavera – estiu"
+      },
+      "seasonal": {
+        "name": "Fruita de temporada",
+        "tag": "Fruita de temporada",
+        "description": "Consulta els orígens i els formats de la campanya en curs.",
         "season": "Segons origen i campanya"
       }
     },
@@ -409,7 +439,7 @@
       ]
     },
     "model": {
-      "eyebrow": "Model de compravenda",
+      "eyebrow": "Professionals",
       "title": "Com treballem amb els nostres clients.",
       "steps": [
         {
@@ -451,7 +481,7 @@
     "hero": {
       "eyebrow": "Productors i proveïdors",
       "title": "Creiem en les relacions que comencen amb un bon producte.",
-      "lead": "Busquem productors i proveïdors de fruita i hortalisses que vulguin arribar a compradors professionals a través d'un canal majorista a Mercabarna."
+      "lead": "A Mercabarna comercialitzem el producte dels nostres pagesos i proveïdors. Busquem el millor rendiment de cada campanya, equilibrant la rendibilitat del productor amb les necessitats del comprador."
     },
     "who": {
       "eyebrow": "A qui busquem",
@@ -466,20 +496,20 @@
       ]
     },
     "values": {
-      "eyebrow": "Què valorem",
-      "title": "Bon gènere i relacions de confiança.",
+      "eyebrow": "Productors i proveïdors",
+      "title": "Socis comercials de qui cultiva",
       "list": [
         {
-          "title": "Qualitat constant",
-          "text": "Producte ben cultivat, ben presentat i amb una qualitat que es manté al llarg de la campanya."
+          "title": "Mercat",
+          "text": "Cada dia contrastem les entrades amb la demanda de majoristes i distribuïdors per defensar el valor del gènere."
         },
         {
           "title": "Informació clara",
-          "text": "Origen, calendari de campanya i volums orientatius explicats amb transparència."
+          "text": "Seguim amb tu l’evolució de la campanya. Si canvia la demanda, t’informem directament i busquem amb agilitat compradors nacionals i internacionals."
         },
         {
           "title": "Visió a llarg termini",
-          "text": "Interès a construir una relació que creixi campanya rere campanya."
+          "text": "Des del 1995 treballem a Mercabarna amb productors, cooperatives i proveïdors per establir relacions comercials duradores."
         }
       ]
     },
@@ -686,7 +716,16 @@
     "askLong": "Consultar preu per WhatsApp",
     "all": "Veure els {count} productes",
     "message": "Hola, volia consultar el preu de: {product}",
-    "demo": "Exemple: aquí sortiran els vostres productes"
+    "demo": "Exemple: aquí sortiran els vostres productes",
+    "title": "Productes principals",
+    "filters": [
+      "Tots",
+      "Primavera",
+      "Estiu",
+      "Tardor",
+      "Hivern"
+    ],
+    "intro": "Temporades orientatives. Consulta la disponibilitat de cada campanya. Comandes per caixes i palets. Confirma la presentació de cada partida amb l’equip comercial."
   },
   "direct": {
     "body": "Et contesta directament l'equip comercial. El més ràpid és el WhatsApp.",
@@ -697,5 +736,18 @@
       "buyer": "Hola, us escric des del web. Vull comprar.\nProducte:\nQuantitat:\nPer a quan:",
       "supplier": "Hola, us escric des del web. Soc productor/proveïdor.\nProducte:\nOrigen:\nVolum aproximat:"
     }
+  },
+  "trade": {
+    "founded": "Any de fundació",
+    "years": "Anys d’experiència",
+    "stands": "Parades a Mercabarna",
+    "hall": "Pavelló",
+    "reach": "Comercialització nacional i internacional",
+    "daily": "Consulta les darreres entrades, els preus i les oportunitats del dia.",
+    "request": "Demana la llista diària per WhatsApp",
+    "message": "Hola, soc comprador professional. Em podeu enviar la disponibilitat i la llista de preus d’avui?",
+    "france": "Majoristes i distribuïdors de França",
+    "selection": "França és el nostre principal mercat internacional. L’experiència amb els compradors francesos ens permet seleccionar fruites i hortalisses espanyoles d’acord amb les seves exigències de calibre i presentació.",
+    "orders": "T’atenem directament en francès. Segons la campanya, preparem comandes a mida per caixes i palets. Pactem les condicions comercials i logístiques de cada operació per donar continuïtat a la relació."
   }
 }

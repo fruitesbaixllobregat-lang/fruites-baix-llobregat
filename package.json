@@ -14,7 +14,8 @@
     "predev": "node scripts/build-images.mjs",
     "preview": "wrangler dev",
     "deploy": "wrangler deploy",
-    "test": "node --test worker/index.test.mjs apps-script/Codigo.test.mjs src/data/library.test.ts"
+    "test": "node --test worker/index.test.mjs apps-script/Codigo.test.mjs src/data/library.test.ts",
+    "build:production": "NEXT_PUBLIC_ALLOW_INDEXING=true npm run build"
   },
   "engines": {
     "node": ">=20.9.0"

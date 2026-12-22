@@ -8,15 +8,15 @@
     },
     "company": {
       "title": "About us: fresh produce wholesalers at Mercabarna",
-      "description": "Meet Fruites del Baix Llobregat: three decades buying and selling fruit and vegetables at Mercabarna, Barcelona, built on close relationships with growers."
+      "description": "Since 1995 we have worked with growers, cooperatives and suppliers at Mercabarna to build lasting trading relationships."
     },
     "products": {
-      "title": "Wholesale fruit and vegetables: seasonal produce",
-      "description": "Prat artichokes, mandarins, melons, aubergines and a range of fruit and vegetables that changes every season. Check availability for trade buyers."
+      "title": "Spanish vegetable wholesaler in Barcelona",
+      "description": "Wholesale courgettes, aubergines, peppers, cucumbers and tomatoes from Almería. Ask about clementines and oranges with leaves from Huelva."
     },
     "professionals": {
       "title": "For trade buyers: wholesale fresh produce from Spain",
-      "description": "Wholesalers, distributors, supermarkets and international buyers: selected produce at Mercabarna, collected from our stands. Request information."
+      "description": "France is our main export market. Our experience working with French buyers helps us select Spanish fruit and vegetables to meet their size and packaging requirements."
     },
     "suppliers": {
       "title": "Growers and suppliers: a wholesale channel at Mercabarna",
@@ -83,9 +83,9 @@
   "home": {
     "hero": {
       "eyebrow": "Fruit and vegetable wholesalers · Mercabarna",
-      "title": "Quality starts at the source.",
-      "subtitle": "Selected fruit and vegetables for the trade. From Mercabarna, we connect good growers with large-volume buyers.",
-      "ctaPrimary": "Discover our products",
+      "title": "Three generations in the same trade.",
+      "subtitle": "We’ve marketed fresh fruit and vegetables at Mercabarna since 1995. We work alongside growers to protect the value of each harvest and find a buyer for every lot.",
+      "ctaPrimary": "View products",
       "ctaSecondary": "Contact us",
       "facts": {
         "since": "In the trade since 1995",
@@ -95,9 +95,9 @@
     },
     "intro": {
       "eyebrow": "Who we are",
-      "title": "Fresh produce wholesale, driven by smart sourcing.",
-      "body1": "Fruites del Baix Llobregat is a fruit and vegetable wholesaler with stands at Mercabarna, Barcelona's central wholesale food market. We buy from growers and suppliers, mainly in Spain, and sell to professional buyers.",
-      "body2": "Our work starts long before the produce reaches the market: knowing the growing areas, choosing carefully who we buy from and offering each customer the right product for their business.",
+      "title": "A commercial partner for growers",
+      "body1": "At Mercabarna we market fresh produce on behalf of our growers and suppliers. Our aim each season is to secure the best possible return for growers while meeting buyers’ needs.",
+      "body2": "We compare daily arrivals with demand from wholesalers and distributors to defend the value of your produce.",
       "link": "About the company"
     },
     "featured": {
@@ -108,8 +108,8 @@
     },
     "origin": {
       "eyebrow": "Sourcing and selection",
-      "title": "Knowing how to buy is half the job.",
-      "body": "The quality of what we sell depends on where and from whom we buy. That is why we take time to get to know our suppliers and to check the produce we receive.",
+      "title": "From farm to market",
+      "body": "We agree on timing, expected volumes and packaging with the grower.",
       "points": [
         {
           "title": "Sourcing",
@@ -175,18 +175,18 @@
     "hero": {
       "eyebrow": "About us",
       "title": "Knowing the produce and the people who grow it.",
-      "lead": "We are a fruit and vegetable wholesaler based at Mercabarna. Our strength lies in knowing how to buy, selecting the right produce and connecting good growing regions with professional buyers."
+      "lead": "We compare daily arrivals with demand from wholesalers and distributors to defend the value of your produce."
     },
     "about": {
       "eyebrow": "Who we are",
       "title": "A Barcelona fresh produce wholesaler.",
-      "body1": "Fruites del Baix Llobregat, S.L. is a wholesale fruit and vegetable business. We buy from growers and suppliers, receive the produce at our stands in Mercabarna and sell it to wholesalers, distributors, supermarkets, grocery chains and international buyers.",
+      "body1": "At Mercabarna we market fresh produce on behalf of our growers and suppliers. Our aim each season is to secure the best possible return for growers while meeting buyers’ needs.",
       "body2": "Our name refers to a place, the Baix Llobregat, an area with a long market-gardening tradition near Barcelona. Today we handle a wide range of Spanish produce that changes with every season and with the opportunities the market offers."
     },
     "history": {
       "eyebrow": "Track record",
       "title": "In the wholesale trade since 1995.",
-      "body": "We have been buying and selling fruit and vegetables for around three decades. This experience lets us read each season, assess produce quickly and respond to what our customers need."
+      "body": "Since 1995 we have worked with growers, cooperatives and suppliers at Mercabarna to build lasting trading relationships."
     },
     "mercabarna": {
       "eyebrow": "Based at Mercabarna",
@@ -198,8 +198,8 @@
       "title": "From source to buyer, step by step.",
       "steps": [
         {
-          "title": "Buying at source",
-          "text": "We buy from growers and suppliers we know, mainly in Spain."
+          "title": "Sourcing",
+          "text": "We agree on timing, expected volumes and packaging with the grower."
         },
         {
           "title": "Arrival at Mercabarna",
@@ -218,7 +218,7 @@
     "producers": {
       "eyebrow": "Relationships with growers",
       "title": "Relationships built season after season.",
-      "body": "We keep in close contact with quality growers and suppliers. These relationships, built over time, give us access to good produce and help us spot buying opportunities. We also handle some products of our own."
+      "body": "We follow the season with you. When demand shifts, we keep you informed and move quickly to find buyers in Spain and abroad."
     },
     "selection": {
       "eyebrow": "Product selection",
@@ -302,13 +302,13 @@
       "artichoke": {
         "name": "Prat artichoke",
         "tag": "Local",
-        "description": "One of our most representative products, closely tied to the Baix Llobregat area. A cool-season classic, highly valued by discerning buyers.",
+        "description": "Artichokes from El Prat in Baix Llobregat. We also market large green artichokes for France.",
         "season": "Autumn – spring"
       },
       "mandarin": {
-        "name": "Mandarins from Huelva",
+        "name": "Clementines",
         "tag": "Citrus",
-        "description": "We supply two brands of mandarins from Huelva: Tartessos and 7 Sabores del Atlántico. Our clementines and oranges from Huelva come with leaves attached.",
+        "description": "Clementines with leaves from Huelva. Mandarin brands include Tartessos and 7 Sabores del Atlántico.",
         "season": "Autumn – winter"
       },
       "melon": {
@@ -320,19 +320,49 @@
       "eggplant": {
         "name": "Aubergine",
         "tag": "Vegetables",
-        "description": "One of our regular lines. Spanish-grown, with an ongoing presence in our range depending on the season and growing area.",
+        "description": "Black aubergines from Almería and other Spanish regions depending on the season.",
         "season": "Depends on origin and season"
       },
       "pepper": {
         "name": "Pepper",
         "tag": "Vegetables",
-        "description": "Peppers from Almería include red and green Lamuyo and red, green and yellow California peppers.",
+        "description": "From Almería: red and green Lamuyo, red, green and yellow California, and Italian peppers.",
         "season": "Depends on origin and season"
       },
       "zucchini": {
         "name": "Courgette",
         "tag": "Vegetables",
-        "description": "Another regular vegetable line in our range, sourced from different growing regions across Spain.",
+        "description": "Green and white courgettes from Spanish growing areas including Almería.",
+        "season": "Depends on origin and season"
+      },
+      "orange": {
+        "name": "Oranges with leaves",
+        "tag": "Citrus",
+        "description": "Oranges from Huelva packed with leaves attached.",
+        "season": "Autumn – winter"
+      },
+      "cucumber": {
+        "name": "Cucumbers",
+        "tag": "Vegetables",
+        "description": "Dutch, French and mini types from Almería.",
+        "season": "Depends on origin and season"
+      },
+      "tomato": {
+        "name": "Tomatoes",
+        "tag": "Vegetables",
+        "description": "Vine, pear and round tomatoes from Almería.",
+        "season": "Depends on origin and season"
+      },
+      "watermelon": {
+        "name": "Watermelons",
+        "tag": "Melons and watermelons",
+        "description": "Black watermelons and seedless striped watermelons.",
+        "season": "Spring – summer"
+      },
+      "seasonal": {
+        "name": "Seasonal fruit",
+        "tag": "Seasonal fruit",
+        "description": "Ask about origins and pack sizes for the current season.",
         "season": "Depends on origin and season"
       }
     },
@@ -409,7 +439,7 @@
       ]
     },
     "model": {
-      "eyebrow": "How buying works",
+      "eyebrow": "Trade buyers",
       "title": "How we work with our customers.",
       "steps": [
         {
@@ -451,7 +481,7 @@
     "hero": {
       "eyebrow": "Growers and suppliers",
       "title": "We believe the best relationships start with a good product.",
-      "lead": "We are looking for fruit and vegetable growers and suppliers who want to reach professional buyers through a wholesale channel at Mercabarna."
+      "lead": "At Mercabarna we market fresh produce on behalf of our growers and suppliers. Our aim each season is to secure the best possible return for growers while meeting buyers’ needs."
     },
     "who": {
       "eyebrow": "Who we are looking for",
@@ -466,20 +496,20 @@
       ]
     },
     "values": {
-      "eyebrow": "What we value",
-      "title": "Good produce and relationships built on trust.",
+      "eyebrow": "Growers and suppliers",
+      "title": "A commercial partner for growers",
       "list": [
         {
-          "title": "Consistent quality",
-          "text": "Well-grown, well-presented produce with quality that holds up throughout the season."
+          "title": "Market",
+          "text": "We compare daily arrivals with demand from wholesalers and distributors to defend the value of your produce."
         },
         {
           "title": "Clear information",
-          "text": "Origin, season calendar and indicative volumes, explained transparently."
+          "text": "We follow the season with you. When demand shifts, we keep you informed and move quickly to find buyers in Spain and abroad."
         },
         {
           "title": "A long-term view",
-          "text": "An interest in building a relationship that grows season after season."
+          "text": "Since 1995 we have worked with growers, cooperatives and suppliers at Mercabarna to build lasting trading relationships."
         }
       ]
     },
@@ -686,7 +716,16 @@
     "askLong": "Ask for the price on WhatsApp",
     "all": "See all {count} products",
     "message": "Hello, I'd like to ask about the price of: {product}",
-    "demo": "Example: your products will appear here"
+    "demo": "Example: your products will appear here",
+    "title": "Main products",
+    "filters": [
+      "All",
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "intro": "Seasons are approximate. Contact us to confirm availability. Order by the box or pallet. Our team can confirm packaging for each lot."
   },
   "direct": {
     "body": "Our sales team replies directly. WhatsApp is the quickest way to reach us.",
@@ -697,5 +736,18 @@
       "buyer": "Hello, I'm writing from your website. I'd like to buy.\nProduct:\nQuantity:\nNeeded by:",
       "supplier": "Hello, I'm writing from your website. I'm a grower/supplier.\nProduct:\nOrigin:\nApproximate volume:"
     }
+  },
+  "trade": {
+    "founded": "Founded",
+    "years": "Years of experience",
+    "stands": "Stalls at Mercabarna",
+    "hall": "Hall",
+    "reach": "Domestic and international sales",
+    "daily": "Ask about the latest arrivals, prices and trading opportunities.",
+    "request": "Request today’s price list on WhatsApp",
+    "message": "Hello, I’m a professional buyer. Could you send me today’s availability and price list?",
+    "france": "Wholesalers and distributors in France",
+    "selection": "France is our main export market. Our experience working with French buyers helps us select Spanish fruit and vegetables to meet their size and packaging requirements.",
+    "orders": "Speak directly to our team in French. Depending on seasonal availability, we prepare orders by the box or pallet to your specifications. We agree commercial and logistics terms for each order to support long-term partnerships."
   }
 }

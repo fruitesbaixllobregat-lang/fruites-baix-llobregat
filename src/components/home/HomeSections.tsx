@@ -14,36 +14,28 @@ import { SiteImage } from "../ui/SiteImage";
 
 /* 0 · Hero */
 export function HomeHero() {
+  const supplier = useTranslations("home.suppliersInvite");
   const t = useTranslations("home.hero");
   return (
-    <section className="relative isolate overflow-hidden bg-forest-deep text-ivory">
-      <div className="absolute inset-0 -z-10">
-        <SiteImage id="mandarinTree" priority sizes="100vw" className="hero-image" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-forest-deep/95 via-forest-deep/70 to-forest-deep/20" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest-deep/80 via-transparent to-transparent" />
-      </div>
-      <Container className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-end pb-10 pt-24 lg:min-h-[min(860px,calc(100svh-5rem))] lg:pb-14">
-        <div className="hero-copy max-w-3xl">
-          <Eyebrow tone="light">{t("eyebrow")}</Eyebrow>
-          <h1 className="mt-6 text-[2.9rem] leading-[0.98] sm:text-7xl lg:text-[6.2rem]">{t("title")}</h1>
-          <p className="mt-7 max-w-xl text-lg leading-relaxed text-ivory/85 sm:text-xl">{t("subtitle")}</p>
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="/productos" variant="accent">
-              {t("ctaPrimary")}
-            </ButtonLink>
-            <ButtonLink href="/contacto" variant="outline-light">
-              {t("ctaSecondary")}
-            </ButtonLink>
+    <section className="grain bg-ivory text-forest">
+      <Container className="grid items-center gap-8 py-9 sm:py-14 lg:grid-cols-2 lg:gap-16 lg:py-16">
+        <div className="min-w-0">
+          <Eyebrow>{t("eyebrow")}</Eyebrow>
+          <h1 className="mt-5 text-[2.75rem] leading-[1.03] text-balance sm:text-6xl xl:text-7xl">
+            {t("title")}
+          </h1>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-stone sm:text-xl">{t("subtitle")}</p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <ButtonLink href="/proveedores">{supplier("cta")}</ButtonLink>
+            <ButtonLink href="/productos" variant="outline">{t("ctaPrimary")}</ButtonLink>
           </div>
+          <Link href="/contacto" className="mt-5 inline-flex items-center gap-2 font-medium">
+            {t("ctaSecondary")} <ArrowRight className="size-4" />
+          </Link>
         </div>
-        <ul className="mt-14 grid grid-cols-1 gap-3 border-t border-ivory/15 pt-6 text-sm text-ivory/80 sm:grid-cols-3 lg:mt-20">
-          {(["since", "location", "b2b"] as const).map((k) => (
-            <li key={k} className="flex items-center gap-3">
-              <span aria-hidden className="size-1.5 rounded-full bg-ochre" />
-              {t(`facts.${k}`)}
-            </li>
-          ))}
-        </ul>
+        <div className="relative aspect-[16/9] overflow-hidden rounded-[1.75rem] lg:aspect-square">
+          <SiteImage id="artichokes" priority sizes="(min-width:1024px) 46vw, 100vw" />
+        </div>
       </Container>
     </section>
   );
@@ -169,6 +161,7 @@ export function HomeBuyers() {
 
 /* 5 · Trayectoria */
 export function HomeExperience() {
+  const trade = useTranslations("trade");
   const t = useTranslations("home.experience");
   return (
     <section className="grain border-y border-forest/10 bg-ivory-deep py-20 lg:py-28">
@@ -182,6 +175,12 @@ export function HomeExperience() {
         <Reveal className="lg:col-span-7" delay={120}>
           <SectionHeading eyebrow={t("eyebrow")} title={t("title")} body={t("body")} />
         </Reveal>
+        <dl className="grid grid-cols-2 gap-6 border-t border-forest/20 pt-8 text-forest sm:grid-cols-4 lg:col-span-12">
+          {[[trade("founded"), company.foundedYear], [trade("years"), "30+"], [trade("stands"), company.address.stalls.length], [trade("hall"), company.address.pavilion]].map(([label, value]) => (
+            <div key={label} className="flex flex-col-reverse justify-end gap-2"><dt>{label}</dt><dd className="font-display text-5xl">{value}</dd></div>
+          ))}
+        </dl>
+        <p className="col-span-full text-xl text-forest">{trade("reach")}</p>
       </Container>
     </section>
   );
@@ -292,7 +291,7 @@ export function HomeContact() {
       <Container className="grid gap-12 border-t border-forest/15 pt-16 lg:grid-cols-12 lg:pt-24">
         <Reveal className="lg:col-span-7">
           <SectionHeading eyebrow={t("eyebrow")} title={t("title")} body={t("body")} />
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <ButtonLink href="/profesionales">{t("ctaBuyer")}</ButtonLink>
             <ButtonLink href="/contacto" variant="outline">
               {t("ctaContact")}
