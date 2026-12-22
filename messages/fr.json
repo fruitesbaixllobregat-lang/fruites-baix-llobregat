@@ -4,19 +4,19 @@
     "titleTemplate": "%s | Fruites del Baix Llobregat",
     "home": {
       "title": "Grossiste en fruits et légumes à Mercabarna, Barcelone",
-      "description": "Grossiste en fruits et légumes au marché de gros de Mercabarna depuis 1995. Produits espagnols sélectionnés pour grossistes, distributeurs, GMS et acheteurs internationaux."
+      "description": "Grossiste en fruits et légumes au marché de gros de Mercabarna depuis 1995. Produits espagnols sélectionnés pour grossistes, distributeurs, GMS et clients internationaux."
     },
     "company": {
       "title": "L'entreprise : grossistes en fruits et légumes à Mercabarna",
-      "description": "Découvrez Fruites del Baix Llobregat : trente ans d'achat et de commercialisation de fruits et légumes à Mercabarna, en lien étroit avec les producteurs."
+      "description": "Depuis 1995, nous collaborons avec les agriculteurs et les fournisseurs pour vendre leurs fruits et légumes à Mercabarna."
     },
     "products": {
       "title": "Fruits et légumes en gros : produits de saison",
       "description": "Artichaut du Prat, mandarine, melon, aubergine et une gamme de fruits et légumes qui évolue à chaque campagne. Consultez les disponibilités pour les professionnels."
     },
     "professionals": {
-      "title": "Acheteurs professionnels : fruits et légumes en gros d'Espagne",
-      "description": "Grossistes, distributeurs, grande distribution et acheteurs internationaux : produits sélectionnés à Mercabarna, enlèvement sur nos stands. Demandez des informations."
+      "title": "Fruits et légumes en gros pour les professionnels",
+      "description": "Grossistes, distributeurs, grande distribution et clients internationaux : produits sélectionnés à Mercabarna, enlèvement sur nos stands. Demandez des informations."
     },
     "suppliers": {
       "title": "Producteurs et fournisseurs : un débouché de gros à Mercabarna",
@@ -47,7 +47,7 @@
     "home": "Accueil",
     "company": "Entreprise",
     "products": "Produits",
-    "professionals": "Acheteurs pro",
+    "professionals": "Professionnels",
     "suppliers": "Producteurs et fournisseurs",
     "contact": "Contact",
     "cta": "Demander les disponibilités",
@@ -84,7 +84,7 @@
     "hero": {
       "eyebrow": "Grossistes en fruits et légumes · Mercabarna",
       "title": "La qualité naît à l'origine.",
-      "subtitle": "Des fruits et légumes sélectionnés pour les professionnels. Depuis Mercabarna, nous relions de bons producteurs à de grands acheteurs.",
+      "subtitle": "Nous travaillons avec les agriculteurs et les fournisseurs pour vendre leurs fruits et légumes en gros à Mercabarna.",
       "ctaPrimary": "Découvrir nos produits",
       "ctaSecondary": "Nous contacter",
       "facts": {
@@ -95,9 +95,9 @@
     },
     "intro": {
       "eyebrow": "Qui sommes-nous",
-      "title": "Le commerce de gros de fruits et légumes, avec un vrai savoir-faire d'achat.",
-      "body1": "Fruites del Baix Llobregat est un grossiste en fruits et légumes installé à Mercabarna, le grand marché de gros alimentaire de Barcelone. Nous achetons auprès de producteurs et de fournisseurs, principalement en Espagne, et revendons à des acheteurs professionnels.",
-      "body2": "Notre travail commence bien avant l'arrivée de la marchandise au marché : connaître les bassins de production, bien choisir nos fournisseurs et proposer à chaque client le produit adapté à son activité.",
+      "title": "Des champs à nos stands de Mercabarna.",
+      "body1": "Chez Fruites del Baix Llobregat, nous collaborons avec des agriculteurs et des fournisseurs principalement espagnols. Ils nous confient leurs produits et notre équipe les vend aux professionnels.",
+      "body2": "Nous faisons le point avec eux sur la récolte, les calibres et les volumes disponibles pour mieux conseiller nos clients.",
       "link": "Découvrir l'entreprise"
     },
     "featured": {
@@ -108,8 +108,8 @@
     },
     "origin": {
       "eyebrow": "Origine et sélection",
-      "title": "Savoir acheter, c'est la moitié du métier.",
-      "body": "La qualité de ce que nous vendons dépend de l'endroit où nous achetons et de nos fournisseurs. C'est pourquoi nous prenons le temps de connaître nos partenaires et de contrôler la marchandise reçue.",
+      "title": "Chaque saison commence avec le producteur.",
+      "body": "Les producteurs connaissent leur récolte et nous connaissons la demande du marché. Ensemble, nous cherchons un débouché pour chaque lot.",
       "points": [
         {
           "title": "Origine",
@@ -127,14 +127,14 @@
     },
     "buyers": {
       "eyebrow": "Nos clients",
-      "title": "Un partenaire pour les achats en volume.",
-      "body": "Nous travaillons avec des acheteurs professionnels qui ont besoin de produits au colis et à la palette, avec régularité et un contact direct.",
+      "title": "Vente à la caisse et à la palette.",
+      "body": "Nous accompagnons les professionnels qui ont besoin de volumes importants et d’un contact direct avec notre équipe.",
       "list": [
         "Grossistes en fruits et légumes",
         "Sociétés de distribution",
         "Supermarchés et enseignes alimentaires",
         "Entreprises de négoce alimentaire",
-        "Acheteurs nationaux et internationaux"
+        "Clients nationaux et internationaux"
       ],
       "cta": "Informations pour les professionnels"
     },
@@ -142,14 +142,14 @@
       "eyebrow": "Parcours",
       "yearLabel": "Le début de notre parcours",
       "title": "Trente ans dans le commerce de gros de fruits et légumes.",
-      "body": "Depuis 1995, nous avons vu évoluer le marché, les origines et les habitudes d'achat. Notre façon de travailler, elle, n'a pas changé : connaître le produit, tenir nos engagements et soigner chaque relation commerciale."
+      "body": "Depuis 1995, nous travaillons à Mercabarna en lien direct avec les producteurs et les distributeurs tout au long de chaque saison."
     },
     "mercabarna": {
       "eyebrow": "Présents à Mercabarna",
       "title": "Au cœur de l'approvisionnement alimentaire de Barcelone.",
       "body": "Nos stands se trouvent au pavillon E de Mercabarna, l'un des grands marchés de gros alimentaires d'Europe. C'est là que nous recevons la marchandise de nos fournisseurs et que nos clients viennent l'enlever.",
       "pickupTitle": "Comment se passe l'enlèvement",
-      "pickup": "Les acheteurs enlèvent la marchandise sur nos stands avec leur propre véhicule, leur transporteur ou un camion affrété. Les acheteurs internationaux organisent eux aussi leur transport depuis Mercabarna.",
+      "pickup": "Les clients organisent le retrait sur nos stands avec leur véhicule ou un transporteur, y compris pour les envois internationaux.",
       "cta": "Plan d'accès"
     },
     "producers": {
@@ -175,31 +175,31 @@
     "hero": {
       "eyebrow": "Entreprise",
       "title": "Connaître le produit et ceux qui le cultivent.",
-      "lead": "Nous sommes un grossiste en fruits et légumes basé à Mercabarna. Notre force : savoir acheter, sélectionner le bon produit et relier de bons bassins de production à des acheteurs professionnels."
+      "lead": "Avec les agriculteurs et les fournisseurs, nous assurons la commercialisation de leurs produits à Mercabarna, de la réception des lots à la vente aux professionnels."
     },
     "about": {
       "eyebrow": "Qui sommes-nous",
       "title": "Un grossiste en fruits et légumes de Barcelone.",
-      "body1": "Fruites del Baix Llobregat, S.L. est spécialisée dans le commerce de gros de fruits et légumes. Nous achetons auprès de producteurs et de fournisseurs, réceptionnons la marchandise sur nos stands de Mercabarna et la revendons à des grossistes, distributeurs, supermarchés, enseignes alimentaires et acheteurs internationaux.",
+      "body1": "Sur nos stands, nous réceptionnons et contrôlons les produits confiés par nos partenaires. Nous les vendons aux grossistes, distributeurs, supermarchés et chaînes alimentaires en Espagne et à l’étranger.",
       "body2": "Notre nom évoque un territoire, le Baix Llobregat, doté d'une longue tradition maraîchère près de Barcelone. Aujourd'hui, nous travaillons une large gamme de produits espagnols qui évolue avec chaque saison et avec les opportunités du marché."
     },
     "history": {
       "eyebrow": "Parcours",
       "title": "Dans le commerce de gros depuis 1995.",
-      "body": "Depuis une trentaine d'années, nous achetons et vendons des fruits et légumes. Cette expérience nous permet de bien lire chaque campagne, d'évaluer rapidement la marchandise et de répondre aux besoins de nos clients."
+      "body": "En trente ans à Mercabarna, nous avons appris à suivre la demande au fil des saisons. Nous partageons ces informations avec les producteurs."
     },
     "mercabarna": {
       "eyebrow": "Présents à Mercabarna",
       "title": "Pavillon E, stands 5007, 5037 et 5038.",
-      "body": "Mercabarna concentre une grande partie du commerce de gros alimentaire de Catalogne et accueille des acheteurs de toute l'Espagne et de l'étranger. Y être présents nous permet de traiter chaque jour directement avec nos fournisseurs et nos clients."
+      "body": "Mercabarna concentre une grande partie du commerce de gros alimentaire de Catalogne et accueille des clients de toute l'Espagne et de l'étranger. Y être présents nous permet de traiter chaque jour directement avec nos fournisseurs et nos clients."
     },
     "howWeWork": {
       "eyebrow": "Notre façon de travailler",
-      "title": "De l'origine à l'acheteur, étape par étape.",
+      "title": "Du champ au client, étape par étape.",
       "steps": [
         {
-          "title": "Achat à l'origine",
-          "text": "Nous achetons auprès de producteurs et de fournisseurs que nous connaissons, principalement en Espagne."
+          "title": "Collaboration avec les producteurs",
+          "text": "Nous convenons avec les agriculteurs et les fournisseurs des produits, des quantités et des dates de livraison."
         },
         {
           "title": "Réception à Mercabarna",
@@ -218,12 +218,12 @@
     "producers": {
       "eyebrow": "Relations avec les producteurs",
       "title": "Des relations qui se construisent campagne après campagne.",
-      "body": "Nous entretenons un lien de proximité avec des producteurs et fournisseurs de qualité. Ces relations, construites dans la durée, nous donnent accès à une bonne marchandise et nous aident à repérer des opportunités d'achat. Nous travaillons également quelques produits propres."
+      "body": "Nous échangeons avec nos partenaires sur les ventes de leurs produits à Mercabarna. Les prévisions de récolte et les besoins des clients nous aident à organiser les prochaines livraisons."
     },
     "selection": {
       "eyebrow": "Sélection des produits",
       "title": "Le bon produit pour chaque client.",
-      "body": "Tous les acheteurs n'ont pas les mêmes besoins. Nous écoutons ce que recherche chaque client et l'orientons vers la marchandise adaptée à son circuit, à sa clientèle finale et à son calendrier d'achat."
+      "body": "Nous conseillons chaque client sur le calibre, le conditionnement et la quantité adaptés à son activité."
     },
     "market": {
       "eyebrow": "Connaissance du marché",
@@ -254,14 +254,14 @@
     },
     "cta": {
       "title": "Vous souhaitez travailler avec nous ?",
-      "body": "Que vous soyez acheteur ou producteur, nous serons ravis de faire votre connaissance."
+      "body": "Vous cultivez, distribuez ou vendez des fruits et légumes ? Parlons de notre collaboration."
     }
   },
   "products": {
     "hero": {
       "eyebrow": "Produits",
       "title": "À chaque saison, le meilleur de chaque origine.",
-      "lead": "Nous commercialisons des fruits et légumes auprès d'acheteurs professionnels. La gamme évolue à chaque campagne : voici quelques-unes des références et familles de produits que nous travaillons."
+      "lead": "Nous vendons les fruits et légumes que nous confient les agriculteurs et les fournisseurs. La gamme varie selon la saison."
     },
     "featuredTitle": "Spécialités phares",
     "featuredBody": "Des produits particulièrement importants dans nos campagnes. Leur disponibilité dépend de la saison.",
@@ -302,7 +302,7 @@
       "artichoke": {
         "name": "Artichaut du Prat",
         "tag": "Local",
-        "description": "L'un de nos produits les plus emblématiques, étroitement lié au territoire du Baix Llobregat. Un classique de la saison froide, très apprécié des acheteurs exigeants.",
+        "description": "L'un de nos produits les plus emblématiques, étroitement lié au territoire du Baix Llobregat. Un classique de la saison froide, très apprécié des clients exigeants.",
         "season": "Automne – printemps"
       },
       "mandarin": {
@@ -343,13 +343,13 @@
   },
   "professionals": {
     "hero": {
-      "eyebrow": "Acheteurs professionnels",
-      "title": "Fruits et légumes en gros pour les acheteurs exigeants.",
-      "lead": "Nous servons grossistes, distributeurs, supermarchés, enseignes alimentaires, entreprises du secteur et acheteurs internationaux à la recherche de produits sélectionnés et d'un interlocuteur fiable à Mercabarna."
+      "eyebrow": "Clients professionnels",
+      "title": "Des fruits et légumes pour votre activité.",
+      "lead": "Nous servons grossistes, distributeurs, supermarchés, enseignes alimentaires, entreprises du secteur et clients internationaux à la recherche de produits sélectionnés et d'un interlocuteur fiable à Mercabarna."
     },
     "audience": {
       "eyebrow": "Nos clients",
-      "title": "Des acheteurs professionnels, en Espagne et à l'international.",
+      "title": "Des clients professionnels, en Espagne et à l'international.",
       "list": [
         {
           "title": "Grossistes",
@@ -361,11 +361,11 @@
         },
         {
           "title": "Supermarchés et enseignes",
-          "text": "Des acheteurs de la grande distribution et des enseignes alimentaires."
+          "text": "Équipes des supermarchés et des chaînes alimentaires."
         },
         {
-          "title": "Acheteurs internationaux",
-          "text": "Des entreprises étrangères qui achètent à Mercabarna et organisent leur propre transport."
+          "title": "Clients internationaux",
+          "text": "Entreprises étrangères qui organisent le retrait de leurs commandes à Mercabarna."
         },
         {
           "title": "Entreprises agroalimentaires",
@@ -380,7 +380,7 @@
     },
     "advantages": {
       "eyebrow": "Pourquoi travailler avec nous",
-      "title": "Ce que nous apportons à vos achats.",
+      "title": "Comment nous vous aidons à choisir vos produits.",
       "list": [
         {
           "title": "Qualité des produits",
@@ -409,7 +409,7 @@
       ]
     },
     "model": {
-      "eyebrow": "Fonctionnement commercial",
+      "eyebrow": "Vente et retrait",
       "title": "Comment nous travaillons avec nos clients.",
       "steps": [
         {
@@ -439,10 +439,10 @@
     "communication": {
       "eyebrow": "Contact commercial",
       "title": "Un interlocuteur direct.",
-      "body": "Nous privilégions le contact direct : téléphone, WhatsApp et échanges sur le marché. S'il s'agit de votre premier achat, écrivez-nous et nous vous expliquerons notre fonctionnement."
+      "body": "Appelez-nous, écrivez-nous sur WhatsApp ou venez au marché. Nous vous guiderons pour votre première commande."
     },
     "form": {
-      "eyebrow": "Contact acheteurs",
+      "eyebrow": "Contact clients",
       "title": "Demandez des informations ou des disponibilités.",
       "body": "Dites-nous quel produit vous cherchez, en quelle quantité et pour quand."
     }
@@ -451,7 +451,7 @@
     "hero": {
       "eyebrow": "Producteurs et fournisseurs",
       "title": "Nous croyons aux relations qui commencent par un bon produit.",
-      "lead": "Nous recherchons des producteurs et fournisseurs de fruits et légumes qui souhaitent toucher des acheteurs professionnels grâce à un débouché de gros à Mercabarna."
+      "lead": "Agriculteurs et fournisseurs, présentez-nous vos produits et vos disponibilités. Nous étudierons ensemble comment les vendre à Mercabarna."
     },
     "who": {
       "eyebrow": "Qui recherchons-nous",
@@ -500,7 +500,7 @@
           "text": "Si cela correspond, nous vous contactons pour mieux connaître votre produit et envisager une collaboration."
         }
       ],
-      "note": "Nous étudions chaque proposition avec attention. Nous contacter n'engage aucune des parties à un achat."
+      "note": "Nous étudions chaque proposition. Le premier contact n’engage aucune des parties."
     },
     "form": {
       "eyebrow": "Contact fournisseurs",
@@ -512,7 +512,7 @@
     "hero": {
       "eyebrow": "Contact",
       "title": "Parlons produits.",
-      "lead": "Notre équipe commerciale répond aux acheteurs professionnels ainsi qu'aux producteurs et fournisseurs. Choisissez le canal qui vous convient."
+      "lead": "Notre équipe commerciale répond aux clients professionnels, aux agriculteurs et aux fournisseurs. Choisissez comment nous joindre."
     },
     "info": {
       "title": "Coordonnées",
@@ -534,7 +534,7 @@
     }
   },
   "footer": {
-    "description": "Commerce de gros de fruits et légumes à Mercabarna, Barcelone. Des produits sélectionnés pour les acheteurs professionnels, en Espagne et à l'international.",
+    "description": "À Mercabarna, nous collaborons avec les agriculteurs et les fournisseurs pour vendre leurs produits aux professionnels en Espagne et à l’étranger.",
     "navTitle": "Navigation",
     "contactTitle": "Contact",
     "legalTitle": "Informations légales",
@@ -694,7 +694,7 @@
     "call": "Appeler",
     "message": {
       "general": "Bonjour, je vous écris depuis votre site. Je souhaite connaître la disponibilité de :",
-      "buyer": "Bonjour, je vous écris depuis votre site. Je souhaite acheter.\nProduit :\nQuantité :\nPour quand :",
+      "buyer": "Bonjour, je souhaite vérifier la disponibilité pour une commande.\nProduit :\nQuantité :\nPour quand :",
       "supplier": "Bonjour, je vous écris depuis votre site. Je suis producteur/fournisseur.\nProduit :\nOrigine :\nVolume approximatif :"
     }
   }
