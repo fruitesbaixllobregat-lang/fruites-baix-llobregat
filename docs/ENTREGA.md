@@ -8,7 +8,8 @@ Se hace con la empresa delante, desde un ordenador. Todo queda a su nombre desde
 - [ ] NIF, datos del Registro Mercantil y domicilio social
 - [ ] Confirmación de teléfono (933 350 096), correo (info@fruitesdelbaixllobregat.com) y puestos (5007, 5037, 5038)
 - [ ] Logo en SVG, AI o PDF
-- [ ] Quién tiene la cuenta de **Cloudflare** donde ya está `fruitesdelbaixllobregat.com` (registrado el 22/04/2025, caduca el 22/04/2027)
+- [x] Dominio de la web: `fruitesdelbaixllobregat.es`, comprado en Infomaniak el 22/12/2026
+- [ ] Averiguar quién controla `fruitesdelbaixllobregat.com` (en Cloudflare, caduca el 22/04/2027): de él depende el correo
 - [ ] Una cuenta de Google de la empresa, con acceso ese día (contraseña y móvil a mano)
 
 Los datos van en `src/data/company.ts`. Conviene dejarlos puestos antes de ir.
@@ -40,7 +41,7 @@ Web Fruites del Baix Llobregat/
 
 ## 3. Publicar en Cloudflare
 
-1. Entrar en **la cuenta de Cloudflare que ya tiene el dominio**. No crear otra: el dominio y la web deben estar en la misma.
+1. Crear la cuenta de Cloudflare de la empresa (plan gratuito).
 2. Workers & Pages → crear → importar repositorio → `fruites-baix-llobregat`.
 3. Build: `npm run build` · Deploy: `npx wrangler deploy` · rama: `main`.
 4. Settings → Variables and Secrets → `PRODUCTOS_URL` = la dirección `/exec`.
@@ -48,14 +49,13 @@ Web Fruites del Baix Llobregat/
 
 ## 4. Dominio
 
-`fruitesdelbaixllobregat.com` ya está registrado en Cloudflare y usa sus nameservers: no hay que comprar, transferir ni cambiar nameservers.
+La web va en `fruitesdelbaixllobregat.es` (Infomaniak). El correo sigue en el `.com` y **no se toca**.
 
-1. DNS → Records: hacer una captura o exportar la lista antes de tocar nada.
-2. Mirar el registro `mail`. El correo depende de él. Si es un CNAME que apunta al dominio principal, **parar**: hay que cambiarlo primero por la dirección IP actual o se cae el correo.
-3. Mirar si hay ya una web en el dominio principal y en `www`, y confirmar que se puede sustituir.
-4. Worker → Settings → Domains & Routes → añadir el dominio y `www`. Si avisa de que ya existen registros, sustituir **solo** esos dos. No tocar MX, `mail`, SPF, DKIM ni DMARC.
-5. Variables de build: `NEXT_PUBLIC_SITE_URL=https://www.fruitesdelbaixllobregat.com` y `NEXT_PUBLIC_ALLOW_INDEXING=true` (exige tener puesto el NIF). Volver a publicar.
-6. Desactivar la dirección `*.workers.dev`. Enviar y recibir un correo de prueba.
+1. Cloudflare → añadir dominio → `fruitesdelbaixllobregat.es` → plan Free. Da dos nameservers.
+2. Infomaniak → dominio → desactivar DNSSEC si está activo y sustituir los nameservers por los de Cloudflare.
+3. Cuando Cloudflare lo marque como activo: Worker → Settings → Domains & Routes → añadir el dominio y `www`. Si ya existen registros de Infomaniak en esos dos nombres, borrarlos antes.
+4. Con el NIF puesto: variable de build `NEXT_PUBLIC_ALLOW_INDEXING=true` y volver a publicar.
+5. Desactivar la dirección `*.workers.dev`.
 
 ## 5. Comprobar juntos
 

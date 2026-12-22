@@ -2,9 +2,7 @@
  * Configuración global del sitio.
  * La URL pública y la indexación se controlan con variables de entorno (ver .env.example).
  */
-const rawUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  "http://localhost:3000";
+const rawUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.fruitesdelbaixllobregat.es";
 
 export const SITE_URL = rawUrl.replace(/\/+$/, "");
 

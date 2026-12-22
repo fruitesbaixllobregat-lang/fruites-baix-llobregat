@@ -158,7 +158,7 @@ Search Console / Bing: preferible verificación por **DNS (TXT)** del dominio; d
 
 ## 10. Conectar el dominio
 
-`fruitesdelbaixllobregat.com` ya está registrado en Cloudflare. Pasos y avisos sobre el correo: [docs/ENTREGA.md](docs/ENTREGA.md), apartado 4. El build de producción se detiene si falta el WhatsApp o el NIF.
+Web: `fruitesdelbaixllobregat.es` (Infomaniak, DNS en Cloudflare). Correo: `fruitesdelbaixllobregat.com`, aparte. Pasos en [docs/ENTREGA.md](docs/ENTREGA.md), apartado 4. Con la indexación activada, el build se detiene si falta el WhatsApp o el NIF.
 
 ## 11. Entrega
 
