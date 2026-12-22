@@ -314,7 +314,7 @@
       "melon": {
         "name": "Meló",
         "tag": "Melons i síndries",
-        "description": "Un producte rellevant en determinades campanyes. Seleccionem l'origen i el moment de compra per oferir un meló a l'altura del que espera el client final.",
+        "description": "Treballem tres varietats de meló: verd Pell de Gripau, groc i Gàl·lia.",
         "season": "Primavera – estiu"
       },
       "eggplant": {
@@ -650,11 +650,11 @@
     "heroMarket": "Parada de mercat amb una gran varietat de fruita i hortalisses fresques",
     "mandarinTree": "Mandariner carregat de fruita madura al camp",
     "artichokes": "Caixa de carxofes verdes",
-    "melon": "Meló Doña Ramoncita",
+    "melon": "Meló verd Pell de Gripau",
     "eggplant": "Albergínies negres ovalades",
     "mandarins": "Mandarines amb fulles verdes",
     "citrusPile": "Taronges amb fulla",
-    "watermelon": "síndria Doña Ramoncita",
+    "watermelon": "Síndria ratllada",
     "peppers": "Pebrots vermells, taronges i verds",
     "vegetableStall": "Parada d'hortalisses amb carbassons, pebrots i cols",
     "vegetableBaskets": "Cistelles amb bròquil, mongetes tendres, carbassons i pastanagues",

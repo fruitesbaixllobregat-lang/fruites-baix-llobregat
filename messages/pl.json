@@ -314,7 +314,7 @@
       "melon": {
         "name": "Melon",
         "tag": "Melony i arbuzy",
-        "description": "Ważny produkt w niektórych kampaniach. Starannie dobieramy pochodzenie i moment zakupu, aby oferować melony spełniające oczekiwania klienta końcowego.",
+        "description": "Oferujemy melony zielone Piel de Sapo, żółte i Galia.",
         "season": "Wiosna – lato"
       },
       "eggplant": {
@@ -650,11 +650,11 @@
     "heroMarket": "Stoisko targowe z dużym wyborem świeżych owoców i warzyw",
     "mandarinTree": "Drzewo mandarynkowe pełne dojrzałych owoców w sadzie",
     "artichokes": "Skrzynka zielonych karczochów",
-    "melon": "Melony Doña Ramoncita",
+    "melon": "Zielony melon Piel de Sapo",
     "eggplant": "Owalne czarne bakłażany",
     "mandarins": "Mandarynki z zielonymi liśćmi",
     "citrusPile": "Pomarańcze z liśćmi",
-    "watermelon": "arbuzy Doña Ramoncita",
+    "watermelon": "Arbuz pasiasty",
     "peppers": "Czerwona, pomarańczowa i zielona papryka",
     "vegetableStall": "Stoisko z warzywami: cukinie, papryka i kapusta",
     "vegetableBaskets": "Kosze z brokułami, fasolką szparagową, cukiniami i marchwią",
