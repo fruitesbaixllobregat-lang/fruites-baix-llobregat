@@ -58,6 +58,8 @@ export const images = {
   artichokes: generated("/images/products/alcachofas-caja.webp"),
   melon: generated("/images/products/melon-verde.webp"),
   eggplant: generated("/images/products/berenjena.webp"),
+  tartessos: generated("/images/products/tartessos.webp"),
+  sieteSabores: generated("/images/products/7-sabores.webp"),
   mandarins: img("/images/products/mandarinas.webp", 1600, 2400, "1547514701-42782101795e"),
   citrusPile: generated("/images/products/citricos-pila.webp"),
   watermelon: generated("/images/products/sandia-rayada.webp"),

@@ -46,10 +46,10 @@ const copy = {
         ]
       },
       {
-        "name": "Clementine e arance",
+        "name": "Mandarini di Huelva",
         "rows": [
-          ["Origine", "Huelva"],
-          ["Presentazione", "Sempre con foglie"]
+          ["Marchi", "Tartessos · 7 Sabores del Atlántico"],
+          ["Clementine e arance", "Sempre con foglie"]
         ]
       }
     ]
@@ -89,10 +89,10 @@ const copy = {
         ]
       },
       {
-        "name": "Clementina y naranja",
+        "name": "Mandarinas de Huelva",
         "rows": [
-          ["Origen", "Huelva"],
-          ["Presentación", "Siempre con hoja"]
+          ["Marcas", "Tartessos · 7 Sabores del Atlántico"],
+          ["Clementina y naranja", "Siempre con hoja"]
         ]
       }
     ]
@@ -132,10 +132,10 @@ const copy = {
         ]
       },
       {
-        "name": "Clementina i taronja",
+        "name": "Mandarines de Huelva",
         "rows": [
-          ["Origen", "Huelva"],
-          ["Presentació", "Sempre amb fulla"]
+          ["Marques", "Tartessos · 7 Sabores del Atlántico"],
+          ["Clementina i taronja", "Sempre amb fulla"]
         ]
       }
     ]
@@ -175,10 +175,10 @@ const copy = {
         ]
       },
       {
-        "name": "Clementines and oranges",
+        "name": "Mandarins from Huelva",
         "rows": [
-          ["Origin", "Huelva"],
-          ["Presentation", "Always with leaves attached"]
+          ["Brands", "Tartessos · 7 Sabores del Atlántico"],
+          ["Clementines and oranges", "Always with leaves attached"]
         ]
       }
     ]
@@ -218,10 +218,10 @@ const copy = {
         ]
       },
       {
-        "name": "Clémentines et oranges",
+        "name": "Mandarines de Huelva",
         "rows": [
-          ["Origine", "Huelva"],
-          ["Présentation", "Toujours avec feuilles"]
+          ["Marques", "Tartessos · 7 Sabores del Atlántico"],
+          ["Clémentines et oranges", "Toujours avec feuilles"]
         ]
       }
     ]
@@ -261,10 +261,10 @@ const copy = {
         ]
       },
       {
-        "name": "Klementynki i pomarańcze",
+        "name": "Mandarynki z Huelvy",
         "rows": [
-          ["Pochodzenie", "Huelva"],
-          ["Forma", "Zawsze z liśćmi"]
+          ["Marki", "Tartessos · 7 Sabores del Atlántico"],
+          ["Klementynki i pomarańcze", "Zawsze z liśćmi"]
         ]
       }
     ]
@@ -276,7 +276,7 @@ const groups: { photos: ImageId[]; seasons: number[] }[] = [
   { photos: ["melon", "watermelon"], seasons: [1, 2] },
   { photos: ["eggplant", "peppers"], seasons: [3, 4, 1] },
   { photos: ["artichokes"], seasons: [3, 4, 1] },
-  { photos: ["mandarins", "citrusPile"], seasons: [3, 4] },
+  { photos: ["tartessos", "sieteSabores"], seasons: [3, 4] },
 ];
 
 export function TodayProducts({ variant }: { variant: "home" | "page" }) {

@@ -306,9 +306,9 @@
         "season": "Autumn – spring"
       },
       "mandarin": {
-        "name": "Mandarin",
+        "name": "Mandarins from Huelva",
         "tag": "Citrus",
-        "description": "Oranges and mandarins from Huelva. Our clementines and oranges always come with leaves attached.",
+        "description": "We supply two brands of mandarins from Huelva: Tartessos and 7 Sabores del Atlántico. Our clementines and oranges from Huelva always come with leaves attached.",
         "season": "Autumn – winter"
       },
       "melon": {
@@ -652,6 +652,8 @@
     "artichokes": "Crate of green artichokes",
     "melon": "Green Piel de Sapo melon",
     "eggplant": "Oval black aubergines",
+    "tartessos": "Crate of mandarins Tartessos",
+    "sieteSabores": "Crate of mandarins 7 Sabores del Atlántico",
     "mandarins": "Mandarins with green leaves",
     "citrusPile": "Oranges with leaves",
     "watermelon": "Striped watermelon",

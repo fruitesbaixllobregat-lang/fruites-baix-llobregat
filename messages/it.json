@@ -306,9 +306,9 @@
         "season": "Autunno – primavera"
       },
       "mandarin": {
-        "name": "Mandarino",
+        "name": "Mandarini di Huelva",
         "tag": "Agrumi",
-        "description": "Arance e mandarini, comprese le clementine, provengono da Huelva. Le clementine e le arance sono sempre con foglie.",
+        "description": "Proponiamo due marchi di mandarini di Huelva: Tartessos e 7 Sabores del Atlántico. Le clementine e le arance di Huelva sono sempre con foglie.",
         "season": "Autunno – inverno"
       },
       "melon": {
@@ -652,6 +652,8 @@
     "artichokes": "Cassetta di carciofi verdi",
     "melon": "Melone verde Piel de Sapo",
     "eggplant": "Melanzane nere ovali",
+    "tartessos": "Cassetta di mandarini Tartessos",
+    "sieteSabores": "Cassetta di mandarini 7 Sabores del Atlántico",
     "mandarins": "Mandarini con foglie verdi",
     "citrusPile": "Arance con foglie",
     "watermelon": "Anguria striata",
