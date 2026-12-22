@@ -37,8 +37,8 @@ export function PageHero({
             <p className="mt-7 max-w-2xl text-lg leading-relaxed text-stone sm:text-xl">{lead}</p>
             {children && <div className="mt-9 flex flex-wrap gap-3">{children}</div>}
           </div>
-          <div className="relative lg:col-span-5">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[1.75rem] sm:aspect-[16/10] lg:aspect-[4/5]">
+          <div className={image === "palletRows" ? "relative mx-auto w-full max-w-[20rem] lg:col-span-5 lg:self-center" : "relative lg:col-span-5"}>
+            <div className={image === "palletRows" ? "relative aspect-[4/5] overflow-hidden rounded-[1.75rem]" : "relative aspect-[4/3] overflow-hidden rounded-[1.75rem] sm:aspect-[16/10] lg:aspect-[4/5]"}>
               <SiteImage id={image} priority sizes="(min-width: 1024px) 40vw, 100vw"
                 className={image === "palletRows" ? "object-bottom" : "hero-image"} />
             </div>

@@ -151,7 +151,7 @@ export function HomeBuyers() {
             <ButtonLink href="/profesionales">{t("cta")}</ButtonLink>
           </Reveal>
         </div>
-        <Reveal className="grid grid-cols-2 gap-3 lg:col-span-6">
+        <Reveal className="mx-auto grid w-full max-w-[33rem] grid-cols-2 gap-3 lg:col-span-6">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem]">
             <SiteImage id="palletRows" className="object-bottom" sizes="(min-width: 1024px) 23vw, 46vw" />
           </div>

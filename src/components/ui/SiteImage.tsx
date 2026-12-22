@@ -17,10 +17,13 @@ export function SiteImage({ id, className, sizes, priority, fill = true, alt }: 
   const t = useTranslations("images");
   const img = images[id];
   const altText = alt ?? t(id);
+  // Los fotogramas de 512 px ya están comprimidos en WebP.
+  const preserveFrame = id === "palletRows" || id === "leafCrates";
   if (fill) {
     return (
       <Image
         src={img.src}
+        unoptimized={preserveFrame}
         alt={altText}
         fill
         sizes={sizes}
@@ -32,6 +35,7 @@ export function SiteImage({ id, className, sizes, priority, fill = true, alt }: 
   return (
     <Image
       src={img.src}
+      unoptimized={preserveFrame}
       alt={altText}
       width={img.width}
       height={img.height}

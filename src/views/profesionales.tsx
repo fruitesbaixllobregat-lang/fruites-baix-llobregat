@@ -65,7 +65,7 @@ export default async function ProfessionalsPage({ params }: LocaleParams) {
       <section className="pb-16 lg:pb-24">
         <Container className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-6">
-            <div className="relative aspect-[3/2] overflow-hidden rounded-[1.75rem]"><SiteImage id="leafCrates" className="object-bottom" sizes="(min-width:1024px) 45vw, 100vw" /></div>
+            <div className="relative mx-auto max-w-sm aspect-[3/2] overflow-hidden rounded-[1.75rem]"><SiteImage id="leafCrates" className="object-bottom" sizes="(min-width:1024px) 45vw, 100vw" /></div>
           </Reveal>
           <Reveal className="lg:col-span-6" delay={100}>
             <SectionHeading eyebrow={t("offer.eyebrow")} title={t("offer.title")} body={t("offer.body")} />
