@@ -1,4 +1,3 @@
-import { Panorama } from "@/components/ui/Panorama";
 import { getTranslations } from "next-intl/server";
 import { PageHero } from "@/components/layout/PageHero";
 import { ButtonLink } from "@/components/ui/Button";
@@ -33,7 +32,7 @@ export default async function CompanyPage({ params }: LocaleParams) {
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         lead={t("hero.lead")}
-        image="citrusSign"
+        image="palletRows"
       />
 
       {/* Quiénes somos */}
@@ -69,7 +68,6 @@ export default async function CompanyPage({ params }: LocaleParams) {
               {tc("openInMaps")} <span className="sr-only">{tc("newWindow")}</span>
             </a>
           </Reveal>
-          <Panorama id="facadePreview" />
         </Container>
       </section>
 

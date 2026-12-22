@@ -60,10 +60,7 @@ function companyFrame(name: string): SiteImage {
 
 export const images = {
   palletRows: companyFrame("pales-citricos-mercabarna-real"),
-  citrusSign: companyFrame("fruites-del-baix-citricos-real"),
   leafCrates: companyFrame("citricos-con-hoja-real"),
-  facadePreview: { ...generated("/images/mercabarna/mercabarna-fachada-panoramica-ia.webp"), width: 1672, height: 941, status: "final" },
-  palletPreview: { ...generated("/images/mercabarna/pales-citricos-panoramica-ia.webp"), width: 1536, height: 1024, status: "final" },
   zucchini: { ...generated("/images/products/calabacin-verde-caja.webp"), width: 1561, height: 1007 },
   cucumber: { ...generated("/images/products/pepinos-cajas-azules.webp"), width: 1983, height: 793 },
   whiteZucchini: { ...generated("/images/products/caja-calabacin-blanco.webp"), width: 1672, height: 941 },

@@ -152,9 +152,12 @@ export function HomeBuyers() {
           </Reveal>
         </div>
         <Reveal className="grid grid-cols-2 gap-3 lg:col-span-6">
-          {(["palletRows", "leafCrates"] as const).map(id => (
-            <SiteImage key={id} id={id} fill={false} className="h-auto w-full rounded-[1.25rem]" sizes="(min-width: 1024px) 23vw, 46vw" />
-          ))}
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem]">
+            <SiteImage id="palletRows" className="object-bottom" sizes="(min-width: 1024px) 23vw, 46vw" />
+          </div>
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem]">
+            <SiteImage id="leafCrates" className="object-bottom" sizes="(min-width: 1024px) 23vw, 46vw" />
+          </div>
         </Reveal>
       </Container>
     </section>
