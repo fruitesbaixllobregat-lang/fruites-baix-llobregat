@@ -8,7 +8,7 @@ Se hace con la empresa delante, desde un ordenador. Todo queda a su nombre desde
 - [ ] NIF, datos del Registro Mercantil y domicilio social
 - [ ] Confirmación de teléfono (933 350 096), correo (info@fruitesdelbaixllobregat.com) y puestos (5007, 5037, 5038)
 - [ ] Logo en SVG, AI o PDF
-- [ ] Quién gestiona `fruitesdelbaixllobregat.com` (buscar la factura anual o preguntar al informático)
+- [ ] Quién tiene la cuenta de **Cloudflare** donde ya está `fruitesdelbaixllobregat.com` (registrado el 22/04/2025, caduca el 22/04/2027)
 - [ ] Una cuenta de Google de la empresa, con acceso ese día (contraseña y móvil a mano)
 
 Los datos van en `src/data/company.ts`. Conviene dejarlos puestos antes de ir.
@@ -40,7 +40,7 @@ Web Fruites del Baix Llobregat/
 
 ## 3. Publicar en Cloudflare
 
-1. Crear su cuenta en cloudflare.com (plan gratuito).
+1. Entrar en **la cuenta de Cloudflare que ya tiene el dominio**. No crear otra: el dominio y la web deben estar en la misma.
 2. Workers & Pages → crear → importar repositorio → `fruites-baix-llobregat`.
 3. Build: `npm run build` · Deploy: `npx wrangler deploy` · rama: `main`.
 4. Settings → Variables and Secrets → `PRODUCTOS_URL` = la dirección `/exec`.
@@ -48,12 +48,14 @@ Web Fruites del Baix Llobregat/
 
 ## 4. Dominio
 
-1. Añadir el dominio a Cloudflare. ⚠️ Antes de cambiar los nameservers, comparar los registros uno a uno con los del proveedor actual, sobre todo MX, SPF, DKIM y DMARC. **Si falta alguno, dejan de recibir correo.**
-2. Worker → Settings → Domains & Routes → añadir `www` y el dominio sin `www`.
-3. Variables de build: `NEXT_PUBLIC_SITE_URL=https://www.fruitesdelbaixllobregat.com` y `NEXT_PUBLIC_ALLOW_INDEXING=true`. Volver a publicar.
-4. Desactivar la dirección `*.workers.dev`.
+`fruitesdelbaixllobregat.com` ya está registrado en Cloudflare y usa sus nameservers: no hay que comprar, transferir ni cambiar nameservers.
 
-El cambio de dominio puede tardar unas horas. Si no se sabe quién lo gestiona, la web se queda en la dirección provisional y este paso se hace otro día.
+1. DNS → Records: hacer una captura o exportar la lista antes de tocar nada.
+2. Mirar el registro `mail`. El correo depende de él. Si es un CNAME que apunta al dominio principal, **parar**: hay que cambiarlo primero por la dirección IP actual o se cae el correo.
+3. Mirar si hay ya una web en el dominio principal y en `www`, y confirmar que se puede sustituir.
+4. Worker → Settings → Domains & Routes → añadir el dominio y `www`. Si avisa de que ya existen registros, sustituir **solo** esos dos. No tocar MX, `mail`, SPF, DKIM ni DMARC.
+5. Variables de build: `NEXT_PUBLIC_SITE_URL=https://www.fruitesdelbaixllobregat.com` y `NEXT_PUBLIC_ALLOW_INDEXING=true` (exige tener puesto el NIF). Volver a publicar.
+6. Desactivar la dirección `*.workers.dev`. Enviar y recibir un correo de prueba.
 
 ## 5. Comprobar juntos
 

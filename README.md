@@ -158,12 +158,7 @@ Search Console / Bing: preferible verificación por **DNS (TXT)** del dominio; d
 
 ## 10. Conectar el dominio
 
-El correo de la empresa usa `fruitesdelbaixllobregat.com` (con «del»). En directorios públicos figura otro, `fruitesbaixllobregat.com` (sin «del»). Confirmar cuál es suyo y quién lo gestiona antes de comprar otro.
-
-1. Añadir el dominio a Cloudflare. ⚠️ Antes de cambiar los nameservers, comprobar que se han copiado **todos** los registros, sobre todo los de correo (MX, SPF, DKIM, DMARC).
-2. Worker → Settings → Domains & Routes → añadir el dominio.
-3. `NEXT_PUBLIC_SITE_URL` = dominio y `NEXT_PUBLIC_ALLOW_INDEXING=true`. El build se detiene si falta el WhatsApp o el NIF.
-4. Desactivar la dirección `*.workers.dev` y enviar `/sitemap.xml` en Google Search Console.
+`fruitesdelbaixllobregat.com` ya está registrado en Cloudflare. Pasos y avisos sobre el correo: [docs/ENTREGA.md](docs/ENTREGA.md), apartado 4. El build de producción se detiene si falta el WhatsApp o el NIF.
 
 ## 11. Entrega
 
