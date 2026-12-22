@@ -314,7 +314,7 @@
       "melon": {
         "name": "Melón",
         "tag": "Melones y sandías",
-        "description": "Un producto relevante en determinadas campañas. Seleccionamos origen y momento de compra para ofrecer un melón a la altura de lo que espera el cliente final.",
+        "description": "Trabajamos tres variedades de melón: verde Piel de Sapo, amarillo y Galia.",
         "season": "Primavera – verano"
       },
       "eggplant": {
@@ -650,11 +650,11 @@
     "heroMarket": "Puesto de mercado con gran variedad de frutas y hortalizas frescas",
     "mandarinTree": "Mandarino cargado de fruta madura en el campo",
     "artichokes": "Caja de alcachofas verdes",
-    "melon": "Melón Doña Ramoncita",
+    "melon": "Melón verde Piel de Sapo",
     "eggplant": "Berenjenas negras de forma ovalada",
     "mandarins": "Mandarinas con hojas verdes",
     "citrusPile": "Naranjas con hoja",
-    "watermelon": "sandía Doña Ramoncita",
+    "watermelon": "Sandía rayada",
     "peppers": "Pimientos rojos, naranjas y verdes",
     "vegetableStall": "Puesto de hortalizas con calabacines, pimientos y coles",
     "vegetableBaskets": "Cestas con brócoli, judías verdes, calabacines y zanahorias",

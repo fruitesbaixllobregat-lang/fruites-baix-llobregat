@@ -314,7 +314,7 @@
       "melon": {
         "name": "Melon",
         "tag": "Melons et pastèques",
-        "description": "Un produit important lors de certaines campagnes. Nous choisissons l'origine et le moment d'achat pour proposer un melon à la hauteur des attentes du consommateur final.",
+        "description": "Nous proposons des melons verts Piel de Sapo, des melons jaunes et des melons Galia.",
         "season": "Printemps – été"
       },
       "eggplant": {
@@ -650,11 +650,11 @@
     "heroMarket": "Étal de marché proposant une grande variété de fruits et légumes frais",
     "mandarinTree": "Mandarinier chargé de fruits mûrs au verger",
     "artichokes": "Caisse d’artichauts verts",
-    "melon": "Melons Doña Ramoncita",
+    "melon": "Melon vert Piel de Sapo",
     "eggplant": "Aubergines noires ovales",
     "mandarins": "Mandarines avec des feuilles vertes",
     "citrusPile": "Oranges avec feuilles",
-    "watermelon": "pastèques Doña Ramoncita",
+    "watermelon": "Pastèque rayée",
     "peppers": "Poivrons rouges, orange et verts",
     "vegetableStall": "Étal de légumes avec courgettes, poivrons et choux",
     "vegetableBaskets": "Paniers de brocolis, haricots verts, courgettes et carottes",
