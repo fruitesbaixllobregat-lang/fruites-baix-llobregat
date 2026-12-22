@@ -2,7 +2,6 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
-import { images } from "@/data/images";
 import { visibleProducts, type CategoryId } from "@/data/products";
 import { WhatsAppLink } from "../contact/WhatsAppLink";
 import { Container } from "../ui/Container";
@@ -49,13 +48,13 @@ export function TodayProducts({ variant }: { variant: "home" | "page" }) {
         <ul aria-live="polite" className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {products.map(({id, image, category}) => {
             const name = items(`${id}.name`);
-            const photos = id === "zucchini" ? [image, "whiteZucchini"] as const : id === "mandarin" ? ["tartessos", "sieteSabores"] as const : [image];
+            const photos = id === "mandarin" ? ["tartessos", "sieteSabores"] as const : [image];
             return (
               <li key={id} id={id} className="flex scroll-mt-28 flex-col overflow-hidden rounded-3xl border border-forest/10 bg-white">
-                <div className={id === "zucchini" ? "flex aspect-[5/2] items-center gap-1 bg-ivory" : "flex aspect-[5/2] gap-1"}>
+                <div className={id === "eggplant" || id === "zucchini" ? "flex aspect-[3/2] bg-ivory" : "flex aspect-[5/2] gap-1"}>
                   {photos.map(photo => (
-                    <div className="relative flex-1" key={photo} style={id === "zucchini" ? { flexGrow: images[photo].width / images[photo].height, aspectRatio: images[photo].width / images[photo].height } : undefined}>
-                      <SiteImage id={photo} sizes="(min-width:1280px) 30vw, (min-width:768px) 45vw, 95vw" />
+                    <div className="relative flex-1" key={photo}>
+                      <SiteImage id={photo} className={id === "eggplant" || id === "zucchini" ? "object-contain!" : ""} sizes="(min-width:1280px) 30vw, (min-width:768px) 45vw, 95vw" />
                     </div>
                   ))}
                 </div>

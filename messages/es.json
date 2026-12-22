@@ -692,7 +692,12 @@
     "cropRows": "Hileras de cultivo en un campo agrícola",
     "zucchini": "Caja de calabacines verdes",
     "whiteZucchini": "Caja de calabacines blancos",
-    "cucumber": "Pepinos en cajas azules de cartón"
+    "cucumber": "Pepinos en cajas azules de cartón",
+    "palletRows": "Palés de cítricos en Mercabarna",
+    "citrusSign": "Cítricos con hoja delante del rótulo de Fruites del Baix Llobregat",
+    "leafCrates": "Cítricos con hoja en cajas mayoristas",
+    "facadePreview": "Recreación con IA de la fachada de Fruites del Baix Llobregat con palés de cítricos",
+    "palletPreview": "Recreación con IA de palés de cítricos para la venta mayorista"
   },
   "notFound": {
     "title": "Esta página no existe.",

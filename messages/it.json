@@ -692,7 +692,12 @@
     "cropRows": "Filari in un campo coltivato",
     "zucchini": "Cassetta di zucchine verdi",
     "whiteZucchini": "Cassetta di zucchine bianche",
-    "cucumber": "Cetrioli in cassette di cartone blu"
+    "cucumber": "Cetrioli in cassette di cartone blu",
+    "palletRows": "Pallet di agrumi a Mercabarna",
+    "citrusSign": "Agrumi con foglia davanti all’insegna di Fruites del Baix Llobregat",
+    "leafCrates": "Agrumi con foglia in cassette per la vendita all’ingrosso",
+    "facadePreview": "Ricostruzione con IA della facciata di Fruites del Baix Llobregat con pallet di agrumi",
+    "palletPreview": "Illustrazione generata con IA di pallet di agrumi per la vendita all’ingrosso"
   },
   "notFound": {
     "title": "Questa pagina non esiste.",

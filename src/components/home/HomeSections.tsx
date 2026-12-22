@@ -151,19 +151,11 @@ export function HomeBuyers() {
             <ButtonLink href="/profesionales">{t("cta")}</ButtonLink>
           </Reveal>
         </div>
-        <div className="relative lg:col-span-6">
-          <Reveal className="relative aspect-[4/3] overflow-hidden rounded-[1.75rem] lg:aspect-[5/6]">
-            <SiteImage id="retailShelves" sizes="(min-width: 1024px) 45vw, 100vw" />
-          </Reveal>
-          <Reveal
-            delay={150}
-            className="relative -mt-16 ml-auto w-2/3 overflow-hidden rounded-[1.25rem] border-[6px] border-ivory sm:w-1/2 lg:absolute lg:-bottom-10 lg:-left-10 lg:mt-0 lg:w-[45%]"
-          >
-            <div className="relative aspect-square">
-              <SiteImage id="potatoCrates" sizes="(min-width: 1024px) 20vw, 50vw" />
-            </div>
-          </Reveal>
-        </div>
+        <Reveal className="grid grid-cols-2 gap-3 lg:col-span-6">
+          {(["palletRows", "leafCrates"] as const).map(id => (
+            <SiteImage key={id} id={id} fill={false} className="h-auto w-full rounded-[1.25rem]" sizes="(min-width: 1024px) 23vw, 46vw" />
+          ))}
+        </Reveal>
       </Container>
     </section>
   );

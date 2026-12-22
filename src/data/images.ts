@@ -14,7 +14,7 @@
  * El nombre del autor no se pudo leer desde el entorno de desarrollo: queda pendiente de anotar
  * abriendo `sourceUrl` antes de publicar (ver checklist). No se ha inventado ningún autor.
  *
- * Ninguna de estas fotografías muestra instalaciones, productos o personal de la empresa.
+ * Los fotogramas de la empresa y las recreaciones se registran por separado.
  */
 
 export type ImageStatus = "provisional" | "final";
@@ -52,7 +52,18 @@ function generated(src: string): SiteImage {
   return { src, width: 883, height: 883, source: "OpenAI", sourceUrl: src, author: null, license: "Imagen ilustrativa generada con IA", status: "final" };
 }
 
+function companyFrame(name: string): SiteImage {
+  const src = "/images/mercabarna/" + name + ".webp";
+  return { src, width: 512, height: 910, source: "Fruites del Baix Llobregat",
+    sourceUrl: src, author: null, license: "Fotograma facilitado por la empresa", status: "final" };
+}
+
 export const images = {
+  palletRows: companyFrame("pales-citricos-mercabarna-real"),
+  citrusSign: companyFrame("fruites-del-baix-citricos-real"),
+  leafCrates: companyFrame("citricos-con-hoja-real"),
+  facadePreview: { ...generated("/images/mercabarna/mercabarna-fachada-panoramica-ia.webp"), width: 1672, height: 941, status: "final" },
+  palletPreview: { ...generated("/images/mercabarna/pales-citricos-panoramica-ia.webp"), width: 1536, height: 1024, status: "final" },
   zucchini: { ...generated("/images/products/calabacin-verde-caja.webp"), width: 1561, height: 1007 },
   cucumber: { ...generated("/images/products/pepinos-cajas-azules.webp"), width: 1983, height: 793 },
   whiteZucchini: { ...generated("/images/products/caja-calabacin-blanco.webp"), width: 1672, height: 941 },

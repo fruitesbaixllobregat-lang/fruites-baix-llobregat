@@ -692,7 +692,12 @@
     "cropRows": "Rangs de culture dans un champ agricole",
     "zucchini": "Colis de courgettes vertes",
     "whiteZucchini": "Colis de courgettes blanches",
-    "cucumber": "Concombres en colis de carton bleu"
+    "cucumber": "Concombres en colis de carton bleu",
+    "palletRows": "Palettes d’agrumes à Mercabarna",
+    "citrusSign": "Agrumes avec feuilles devant l’enseigne de Fruites del Baix Llobregat",
+    "leafCrates": "Agrumes avec feuilles en colis pour la vente en gros",
+    "facadePreview": "Reconstitution par IA de la façade de Fruites del Baix Llobregat avec des palettes d’agrumes",
+    "palletPreview": "Illustration générée par IA de palettes d’agrumes destinées à la vente en gros"
   },
   "notFound": {
     "title": "Cette page n'existe pas.",

@@ -692,7 +692,12 @@
     "cropRows": "Rows of crops in a farm field",
     "zucchini": "Box of green courgettes",
     "whiteZucchini": "Box of white courgettes",
-    "cucumber": "Cucumbers in blue cardboard boxes"
+    "cucumber": "Cucumbers in blue cardboard boxes",
+    "palletRows": "Pallets of citrus fruit at Mercabarna",
+    "citrusSign": "Citrus fruit with leaves beneath the Fruites del Baix Llobregat sign",
+    "leafCrates": "Citrus fruit with leaves in wholesale crates",
+    "facadePreview": "AI recreation of the Fruites del Baix Llobregat frontage with pallets of citrus fruit",
+    "palletPreview": "AI illustration of citrus pallets for wholesale buyers"
   },
   "notFound": {
     "title": "This page doesn't exist.",

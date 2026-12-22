@@ -1,3 +1,4 @@
+import { Panorama } from "@/components/ui/Panorama";
 import { DailyList } from "@/components/contact/DailyList";
 import { getTranslations } from "next-intl/server";
 import { ContactPanel } from "@/components/contact/ContactPanel";
@@ -8,7 +9,6 @@ import { MailIcon, PhoneIcon, PinIcon } from "@/components/ui/Icons";
 import { NumberedList } from "@/components/ui/NumberedList";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SiteImage } from "@/components/ui/SiteImage";
 import { company, stallsLabel } from "@/data/company";
 import { type LocaleParams, resolveLocale } from "@/lib/page";
 import { buildMetadata } from "@/lib/seo";
@@ -35,7 +35,7 @@ export default async function ProfessionalsPage({ params }: LocaleParams) {
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         lead={t("hero.lead")}
-        image="retailShelves"
+        image="palletRows"
       >
         <a href="#contactar" className={buttonClass("primary")}>
           {tc("checkAvailability")}
@@ -65,9 +65,7 @@ export default async function ProfessionalsPage({ params }: LocaleParams) {
       <section className="pb-16 lg:pb-24">
         <Container className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-6">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[1.75rem]">
-              <SiteImage id="vegetableStall" sizes="(min-width: 1024px) 45vw, 100vw" />
-            </div>
+            <Panorama id="palletPreview" />
           </Reveal>
           <Reveal className="lg:col-span-6" delay={100}>
             <SectionHeading eyebrow={t("offer.eyebrow")} title={t("offer.title")} body={t("offer.body")} />

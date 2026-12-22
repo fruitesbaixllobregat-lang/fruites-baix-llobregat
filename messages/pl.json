@@ -692,7 +692,12 @@
     "cropRows": "Rzędy upraw na polu",
     "zucchini": "Skrzynka zielonej cukinii",
     "whiteZucchini": "Skrzynka białej cukinii",
-    "cucumber": "Ogórki w niebieskich kartonach"
+    "cucumber": "Ogórki w niebieskich kartonach",
+    "palletRows": "Palety cytrusów na rynku Mercabarna",
+    "citrusSign": "Cytrusy z liśćmi przed szyldem Fruites del Baix Llobregat",
+    "leafCrates": "Cytrusy z liśćmi w skrzynkach do sprzedaży hurtowej",
+    "facadePreview": "Wizualizacja fasady Fruites del Baix Llobregat z paletami cytrusów wykonana przy użyciu AI",
+    "palletPreview": "Wygenerowana przez AI ilustracja palet cytrusów do sprzedaży hurtowej"
   },
   "notFound": {
     "title": "Ta strona nie istnieje.",
